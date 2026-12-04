@@ -3,11 +3,11 @@ filename = "unifyeverything-1.20.1-1.0.2.9.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "9756781358351f03410a98ec3584cd731589c282"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/okdvXKzG/versions/JLKxcFBf/unifyeverything-1.20.1-1.0.2.9.jar"
+hash-format = "sha512"
+hash = "0fed3e8d54dfe7117709dc86142a3f627167e5d77ef5e77ab3aa41bd11ab6ded588d6ab96daaa0e17f6ab72e3099bfaf4b42308b1b7e0785d21cb745fbdc9a0c"
 
 [update]
-[update.curseforge]
-file-id = 5829724
-project-id = 1119261
+[update.modrinth]
+mod-id = "okdvXKzG"
+version = "JLKxcFBf"

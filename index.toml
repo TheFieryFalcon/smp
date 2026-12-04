@@ -881,6 +881,10 @@ file = "config/zipline.json"
 hash = "0e4dbde7a8b4b31df8537537c91a6853d4902c89c433d00b3f373c80a42ed7f5"
 
 [[files]]
+file = "icon.png"
+hash = "aba93480387ce59f4f8ec4157ec0c07b3c8243088df535bc9cdd61acd8e869a2"
+
+[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
@@ -1735,23 +1739,22 @@ hash = "03cc35e556fffe1cc025478cbe6c7e84d50daf079332034e36296d848c8a6781"
 metafile = true
 
 [[files]]
+file = "mods/ArcaneArchives-1.0.2+Neoforge-1.20.1.jar"
+hash = "deaf724f13d19467dfad005acdb12b7fe5eeae4ad49fb3dd650348a6e2d37d0a"
+
+[[files]]
 file = "mods/almost-unify-everything.pw.toml"
-hash = "be9cb0a91ecd3300fc4ea7c94671824e8dee5d255afef745fcf3c18cf0f2e046"
+hash = "15b1028501e0d85a856ddcd6fce8922f49239c128c4f702bca646d52bf080b75"
 metafile = true
 
 [[files]]
 file = "mods/almostunified.pw.toml"
-hash = "8e9376087852491eb52037279506fefc45e174303530630e8b8afa571b1bd697"
+hash = "bc9bc4dc5e09b5213fb158a83d63d5def7bb016c3cef65405f8f2f6c0c62b158"
 metafile = true
 
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "8d0321177fed4a0b48554c40158b43db62f6cdaa768f584ef6a11575dfaa6223"
-metafile = true
-
-[[files]]
-file = "mods/arcane-archives-reborn.pw.toml"
-hash = "4fe7e1a57039a353474044531c87393407406dfc252ff4fc7a194eadd23e9641"
 metafile = true
 
 [[files]]
@@ -1861,7 +1864,7 @@ metafile = true
 
 [[files]]
 file = "mods/decocraft.pw.toml"
-hash = "543d7760b3760917f1c82e8e55fbcb5f0bb920917634271e6d5bd9f1585106b2"
+hash = "ce8a10d34b2eaa10ba6f4a1b93751617fc16c9f22c95b98aa5479ae46c5da2f4"
 metafile = true
 
 [[files]]
@@ -2160,11 +2163,6 @@ hash = "d0e1a79dbcda8499e0f12f4adaa5503f9bbc84a6274ce07b3a3839476622e8e5"
 metafile = true
 
 [[files]]
-file = "mods/structure-control.pw.toml"
-hash = "c88ed6ba089d427cc182d2273d5f3ecb15fddbd9e43e43be7514f959e097e078"
-metafile = true
-
-[[files]]
 file = "mods/sweetmagic.pw.toml"
 hash = "6287983a61918617a8f406d8ea351fee56d719fb865a443ec2107a3289644add"
 metafile = true
@@ -2263,3 +2261,11 @@ metafile = true
 file = "mods/ziplines-rezipped.pw.toml"
 hash = "03cc35e556fffe1cc025478cbe6c7e84d50daf079332034e36296d848c8a6781"
 metafile = true
+
+[[files]]
+file = "packwiz-installer-bootstrap.jar"
+hash = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"
+
+[[files]]
+file = "packwiz-installer.jar"
+hash = "c9f646908d340d84773948a9a7d98bc1dae250d35e1016dc6e2b8459760b5598"

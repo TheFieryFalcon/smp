@@ -1,0 +1,13 @@
+name = "Heat And Climate"
+filename = "HeatAndClimate-1.20.1-v5.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f8e5dab4794c54fb3cff27ac6e814778bb416d38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9322626
+project-id = 296096

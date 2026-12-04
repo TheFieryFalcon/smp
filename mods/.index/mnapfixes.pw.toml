@@ -1,0 +1,13 @@
+name = "Mana and Artifice: Proposed Fixes"
+filename = "mnapfixes-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83a01db6618eac6cebb2a357a64e1d7b3df11c91"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9865503
+project-id = 1836860

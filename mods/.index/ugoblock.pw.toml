@@ -1,0 +1,13 @@
+name = "UgoBlock"
+filename = "ugoblock-1.20.1-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e26081a0b8915ebb94eb3bc79027e192ade4d14"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7419370
+project-id = 1248502

@@ -1,0 +1,29 @@
+# Game/runtime files - not part of the pack
+logs/
+crash-reports/
+saves/
+screenshots/
+journeymap/
+tacz/
+tacz_backup/
+saros_road_signs_mod/
+saros_road_blocks_mod/
+local/
+resourcepacks/
+options.txt
+servers.dat
+servers.dat_old
+*.log
+.mixin.out
+patchouli_data.json
+rhino.local.properties
+packwiz.json
+packwiz-installer.jar
+packwiz-installer-bootstrap.jar
+icon.png
+
+# Jars that packwiz downloads from the .pw.toml files
+mods/*.jar
+!mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar
+mods/.connector/
+mods/.index/

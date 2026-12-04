@@ -27,3 +27,4 @@ mods/*.jar
 !mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar
 mods/.connector/
 mods/.index/
+config/QuantifiedAPI/cache/

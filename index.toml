@@ -5,110 +5,6 @@ file = "config/ProjectRed.cfg"
 hash = "3874b0d54e3b60d0280cac3d2f2b63a651bd905c55d891e9cfec5e7528928874"
 
 [[files]]
-file = "config/QuantifiedAPI/cache/tools/openclIsolated/lib/lwjgl-3.3.3-natives-linux-arm64.jar"
-hash = "397a79a5d8907286d4018d026cbc37358c53bbb6aabc3a1534f19ff23b7f8558"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclIsolated/lib/lwjgl-3.3.3-natives-linux.jar"
-hash = "e663738c519a06f6d659882fa8e4e09af7f10e921929ee5cc54a7587f62ed4c9"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclIsolated/lib/lwjgl-3.3.3-natives-windows.jar"
-hash = "5ee63a19187efe5bb8747fd24f7b13257db348df5ad641113a3695e43f213959"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclIsolated/lib/lwjgl-3.3.3.jar"
-hash = "dc9c7b2d48e8396d68895f8902ffa01e46253de44dfe927533ff09457ebfeec4"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclIsolated/lib/lwjgl-opencl-3.3.3.jar"
-hash = "10ea1ac52e0cae7a7571e7bed81f57909f5ac50b449aa0f2494c49562e187c5e"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclIsolated/quantified-opencl-probe.jar"
-hash = "32d27482af4d813f46b644f43637286138a259feaa63b65b918d9e0212f5bd1f"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclProbe/lib/lwjgl-3.3.3-natives-linux-arm64.jar"
-hash = "397a79a5d8907286d4018d026cbc37358c53bbb6aabc3a1534f19ff23b7f8558"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclProbe/lib/lwjgl-3.3.3-natives-linux.jar"
-hash = "e663738c519a06f6d659882fa8e4e09af7f10e921929ee5cc54a7587f62ed4c9"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclProbe/lib/lwjgl-3.3.3-natives-windows.jar"
-hash = "5ee63a19187efe5bb8747fd24f7b13257db348df5ad641113a3695e43f213959"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclProbe/lib/lwjgl-3.3.3.jar"
-hash = "dc9c7b2d48e8396d68895f8902ffa01e46253de44dfe927533ff09457ebfeec4"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclProbe/lib/lwjgl-opencl-3.3.3.jar"
-hash = "10ea1ac52e0cae7a7571e7bed81f57909f5ac50b449aa0f2494c49562e187c5e"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclProbe/natives/lwjgl.dll"
-hash = "a39adf52947fafd954c2a86ce031abb8c59825f7ee50337ac8c41e4280abe82d"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/openclProbe/quantified-opencl-probe.jar"
-hash = "32d27482af4d813f46b644f43637286138a259feaa63b65b918d9e0212f5bd1f"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanIsolated/lib/lwjgl-3.3.3-natives-linux-arm64.jar"
-hash = "397a79a5d8907286d4018d026cbc37358c53bbb6aabc3a1534f19ff23b7f8558"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanIsolated/lib/lwjgl-3.3.3-natives-linux.jar"
-hash = "e663738c519a06f6d659882fa8e4e09af7f10e921929ee5cc54a7587f62ed4c9"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanIsolated/lib/lwjgl-3.3.3-natives-windows.jar"
-hash = "5ee63a19187efe5bb8747fd24f7b13257db348df5ad641113a3695e43f213959"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanIsolated/lib/lwjgl-3.3.3.jar"
-hash = "dc9c7b2d48e8396d68895f8902ffa01e46253de44dfe927533ff09457ebfeec4"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanIsolated/lib/lwjgl-vulkan-3.3.3.jar"
-hash = "d7715b77abb79c02c2b1928c0b3686762deccfbfd36a4c676c170c1eb138de78"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanIsolated/quantified-vulkan-probe.jar"
-hash = "2403afa2e7e615e1695057f788fd27cde7d9b5739ecd83c398a9bafb5af3d4e9"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanProbe/lib/lwjgl-3.3.3-natives-linux-arm64.jar"
-hash = "397a79a5d8907286d4018d026cbc37358c53bbb6aabc3a1534f19ff23b7f8558"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanProbe/lib/lwjgl-3.3.3-natives-linux.jar"
-hash = "e663738c519a06f6d659882fa8e4e09af7f10e921929ee5cc54a7587f62ed4c9"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanProbe/lib/lwjgl-3.3.3-natives-windows.jar"
-hash = "5ee63a19187efe5bb8747fd24f7b13257db348df5ad641113a3695e43f213959"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanProbe/lib/lwjgl-3.3.3.jar"
-hash = "dc9c7b2d48e8396d68895f8902ffa01e46253de44dfe927533ff09457ebfeec4"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanProbe/lib/lwjgl-vulkan-3.3.3.jar"
-hash = "d7715b77abb79c02c2b1928c0b3686762deccfbfd36a4c676c170c1eb138de78"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanProbe/natives/lwjgl.dll"
-hash = "a39adf52947fafd954c2a86ce031abb8c59825f7ee50337ac8c41e4280abe82d"
-
-[[files]]
-file = "config/QuantifiedAPI/cache/tools/vulkanProbe/quantified-vulkan-probe.jar"
-hash = "2403afa2e7e615e1695057f788fd27cde7d9b5739ecd83c398a9bafb5af3d4e9"
-
-[[files]]
 file = "config/QuantifiedAPI/quantified_config.json"
 hash = "2ba7d82f32b582ce078ae3d0f7f6a903b8c7a56f3f71985f9908ade59e92c28a"
 
@@ -238,7 +134,7 @@ hash = "debf0d9fa5aefe23d94101b9604b448d4889c9586c65c47c089d2778cd6fed1c"
 
 [[files]]
 file = "config/dirtyaliasing.properties"
-hash = "b26984a62dc301a0d5ed562f51f52a75cf5f83021e7755cf3ddf1cde8072fd57"
+hash = "dfff3ff00997fd6a60a32e3d83344c9ff6a8b2e8454bb58ac6c644ec8e813efe"
 
 [[files]]
 file = "config/dummmmmmy-client.toml"
@@ -770,11 +666,11 @@ hash = "a59667baa54738c1b294393a9b3652bcf7d392cdb8cba1c08a8006885b18e919"
 
 [[files]]
 file = "config/roughlyenoughitems/config.json5"
-hash = "36303545ba55bfe93dbd73b4fcda7444a04af866a5645859a9b01d5eef5b6761"
+hash = "bcc57736b4f78938c24e485929785092061263bc449c352ff2eb156639df686c"
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5"
-hash = "589c13e9ebbb9ae1b868d73be8c4e30323dcb03efacf59d75b9d614f1b069b47"
+hash = "e59145e48771c35c5e925840089f84f092e1e86fb282b75770e8acc75e6d4c8f"
 
 [[files]]
 file = "config/roughlyenoughitems/hints.json"
@@ -782,11 +678,11 @@ hash = "ba8ab48fe905955450cdcb5e04dab9b39ecdc5cec51c8ca3740a1546b7bae387"
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties"
-hash = "12dd0ad44a62c577b1a6a3a9002691d1e58e5bb9f595c23032bc2e9c9a0779f5"
+hash = "1b6a676bf68a9959f1ab8e4fe524ad3df291c40dd7507ec1ba2f5cb8c39e52af"
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties"
-hash = "4fb6b0b85e27af10b9104caf18d8063b00227ac4fa2c564c3f233ae47d27b0e6"
+hash = "98e9b44f2e3505de839c7e550e301fd7342d1e2673043a612bbed768ba79ac51"
 
 [[files]]
 file = "config/saros_road_blocks_mod-common.toml"
@@ -989,7 +885,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "96204145e12506e0625d8b9bfa05aad54e9a62fd511bae39f0d57fcb5e39f4cc"
+hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
@@ -1000,6 +896,11 @@ metafile = true
 [[files]]
 file = "mods/cofh-core.pw.toml"
 hash = "20fcd633516ef654e4a1546ab7e1cd4e22bc96a087544ae583f85df9b7a65468"
+metafile = true
+
+[[files]]
+file = "mods/compass-to-map.pw.toml"
+hash = "7483aeaa0b8f71192dec795f29ca37b3c3cc1cdd00e44ca5495709c9ade37f9d"
 metafile = true
 
 [[files]]
@@ -1030,6 +931,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "fee58a333eaf51d4862fee34fe8ba7cb70140500023e06aca3c9fcf0e0f34719"
+metafile = true
+
+[[files]]
+file = "mods/create-tacz-automation.pw.toml"
+hash = "ede39a5a2d5c7b934069ff3bbf322e10ea0ba95c4a55bf2e4b4b899ad243068c"
 metafile = true
 
 [[files]]
@@ -1140,6 +1046,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-vehicles-blocky-rage.pw.toml"
 hash = "2824dc467b0b0931119e45ab2c617e4c5335b4f7bdd07856912c1fe724d7fc93"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "d0ee92431583a1bf9ec07c83b79c4542dd4421d78234df782e805056398ff30e"
 metafile = true
 
 [[files]]
@@ -1303,6 +1214,11 @@ hash = "c4b46cb349e3f111af5711429b444dcb790e73f312feb5f9b8e04cd41a9c7b75"
 metafile = true
 
 [[files]]
+file = "mods/reconnectible-chains.pw.toml"
+hash = "9516a3c2eb7314280174f812769c88e3f590c7c358465b01fdbb1b57390132a7"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "ef0264b7d819848f72ab2f34643306187e712965a8246e1f733e1bd39d8fd681"
 metafile = true
@@ -1355,11 +1271,6 @@ metafile = true
 [[files]]
 file = "mods/sweetmagic.pw.toml"
 hash = "6287983a61918617a8f406d8ea351fee56d719fb865a443ec2107a3289644add"
-metafile = true
-
-[[files]]
-file = "mods/tacz-create.pw.toml"
-hash = "e417ff955d6d43c4df74f7859be0dbddf406d33e67c643150b5befd60a2f09fc"
 metafile = true
 
 [[files]]

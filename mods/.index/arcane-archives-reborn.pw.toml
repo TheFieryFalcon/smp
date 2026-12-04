@@ -1,8 +1,0 @@
-name = "Arcane Archives Reborn"
-filename = "ArcaneArchives-1.0.2+Neoforge-1.20.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/TheFieryFalcon/smp/raw/refs/heads/main/mods/ArcaneArchives-1.0.2+Neoforge-1.20.1.jar"
-hash-format = "sha256"
-hash = "deaf724f13d19467dfad005acdb12b7fe5eeae4ad49fb3dd650348a6e2d37d0a"

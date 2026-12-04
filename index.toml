@@ -973,7 +973,7 @@ file = "logs/rei.log"
 hash = "20120da3fad227eab74a95960477be0363ec0cb89fd795ac6d0333ce598145fa"
 
 [[files]]
-file = "mods/ArcaneArchives-1.0.2+Neoforge-1.20.1.jar"
+file = "mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar"
 hash = "deaf724f13d19467dfad005acdb12b7fe5eeae4ad49fb3dd650348a6e2d37d0a"
 
 [[files]]

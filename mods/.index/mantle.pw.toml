@@ -1,0 +1,22 @@
+filename = 'Mantle-1.20.1-1.11.128.jar'
+name = 'Mantle'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Mantle 1.11.128 for 1.20.1'
+
+[download]
+hash = '602bcad5fcb9f7a49c57f897cf4abe28bc8261d7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9446748
+project-id = 74924
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'

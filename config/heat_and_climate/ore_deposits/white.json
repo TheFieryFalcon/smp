@@ -1,0 +1,41 @@
+{
+  "veinName": "white",
+  "color": "WHITE",
+  "generateProbability": 60,
+  "altitude": 40,
+  "radius": 4,
+  "isDeep": false,
+  "layerStone": "minecraft:basalt",
+  "entries": [
+    {
+      "weight": 50,
+      "ore": "dcs_climate:main/stone_quartz",
+      "ore2": "dcs_climate:main/ore_chalcedony",
+      "ore3": "dcs_climate:main/stone_quartz",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 5,
+      "probability2": 0
+    },
+    {
+      "weight": 30,
+      "ore": "dcs_climate:main/ore_white",
+      "ore2": "dcs_climate:main/ore_white",
+      "ore3": "dcs_climate:main/ore_white",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 20,
+      "ore": "minecraft:basalt",
+      "ore2": "minecraft:basalt",
+      "ore3": "minecraft:basalt",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    }
+  ]
+}

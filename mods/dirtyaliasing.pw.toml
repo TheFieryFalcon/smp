@@ -1,0 +1,13 @@
+name = "DirtyAliasing"
+filename = "dirtyaliasing-1.20.1-forge-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "726d8b52f0fcaed5e600f555d55c781ce377db89"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9410037
+project-id = 1402087

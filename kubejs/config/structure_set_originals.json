@@ -1,0 +1,3382 @@
+{
+	"sets": {
+		"mna:scatter": {
+			"mods": [
+				"mna"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "mna:scatter/lonely_tower",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/potion_hut",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/respawn_altar",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/ritual_circle_desert",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/ritual_circle_forest",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/ritual_circle_tundra",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/winter_tower",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/wistful_runesmith",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:scatter/research_outpost_swamp",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 20.0,
+					"separation": 15.0,
+					"salt": 6.4916713E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:submarine_ruins": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:submarine_ruins",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:ocean_ruins",
+						"chunk_count": 1.0
+					},
+					"spacing": 24.0,
+					"separation": 12.0,
+					"salt": 1.222073E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:villages": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:village_plains",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:village_desert",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:village_savanna",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:village_snowy",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:village_taiga",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 8.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:giant_tree": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:giant_tree",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 58.0,
+					"separation": 24.0,
+					"frequency": 0.75,
+					"salt": 2.24846E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"mna:boss_structures": {
+			"mods": [
+				"mna"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "mna:faction/boss/cathedral",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:faction/boss/fey_tree",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:faction/boss/council_island",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:faction/boss/demon_arena",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 150.0,
+					"separation": 50.0,
+					"salt": 8.0248143E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:desert_mine": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:desert_mine",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.775,
+					"salt": 730987.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:igloos": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:igloo",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 1.4357618E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"biomancy:keter_worm": {
+			"mods": [
+				"biomancy"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "biomancy:keter_worm",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 35.0,
+					"separation": 12.0,
+					"spread_type": "triangular",
+					"frequency": 0.1,
+					"salt": 3.2913221E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:town_tower": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:town_tower",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 3.0
+					},
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.6,
+					"salt": 2.0210329E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"railcraft:geode": {
+			"mods": [
+				"railcraft"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "railcraft:geode",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 16.0,
+					"separation": 4.0,
+					"spread_type": "triangular",
+					"salt": 7.3927265E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:pyramid": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:pyramid",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 40.0,
+					"separation": 20.0,
+					"frequency": 0.75,
+					"salt": 4568989.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:nether_skeleton_towers": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:nether_skeleton_tower_basalt",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:nether_skeleton_tower_warped",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:nether_skeleton_tower_crimson",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:nether_skeleton_tower_soul",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 54.0,
+					"separation": 20.0,
+					"salt": 9.40354935E8,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:ruins_site": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:ruins_site",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 6.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 2.2421222E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:wild_ruin": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:wild_ruin",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 23.0,
+					"separation": 18.0,
+					"salt": 7.5489234E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:stray_fort": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:stray_fort",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 100.0,
+					"separation": 16.0,
+					"salt": 7.09971604E8,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:baobab_dry_tropical_forest": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:baobab_dry_tropical_forest",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 6.0,
+					"separation": 3.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:rewitch_tower": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:rewitch_tower",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.5,
+					"salt": 334565.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:white_silver_house": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:white_silver_house",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 56.0,
+					"separation": 28.0,
+					"frequency": 0.75,
+					"salt": 2.248461E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:el_dorado": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:el_dorado",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 24.0,
+					"separation": 8.0,
+					"salt": 2.0083232E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"dungeons_arise:major_structures": {
+			"mods": [
+				"dungeons_arise"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "dungeons_arise:bandit_village",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:ceryneian_hind",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:coliseum",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:heavenly_rider",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:heavenly_conqueror",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:illager_campsite",
+						"weight": 3.0
+					},
+					{
+						"structure": "dungeons_arise:illager_corsair",
+						"weight": 2.0
+					},
+					{
+						"structure": "dungeons_arise:illager_fort",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:illager_galley",
+						"weight": 2.0
+					},
+					{
+						"structure": "dungeons_arise:illager_windmill",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:merchant_campsite",
+						"weight": 3.0
+					},
+					{
+						"structure": "dungeons_arise:monastery",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:mushroom_house",
+						"weight": 2.0
+					},
+					{
+						"structure": "dungeons_arise:mushroom_mines",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:mushroom_village",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:scorched_mines",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:small_blimp",
+						"weight": 3.0
+					},
+					{
+						"structure": "dungeons_arise:typhon",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:undead_pirate_ship",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:greenwood_pub",
+						"weight": 2.0
+					},
+					{
+						"structure": "dungeons_arise:aviary",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:bandit_towers",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:foundry",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:heavenly_challenger",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:thornborn_towers",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:infested_temple",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:mining_system",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:plague_asylum",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:shiraz_palace",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:keep_kayra",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:mechanical_nest",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 60.0,
+					"separation": 50.0,
+					"salt": 8.8371663E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:ruin_town": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:ruin_town",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 60.0,
+					"separation": 12.0,
+					"salt": 39043.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:shipwrecks": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:shipwreck",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:shipwreck_beached",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 24.0,
+					"separation": 4.0,
+					"salt": 1.65745295E8,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:sweetmagic_gate": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:sweetmagic_gate",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.3,
+					"salt": 2.2425656E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:nether_camps": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:skeleton_camp_crimson",
+						"weight": 2.0
+					},
+					{
+						"structure": "nova_structures:skeleton_camp_waste",
+						"weight": 2.0
+					},
+					{
+						"structure": "nova_structures:skeleton_camp_warped",
+						"weight": 2.0
+					},
+					{
+						"structure": "nova_structures:skeleton_camp_soul",
+						"weight": 2.0
+					},
+					{
+						"structure": "nova_structures:piglin_camp",
+						"weight": 12.0
+					}
+				],
+				"placement": {
+					"spacing": 20.0,
+					"separation": 10.0,
+					"salt": 4533232.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:villages": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:village_badlands_desert",
+						"weight": 1.0
+					},
+					{
+						"structure": "wythers:village_badlands",
+						"weight": 1.0
+					},
+					{
+						"structure": "wythers:village_wooded_badlands",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 16.0,
+					"separation": 4.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"dungeons_arise:minor_structures": {
+			"mods": [
+				"dungeons_arise"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "dungeons_arise:fishing_hut",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:wishing_well",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:jungle_tree_house",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:bathhouse",
+						"weight": 2.0
+					},
+					{
+						"structure": "dungeons_arise:abandoned_temple",
+						"weight": 1.0
+					},
+					{
+						"structure": "dungeons_arise:lighthouse",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 35.0,
+					"separation": 25.0,
+					"salt": 3.42415935E8,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:ocean_monuments": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:monument",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 5.0,
+					"spread_type": "triangular",
+					"salt": 1.0387313E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"northstar:lunar_base": {
+			"mods": [
+				"northstar"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "northstar:lunar_base",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 40.0,
+					"separation": 16.0,
+					"salt": 3.0084232E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:baobab_tropical_forest": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:baobab_tropical_forest",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 6.0,
+					"separation": 3.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:hell_boat": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:hell_boat",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 24.0,
+					"separation": 5.0,
+					"salt": 9.2182587E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:tar_site": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:tar_site_tent",
+						"weight": 3.0
+					},
+					{
+						"structure": "fossil:tar_site_tent_snowy",
+						"weight": 3.0
+					},
+					{
+						"structure": "fossil:tar_site_small",
+						"weight": 3.0
+					},
+					{
+						"structure": "fossil:tar_site_small_snowy",
+						"weight": 3.0
+					},
+					{
+						"structure": "fossil:tar_site_large",
+						"weight": 1.0
+					},
+					{
+						"structure": "fossil:tar_site_large_snowy",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 1.151905941E9,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:house_ruin": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:house_ruin",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.575,
+					"salt": 3696154.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:aztec_temple": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:aztec_temple",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 16.0,
+					"separation": 8.0,
+					"salt": 1.770839626E9,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"mna:faction_strongholds": {
+			"mods": [
+				"mna"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "mna:faction/council_library",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:faction/demon_fortress",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:faction/fairy_glade",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:faction/undead_crypt",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 25.0,
+					"separation": 20.0,
+					"salt": 7346154.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:broken_ruins_site_fire": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:broken_ruins_site_fire",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 2.2441222E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:historic_ruin": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:historic_ruin",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.575,
+					"salt": 7368456.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:desert_ruins": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:desert_ruins",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 80.0,
+					"separation": 12.0,
+					"salt": 239021.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:witch_villa": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:witch_villa",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 80.0,
+					"separation": 20.0,
+					"spread_type": "triangular",
+					"salt": 3042970.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:banyan_sparse_jungle": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:banyan_sparse_jungle",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 8.0,
+					"separation": 4.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:witch_tower": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:witch_tower",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 3.0
+					},
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.6,
+					"salt": 334565.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:ruins_site_wind": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:ruins_site_wind",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 1224999.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:illager_camp": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:illager_camp",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 26.0,
+					"separation": 12.0,
+					"salt": 4533232.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:wizard_house": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:wizard_house",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.75,
+					"salt": 6845163.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:skyland_old": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:skyland_old",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.1,
+					"salt": 4301212.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:new_tomb": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:new_tomb",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 40.0,
+					"separation": 20.0,
+					"frequency": 0.6,
+					"salt": 2.2420919E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:conduit_ruin": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:conduit_ruin",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 140.0,
+					"separation": 90.0,
+					"salt": 394.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:bunker": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:bunker",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 50.0,
+					"separation": 10.0,
+					"salt": 679854.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"urushi:wood_circle": {
+			"mods": [
+				"urushi"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "urushi:wood_circle",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 25.0,
+					"separation": 3.0,
+					"salt": 886593.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:villages_swamp": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:village_swamp",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 8.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"ribbits:ribbit_village": {
+			"mods": [
+				"ribbits"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "ribbits:ribbit_village",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 25.0,
+					"separation": 8.0,
+					"enhanced_exclusion_zone": {
+						"other_set": "#ribbits:village_avoid",
+						"chunk_count": 6.0
+					},
+					"salt": 2937541.0,
+					"type": "yungsapi:enhanced_random_spread"
+				}
+			}
+		},
+		"minecraft:nether_fossils": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:nether_fossil",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 2.0,
+					"separation": 1.0,
+					"salt": 1.4357921E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"biomancy:vault": {
+			"mods": [
+				"biomancy"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "biomancy:vault",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 120.0,
+					"separation": 80.0,
+					"spread_type": "triangular",
+					"frequency": 0.5,
+					"salt": 0.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:historic_ruin_desert": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:historic_ruin_desert",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.625,
+					"salt": 7368456.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"tofucraft:tofu_ruins": {
+			"mods": [
+				"tofucraft"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "tofucraft:tofu_ruins",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 8.0,
+					"salt": 8.3469867E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:arena": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:arena",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.7,
+					"salt": 384156.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:anu_castle": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:anu_castle",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spread": 1.0,
+					"count": 1.0,
+					"preferred_biomes": "fossil:anu_lair",
+					"distance": 1.0,
+					"salt": 0.0,
+					"type": "minecraft:concentric_rings"
+				}
+			}
+		},
+		"nova_structures:wells": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:well_spruce",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:well_birch",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:well_dark_oak",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:well_jungle",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:well_oak",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:well_savana",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 40.0,
+					"separation": 15.0,
+					"salt": 430930.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:fluo_street_light": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:fluo_street_light",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.625,
+					"salt": 756971.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"biomancy:carcass_worm": {
+			"mods": [
+				"biomancy"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "biomancy:carcass_worm",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 35.0,
+					"separation": 12.0,
+					"spread_type": "triangular",
+					"frequency": 0.5,
+					"salt": 1.901122E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:taverns": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:tavern_acacia",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_birch",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_cherry",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_dark_oak",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_desert",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_jungle",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_mangrove",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_oak",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_snowy",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_spruce",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:tavern_swamp",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 44.0,
+					"separation": 15.0,
+					"salt": 783.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:nether_complexes": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:fortress",
+						"weight": 2.0
+					},
+					{
+						"structure": "minecraft:bastion_remnant",
+						"weight": 3.0
+					}
+				],
+				"placement": {
+					"spacing": 27.0,
+					"separation": 4.0,
+					"salt": 3.0084232E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:ruins_site_light": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:ruins_site_light",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 8.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 2.2431222E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:pillager_outposts": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:pillager_outpost",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 32.0,
+					"separation": 8.0,
+					"frequency_reduction_method": "legacy_type_1",
+					"frequency": 0.2,
+					"salt": 1.65745296E8,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"chess:boards": {
+			"mods": [
+				"chess"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "chess:cncb_ew",
+						"weight": 1.0
+					},
+					{
+						"structure": "chess:cncb_ns",
+						"weight": 1.0
+					},
+					{
+						"structure": "chess:mtcb_ew",
+						"weight": 1.0
+					},
+					{
+						"structure": "chess:mtcb_ns",
+						"weight": 1.0
+					},
+					{
+						"structure": "chess:weiqi_board",
+						"weight": 2.0
+					},
+					{
+						"structure": "chess:wuziqi_board",
+						"weight": 2.0
+					},
+					{
+						"structure": "chess:flight_chess_board",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 100.0,
+					"separation": 40.0,
+					"salt": 9.9802682E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"urushi:kakuriyo_village": {
+			"mods": [
+				"urushi"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "urushi:kakuriyo_village",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 50.0,
+					"separation": 3.0,
+					"salt": 886590.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:well": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:well",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.7,
+					"salt": 1222561.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:woodland_mansions": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:mansion",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:illager_manor",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 80.0,
+					"separation": 20.0,
+					"spread_type": "triangular",
+					"salt": 1.0387319E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"urushi:shrine_portal": {
+			"mods": [
+				"urushi"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "urushi:shrine_portal",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 8.0,
+					"salt": 886592.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:well_old": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:well_old",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 40.0,
+					"separation": 20.0,
+					"frequency": 0.75,
+					"salt": 1222561.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:underground_house": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:underground_house",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 20.0,
+					"separation": 10.0,
+					"salt": 23094.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:treasure_room": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:treasure_room",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spread": 1.0,
+					"count": 1.0,
+					"preferred_biomes": "fossil:treasure_room",
+					"distance": 1.0,
+					"salt": 0.0,
+					"type": "minecraft:concentric_rings"
+				}
+			}
+		},
+		"sweetmagic:sky_ruin": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:sky_ruin",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.4,
+					"salt": 697112.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:old_flugel_house": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:old_flugel_house",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.5,
+					"salt": 5151512.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:trail_ruins": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:trail_ruins",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 8.0,
+					"salt": 8.3469867E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:sky_bonus": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:sky_bonus",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 28.0,
+					"separation": 14.0,
+					"frequency": 0.4,
+					"salt": 2.2427519E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:pen": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:pen",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.575,
+					"salt": 85144.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:bonus": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:bonus",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 28.0,
+					"separation": 14.0,
+					"salt": 2.2427519E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:sky_crystal": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:sky_crystal",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.35,
+					"salt": 597156.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"tofucraft:tofu_village": {
+			"mods": [
+				"tofucraft"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "tofucraft:tofu_village",
+						"weight": 1.0
+					},
+					{
+						"structure": "tofucraft:zunda_tofu_village",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 1.632462E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:ancient_cities": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:ancient_city",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 24.0,
+					"separation": 8.0,
+					"salt": 2.0083232E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:ruins_site_fire": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:ruins_site_fire",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 8.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 2.2441222E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:nether_structures": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:nether_port",
+						"weight": 20.0
+					},
+					{
+						"structure": "nova_structures:nether_keep",
+						"weight": 10.0
+					},
+					{
+						"structure": "nova_structures:hamlet",
+						"weight": 40.0
+					},
+					{
+						"structure": "nova_structures:piglin_outstation",
+						"weight": 20.0
+					},
+					{
+						"structure": "nova_structures:donjon",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 85.0,
+					"separation": 40.0,
+					"salt": 5894302.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:tomb": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:tomb",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 40.0,
+					"separation": 20.0,
+					"frequency": 0.7,
+					"salt": 2.2420919E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:laboratory": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:laboratory",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 56.0,
+					"separation": 28.0,
+					"frequency": 0.7,
+					"salt": 748315.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"urushi:kakuriyo_house": {
+			"mods": [
+				"urushi"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "urushi:kakuriyo_house",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 8.0,
+					"salt": 88659.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:buried_treasures": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:buried_treasure",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 1.0,
+					"separation": 0.0,
+					"locate_offset": [
+						9.0,
+						0.0,
+						9.0
+					],
+					"frequency_reduction_method": "legacy_type_2",
+					"frequency": 0.01,
+					"salt": 0.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:broken_ruins_site_ice": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:broken_ruins_site_ice",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 2.2421222E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:hanging_garden": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:hanging_garden",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.35,
+					"salt": 86869.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:aztec_weapon_shop": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:aztec_weapon_shop",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 16.0,
+					"separation": 8.0,
+					"salt": 2.011799054E9,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:mangrove_witch_hut": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:mangrove_witch_hut",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 594.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:skyisland": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:skyisland",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 24.0,
+					"separation": 12.0,
+					"frequency": 0.4,
+					"salt": 2.2421212E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:ocean_ruins": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:ocean_ruin_cold",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:ocean_ruin_warm",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 20.0,
+					"separation": 8.0,
+					"salt": 1.4357621E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:swamp_huts": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:swamp_hut",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 1.435762E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:castle": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:castle",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 56.0,
+					"separation": 28.0,
+					"frequency": 0.7,
+					"salt": 2.940331E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:fossil_site": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:fossil_site_badlands",
+						"weight": 1.0
+					},
+					{
+						"structure": "fossil:fossil_site_desert",
+						"weight": 1.0
+					},
+					{
+						"structure": "fossil:fossil_site_normal",
+						"weight": 1.0
+					},
+					{
+						"structure": "fossil:fossil_site_snowy",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 1.637066178E9,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:elephant_graveyard_fossils": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:elephant_graveyard_fossil",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 3.0,
+					"separation": 1.0,
+					"salt": 1.4357921E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:creeping_crypt": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:creeping_crypt",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 100.0,
+					"separation": 10.0,
+					"salt": 7498398.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"mna:manaweave_caches": {
+			"mods": [
+				"mna"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "mna:caches/largearcane",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:caches/largearcane_broken",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:caches/smallarcane",
+						"weight": 1.0
+					},
+					{
+						"structure": "mna:caches/smallarcane_broken",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 25.0,
+					"separation": 20.0,
+					"salt": 1567486.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:illager_hideout": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:illager_hideout",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 200.0,
+					"separation": 12.0,
+					"salt": 3094032.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:mineshafts": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:mineshaft",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:mineshaft_mesa",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 1.0,
+					"separation": 0.0,
+					"frequency_reduction_method": "legacy_type_3",
+					"frequency": 0.004,
+					"salt": 0.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:desert_quarry": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:desert_quarry",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.775,
+					"salt": 730987.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"northstar:martian_base": {
+			"mods": [
+				"northstar"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "northstar:martian_base",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 40.0,
+					"separation": 16.0,
+					"salt": 1.311454239E9,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:wizard_library": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:wizard_library",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.75,
+					"salt": 378156.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:firewatch_towers": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:firewatch_tower_birch",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_cherry",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_dark_oak",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_forest",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_jungle",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_savanna",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_mangrove",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_swamp",
+						"weight": 1.0
+					},
+					{
+						"structure": "nova_structures:firewatch_tower_taiga",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 50.0,
+					"separation": 15.0,
+					"salt": 123.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:witch_large_house": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:witch_large_house",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 56.0,
+					"separation": 28.0,
+					"frequency": 0.7,
+					"salt": 2.2420012E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:broken_ruins_site_wind": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:broken_ruins_site_wind",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 1224999.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:strongholds": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:stronghold",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spread": 3.0,
+					"count": 128.0,
+					"preferred_biomes": "#minecraft:stronghold_biased_to",
+					"distance": 32.0,
+					"salt": 0.0,
+					"type": "minecraft:concentric_rings"
+				}
+			}
+		},
+		"nova_structures:jungle_ruins": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:jungle_ruins",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 80.0,
+					"separation": 12.0,
+					"salt": 239021.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"tofucraft:tofu_castle": {
+			"mods": [
+				"tofucraft"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "tofucraft:tofu_castle",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 6.0,
+					"salt": 1.632462E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"dimdoors:gateways": {
+			"mods": [
+				"dimdoors"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "dimdoors:enclosed_gateway",
+						"weight": 1.0
+					},
+					{
+						"structure": "dimdoors:enclosed_mud_gateway",
+						"weight": 1.0
+					},
+					{
+						"structure": "dimdoors:enclosed_prismarine_gateway",
+						"weight": 1.0
+					},
+					{
+						"structure": "dimdoors:enclosed_quartz_gateway",
+						"weight": 1.0
+					},
+					{
+						"structure": "dimdoors:enclosed_red_sandstone_gateway",
+						"weight": 1.0
+					},
+					{
+						"structure": "dimdoors:enclosed_sandstone_gateway",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 15.0,
+					"separation": 5.0,
+					"spread_type": "triangular",
+					"salt": 2.3165478E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:moden_house": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:moden_house",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.1,
+					"salt": 425.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"fossil:egyptian_academy": {
+			"mods": [
+				"fossil"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "fossil:egyptian_academy",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 48.0,
+					"separation": 16.0,
+					"salt": 4.73717084E8,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:mineshaft": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:mineshaft",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 16.0,
+					"frequency": 0.2,
+					"salt": 919165.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:ruined_portals": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:ruined_portal",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:ruined_portal_desert",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:ruined_portal_jungle",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:ruined_portal_swamp",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:ruined_portal_mountain",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:ruined_portal_ocean",
+						"weight": 1.0
+					},
+					{
+						"structure": "minecraft:ruined_portal_nether",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 40.0,
+					"separation": 15.0,
+					"salt": 3.4222645E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:villages_jungle": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:village_jungle",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 34.0,
+					"separation": 8.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:labyrinth": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:labyrinth",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 4.0
+					},
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.75,
+					"salt": 1224987.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:desert_pyramids": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:desert_pyramid",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 1.4357617E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:undead_crypt": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:undead_crypt",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 100.0,
+					"separation": 20.0,
+					"salt": 9.6586859E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:wizard_fortress": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:wizard_fortress",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.75,
+					"salt": 6836713.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"nova_structures:badlands_miner_outpost": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "nova_structures:badlands_miner_outpost",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 10.0
+					},
+					"spacing": 90.0,
+					"separation": 12.0,
+					"salt": 783.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:large_labyrinth": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:large_labyrinth",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 48.0,
+					"separation": 24.0,
+					"frequency": 0.75,
+					"salt": 1224987.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:jungle_temples": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:jungle_pyramid",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 32.0,
+					"separation": 8.0,
+					"salt": 1.4357619E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:village": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:village",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"spacing": 64.0,
+					"separation": 32.0,
+					"frequency": 0.5,
+					"salt": 4.6512544E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:witch_house": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:witch_house",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "minecraft:villages",
+						"chunk_count": 3.0
+					},
+					"spacing": 56.0,
+					"separation": 28.0,
+					"frequency": 0.75,
+					"salt": 2.2420012E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"minecraft:end_cities": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "minecraft:end_city",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 20.0,
+					"separation": 11.0,
+					"spread_type": "triangular",
+					"salt": 1.0387313E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"urushi:sazare_ishi": {
+			"mods": [
+				"urushi"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "urushi:sazare_ishi_1",
+						"weight": 1.0
+					},
+					{
+						"structure": "urushi:sazare_ishi_2",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 4.0,
+					"separation": 1.0,
+					"salt": 886594.0,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"sweetmagic:broken_ruins_site_light": {
+			"mods": [
+				"sweetmagic"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "sweetmagic:broken_ruins_site_light",
+						"weight": 2.0
+					}
+				],
+				"placement": {
+					"exclusion_zone": {
+						"other_set": "sweetmagic:village",
+						"chunk_count": 8.0
+					},
+					"spacing": 80.0,
+					"separation": 40.0,
+					"frequency": 0.45,
+					"salt": 2.2431222E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"biomancy:abandoned_lab": {
+			"mods": [
+				"biomancy"
+			],
+			"set": {
+				"structures": [
+					{
+						"structure": "biomancy:abandoned_lab",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 10.0,
+					"separation": 5.0,
+					"spread_type": "triangular",
+					"frequency": 0.2,
+					"salt": 1.901122E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:baobab_savanna": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:baobab_savanna",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 16.0,
+					"separation": 8.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		},
+		"wythers:features": {
+			"mods": [],
+			"set": {
+				"structures": [
+					{
+						"structure": "wythers:giant_fallen_log",
+						"weight": 1.0
+					}
+				],
+				"placement": {
+					"spacing": 4.0,
+					"separation": 2.0,
+					"salt": 1.0387312E7,
+					"type": "minecraft:random_spread"
+				}
+			}
+		}
+	},
+	"overworld": {
+		"northstar:lunar_base": false,
+		"nova_structures:tavern_dark_oak": true,
+		"minecraft:ocean_ruin_cold": true,
+		"minecraft:ruined_portal_desert": true,
+		"nova_structures:underground_house": true,
+		"nova_structures:donjon": false,
+		"mna:caches/largearcane": true,
+		"dungeons_arise:keep_kayra": true,
+		"wythers:baobab_savanna": true,
+		"minecraft:nether_fossil": false,
+		"mna:caches/smallarcane": true,
+		"minecraft:village_taiga": true,
+		"sweetmagic:ruins_site_fire": true,
+		"minecraft:mansion": true,
+		"mna:faction/fairy_glade": true,
+		"sweetmagic:sweetmagic_gate": false,
+		"dungeons_arise:fishing_hut": true,
+		"sweetmagic:castle": false,
+		"sweetmagic:arena": false,
+		"biomancy:abandoned_lab": true,
+		"sweetmagic:broken_ruins_site_wind": false,
+		"minecraft:ruined_portal_nether": false,
+		"chess:mtcb_ew": true,
+		"minecraft:buried_treasure": true,
+		"nova_structures:creeping_crypt": true,
+		"sweetmagic:pen": true,
+		"nova_structures:tavern_mangrove": true,
+		"fossil:tar_site_tent": true,
+		"nova_structures:well_dark_oak": true,
+		"mna:scatter/wistful_runesmith": true,
+		"dungeons_arise:illager_windmill": true,
+		"dungeons_arise:heavenly_conqueror": true,
+		"sweetmagic:broken_ruins_site_ice": false,
+		"nova_structures:illager_camp": true,
+		"nova_structures:firewatch_tower_cherry": true,
+		"railcraft:geode": true,
+		"sweetmagic:ruins_site_light": true,
+		"nova_structures:nether_skeleton_tower_soul": false,
+		"dungeons_arise:illager_fort": true,
+		"fossil:tar_site_tent_snowy": true,
+		"minecraft:ruined_portal_mountain": true,
+		"sweetmagic:broken_ruins_site_light": false,
+		"sweetmagic:moden_house": true,
+		"dungeons_arise:illager_corsair": true,
+		"nova_structures:tavern_cherry": true,
+		"dungeons_arise:jungle_tree_house": true,
+		"dimdoors:enclosed_endstone_gateway": false,
+		"chess:cncb_ew": true,
+		"dungeons_arise:illager_galley": true,
+		"dungeons_arise:typhon": true,
+		"sweetmagic:old_flugel_house": false,
+		"chess:weiqi_board": true,
+		"nova_structures:desert_ruins": true,
+		"nova_structures:hamlet": false,
+		"sweetmagic:submarine_ruins": true,
+		"nova_structures:firewatch_tower_swamp": true,
+		"nova_structures:firewatch_tower_savanna": true,
+		"mna:scatter/ritual_circle_forest": true,
+		"nova_structures:well_oak": true,
+		"sweetmagic:bonus": true,
+		"wythers:banyan_sparse_jungle": true,
+		"sweetmagic:giant_tree": false,
+		"minecraft:swamp_hut": true,
+		"dungeons_arise:mushroom_village": true,
+		"sweetmagic:wizard_library": false,
+		"nova_structures:well_jungle": true,
+		"tofucraft:tofu_village": false,
+		"dungeons_arise:aviary": false,
+		"minecraft:desert_pyramid": true,
+		"nova_structures:firewatch_tower_jungle": true,
+		"dimdoors:enclosed_red_sandstone_gateway": true,
+		"sweetmagic:house_ruin": false,
+		"dungeons_arise:plague_asylum": true,
+		"nova_structures:firewatch_tower_mangrove": true,
+		"chess:cncb_ns": true,
+		"minecraft:mineshaft_mesa": true,
+		"nova_structures:firewatch_tower_forest": true,
+		"wythers:baobab_tropical_forest": true,
+		"nova_structures:ruin_town": true,
+		"sweetmagic:sky_crystal": false,
+		"dimdoors:enclosed_gateway": true,
+		"minecraft:fortress": false,
+		"nova_structures:well_birch": true,
+		"mna:scatter/ritual_circle_desert": true,
+		"mna:scatter/ritual_circle_tundra": true,
+		"sweetmagic:large_labyrinth": false,
+		"fossil:anu_castle": false,
+		"nova_structures:tavern_desert": true,
+		"dungeons_arise:thornborn_towers": true,
+		"wythers:village_badlands_desert": true,
+		"nova_structures:nether_keep": false,
+		"fossil:tar_site_large": true,
+		"nova_structures:conduit_ruin": true,
+		"dungeons_arise:mechanical_nest": true,
+		"nova_structures:village_swamp": true,
+		"minecraft:ocean_ruin_warm": true,
+		"tofucraft:tofu_castle": false,
+		"fossil:aztec_weapon_shop": true,
+		"chess:wuziqi_board": true,
+		"dungeons_arise:abandoned_temple": true,
+		"minecraft:igloo": true,
+		"dungeons_arise:infested_temple": true,
+		"fossil:fossil_site_normal": true,
+		"chess:flight_chess_board": true,
+		"fossil:treasure_room": false,
+		"sweetmagic:historic_ruin_desert": false,
+		"nova_structures:skeleton_camp_crimson": false,
+		"nova_structures:illager_manor": true,
+		"minecraft:ruined_portal_swamp": true,
+		"minecraft:jungle_pyramid": true,
+		"minecraft:village_snowy": true,
+		"dungeons_arise:small_blimp": true,
+		"minecraft:ancient_city": true,
+		"sweetmagic:rewitch_tower": false,
+		"mna:caches/smallarcane_broken": true,
+		"sweetmagic:skyisland": true,
+		"nova_structures:bunker": true,
+		"mna:scatter/winter_tower": true,
+		"dungeons_arise:illager_campsite": true,
+		"dungeons_arise:scorched_mines": true,
+		"fossil:fossil_site_desert": true,
+		"nova_structures:firewatch_tower_taiga": true,
+		"sweetmagic:well_old": false,
+		"minecraft:ruined_portal_ocean": true,
+		"fossil:aztec_temple": true,
+		"nova_structures:badlands_miner_outpost": true,
+		"sweetmagic:wizard_fortress": false,
+		"nova_structures:piglin_camp": false,
+		"nova_structures:well_spruce": true,
+		"minecraft:village_desert": true,
+		"nova_structures:tavern_spruce": true,
+		"sweetmagic:laboratory": false,
+		"minecraft:ruined_portal_jungle": true,
+		"minecraft:pillager_outpost": true,
+		"dungeons_arise:coliseum": true,
+		"mna:scatter/potion_hut": true,
+		"nova_structures:nether_skeleton_tower_basalt": false,
+		"northstar:martian_base": false,
+		"dungeons_arise:giant_mushroom": true,
+		"sweetmagic:witch_house": true,
+		"nova_structures:wild_ruin": true,
+		"minecraft:trail_ruins": true,
+		"nova_structures:tavern_snowy": true,
+		"urushi:kakuriyo_village": false,
+		"dungeons_arise:heavenly_challenger": true,
+		"mna:faction/council_library": true,
+		"minecraft:village_plains": true,
+		"dungeons_arise:mushroom_mines": true,
+		"dimdoors:enclosed_mud_gateway": true,
+		"minecraft:stronghold": true,
+		"biomancy:keter_worm": true,
+		"sweetmagic:new_tomb": false,
+		"minecraft:shipwreck": true,
+		"minecraft:end_city": false,
+		"nova_structures:well_savana": true,
+		"nova_structures:village_jungle": true,
+		"urushi:wood_circle": false,
+		"dungeons_arise:undead_pirate_ship": true,
+		"mna:faction/demon_fortress": false,
+		"dungeons_arise:foundry": true,
+		"sweetmagic:skyland_old": false,
+		"nova_structures:nether_skeleton_tower_crimson": false,
+		"fossil:tar_site_small_snowy": true,
+		"wythers:village_badlands": true,
+		"wythers:baobab_dry_tropical_forest": true,
+		"minecraft:village_savanna": true,
+		"nova_structures:skeleton_camp_waste": false,
+		"dungeons_arise:shiraz_palace": true,
+		"sweetmagic:sky_bonus": false,
+		"sweetmagic:broken_ruins_site_fire": false,
+		"nova_structures:skeleton_camp_warped": false,
+		"sweetmagic:well": true,
+		"fossil:fossil_site_badlands": true,
+		"dungeons_arise:heavenly_rider": true,
+		"chess:mtcb_ns": true,
+		"mna:scatter/lonely_tower": true,
+		"dungeons_arise:monastery": true,
+		"urushi:sazare_ishi_1": false,
+		"nova_structures:tavern_oak": true,
+		"nova_structures:tavern_jungle": true,
+		"mna:caches/largearcane_broken": true,
+		"dungeons_arise:small_prairie_house": true,
+		"wythers:giant_fallen_log": true,
+		"sweetmagic:witch_large_house": false,
+		"urushi:kakuriyo_house": false,
+		"mna:faction/boss/fey_tree": true,
+		"sweetmagic:town_tower": true,
+		"dungeons_arise:lighthouse": true,
+		"fossil:hell_boat": false,
+		"sweetmagic:white_silver_house": false,
+		"nova_structures:tavern_birch": true,
+		"minecraft:ruined_portal": true,
+		"dungeons_arise:wishing_well": true,
+		"sweetmagic:wizard_house": false,
+		"nova_structures:nether_skeleton_tower_warped": false,
+		"wythers:el_dorado": true,
+		"sweetmagic:mineshaft": false,
+		"nova_structures:nether_port": false,
+		"sweetmagic:fluo_street_light": false,
+		"ribbits:ribbit_village": true,
+		"minecraft:monument": true,
+		"minecraft:mineshaft": true,
+		"nova_structures:illager_hideout": true,
+		"nova_structures:witch_villa": true,
+		"nova_structures:mangrove_witch_hut": true,
+		"dungeons_arise:bandit_village": true,
+		"wythers:village_wooded_badlands": true,
+		"dungeons_arise:merchant_campsite": true,
+		"mna:faction/boss/cathedral": true,
+		"dimdoors:enclosed_sandstone_gateway": true,
+		"nova_structures:firewatch_tower_dark_oak": true,
+		"tofucraft:tofu_ruins": false,
+		"urushi:shrine_portal": false,
+		"nova_structures:firewatch_tower_birch": true,
+		"sweetmagic:hanging_garden": false,
+		"sweetmagic:village": false,
+		"nova_structures:tavern_acacia": true,
+		"minecraft:shipwreck_beached": true,
+		"fossil:tar_site_large_snowy": true,
+		"nova_structures:jungle_ruins": true,
+		"fossil:fossil_site_snowy": true,
+		"sweetmagic:desert_mine": true,
+		"mna:scatter/research_outpost_swamp": true,
+		"dungeons_arise:mining_system": true,
+		"mna:faction/boss/demon_arena": false,
+		"urushi:sazare_ishi_2": false,
+		"dungeons_arise:bandit_towers": true,
+		"sweetmagic:tomb": true,
+		"biomancy:vault": true,
+		"sweetmagic:desert_quarry": false,
+		"sweetmagic:ruins_site_wind": true,
+		"sweetmagic:historic_ruin": false,
+		"minecraft:bastion_remnant": false,
+		"nova_structures:stray_fort": true,
+		"wythers:elephant_graveyard_fossil": true,
+		"sweetmagic:witch_tower": true,
+		"sweetmagic:ruins_site": true,
+		"biomancy:carcass_worm": true,
+		"fossil:egyptian_academy": true,
+		"tofucraft:zunda_tofu_village": false,
+		"nova_structures:piglin_outstation": false,
+		"dungeons_arise:greenwood_pub": true,
+		"nova_structures:undead_crypt": true,
+		"dimdoors:enclosed_prismarine_gateway": true,
+		"nova_structures:tavern_swamp": true,
+		"dungeons_arise:ceryneian_hind": true,
+		"fossil:tar_site_small": true,
+		"nova_structures:skeleton_camp_soul": false,
+		"dimdoors:enclosed_quartz_gateway": true,
+		"sweetmagic:labyrinth": true,
+		"sweetmagic:pyramid": false,
+		"dungeons_arise:bathhouse": true,
+		"dungeons_arise:mushroom_house": true,
+		"sweetmagic:sky_ruin": false,
+		"mna:scatter/respawn_altar": false,
+		"mna:faction/undead_crypt": true,
+		"mna:faction/boss/council_island": true
+	}
+}

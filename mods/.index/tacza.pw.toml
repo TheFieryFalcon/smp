@@ -1,0 +1,34 @@
+filename = 'taczaccel-omni-1.3.6.jar'
+name = '[TaCZ:Accel] | Timeless and Classics Zero Guns: Accelerated'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'taczaccel-omni-1.3.6.jar'
+
+[download]
+hash = 'c02815ae5ed6d73b6228d7d0a57b8d44ba1e46cb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9491082
+project-id = 1622154
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1353462'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1397967'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1627909'
+type = 'OPTIONAL'

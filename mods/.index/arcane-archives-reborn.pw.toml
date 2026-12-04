@@ -1,0 +1,26 @@
+filename = 'ArcaneArchives-1.0.2+Neoforge-1.20.1.jar'
+name = 'Arcane Archives: Reborn'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'ArcaneArchives-1.0.2+Neoforge-1.20.1.jar'
+
+[download]
+hash = 'a1d0aab3d3d9f9d9c7cea0bbe7593971c01e6980'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8985712
+project-id = 1696190
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '538392'
+type = 'REQUIRED'

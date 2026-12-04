@@ -1,0 +1,10 @@
+{
+ "blockName": "sample_mod_id:sample_block_name",
+ "property": "PropertyName",
+ "values": [
+  "sampleValue"
+ ],
+ "heat": "HOT",
+ "humidity": "NORMAL",
+ "airflow": "TIGHT"
+}

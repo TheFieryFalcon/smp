@@ -1,0 +1,19 @@
+filename = 'MTS Official Pack-1.20.1-V29.jar'
+name = 'Immersive Vehicles - Official Content Pack [OCP] - Planes & Cars'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '29'
+
+[download]
+hash = 'b7af0f74b3ad2eed9ec8100ec84e27781e43717f470dee5ecdee9cc8c572468179e2f05425315e04cce839f6f324122e83dd092c6d7e7967c03922d56086a700'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/C7TiPPJz/versions/PNN5h914/MTS Official Pack-1.20.1-V29.jar'
+
+[update.modrinth]
+mod-id = 'C7TiPPJz'
+version = 'PNN5h914'

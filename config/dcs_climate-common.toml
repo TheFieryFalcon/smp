@@ -1,0 +1,118 @@
+
+#========= Climate Setting ========
+#Setting for the climate function.
+[climate_config]
+	#Enable damage from hot or cold climate.
+	"Enable Climate Damage" = true
+	#Enables climate damage in peaceful mode.
+	"Enable Peaceful Climate Damage" = true
+	#Enables climate damage to mobs. If disabled, only the player will take damage.
+	"Enable Mob Climate Damage" = true
+	#Set difficulty of climate damage. 0:sweet 1:normal 2:bitter
+	#Range: 0 ~ 2
+	"Damage Difficulty" = 1
+	#Set the number of tick of entity update interval.
+	#Range: 20 ~ 3600
+	"Climate Damage Interval Tick" = 60
+	#Set the value of temperature variation. (Spring)
+	#Range: -5.6 ~ 200.0
+	"Spring Temperature" = 0.05
+	#Set the value of the temperature variation. (Summer)
+	#Range: -5.6 ~ 200.0
+	"Summer Temperature" = 0.4
+	#Set the value of the temperature variation. (Autumn)
+	#Range: -5.6 ~ 200.0
+	"Autumn Temperature" = 0.0
+	#Set the value of the temperature variation. (Winter)
+	#Range: -5.6 ~ 200.0
+	"Winter Temperature" = -0.4
+	#Set the value of the temperature variation. (Nether)
+	#Range: -5.6 ~ 200.0
+	"Nether Temperature" = 3.0
+	#Set the value of the temperature variation. (End)
+	#Range: -5.6 ~ 200.0
+	"End Temperature" = -3.0
+	#Set the value of the temperature drop dur to rain.
+	#Range: -5.6 ~ 200.0
+	"Rain Temperature" = -0.2
+	#Set the value of nighttime temperature drop.
+	#Range: -5.6 ~ 200.0
+	"Night Temperature" = -0.2
+
+#========= Hardmode Setting ========
+#Setting for Hard Mode.
+[hardmode_config]
+	#Set the temperature of Nether to maximum.
+	"Infernal Inferno" = true
+	#Enable humidity effect that affects the player's perceived temperature.
+	"Humidity Effect" = true
+	#Enable suffocation effect when mobs or players in tight space.
+	"Tight Effect" = false
+	#When enabled, the airflow in the room is TIGHT in deep caves (Y<0).
+	"Tight in Deep" = false
+	#The metal is refined in the more difficult heat treatment mode.
+	"Hardmode Metal Refining" = true
+	#Vegetable oil in a pan can spontaneously combust if it becomes overheated.
+	"Hardmode Tempura Fire" = true
+	#HaC crops will stop growing if the climate is not suitable.
+	"Hardmode Cropping" = true
+	#HaC wild crops spread to adjacent blocks.
+	"Hardmode Wild Crop Overgrouth" = false
+	#If the same crop is grown on the same farmland for multiple years, the crop will become diseased.
+	"Continuous Crop Failure" = false
+	#When enabled, EXP is consumed to cast the magic.
+	"Magic EXP Cost" = false
+	#Sets the amount of EXP consumed by magic. (When MagicEXPCost is enebled.)
+	#Range: 0 ~ 100
+	"Amount of EXP Cost" = 1
+
+#========= Block and Item Setting ========
+#Setting for block and item effects.
+[block_and_item_config]
+	#Enable to moisture farmland in WET humidity.
+	"Enable Farmland Effect" = true
+	#Enables the growth-promoting effect of vanilla crops.
+	"Enable Vanilla Crop Effect" = true
+	#Enables the climate to affect the snow layer.
+	"Enable Snow Layer Effect" = true
+	#*Optional* Enabling configs increases the load on the computer.
+	#Enable all climate smelting and vanilla smelting in drop item state.
+	"Enable Drop Item Smelting" = false
+	#The taste of crops varies depending on fertilizer and climate.
+	"Enable Unstable Crop Taste" = true
+	#Enable natural generation of common crops.
+	"Enable Common Crop Generation" = false
+	#Sets the wild crop generation rate per chunk. (If 0, it will not be generated.)
+	#Range: 0 ~ 100
+	"Amount of Crop Gen Rate" = 10
+	#Enable the lumberjack effect of HaC tree logs produced from seedlings.
+	"Enable Innate Lumberjack Effect" = true
+	#Enables leaf destruction with the lumberjack effect (green gold pendant).
+	"Enable Lunberjack Effect Break Leaves" = true
+	#Sets the limit for the number of blocks scanned by the lumberjack effect.
+	#Range: 32 ~ 8192
+	"Lumberjack Block Limit" = 2048
+	#Enable natural generation of custom springs in Overworld.
+	"Enable Custom Spring Generation" = true
+	#Sets the HaC springs generation rate per chunk. (0.X%. If 0, it will not be generated.)
+	#Range: 0 ~ 100
+	"Amount of Spring Gen Rate" = 3
+	#Enables displaying flavor text for items.
+	"Enable Item Flavor Text" = true
+	#Sets the EXP required to grow inactive color elements.
+	#Range: 1 ~ 10000
+	"Magic Element Grow EXP" = 1000
+
+#========= Internal Setting ========
+#Setting for other internal specifications.
+[internal_config]
+	#Adds an interval time when mobs attack wild animals.
+	"Enable Animal Hanting Interval" = false
+	#Set the interval minute when mobs attack wild animals.
+	#Range: 1 ~ 60
+	"Setting Hanting Interval" = 10
+	#Enable sharing potion effects with riding mob.
+	"Enable Sharing Potion Effect" = true
+	#Enables villagers to consume food to regain health.
+	"Enable Villager Eat Food" = true
+

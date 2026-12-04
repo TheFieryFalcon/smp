@@ -1,0 +1,10 @@
+useSounds = true
+resonatorComplete = true
+resonatorTicking = true
+brazierPickup = true
+#Range: 0.0 ~ 1.0
+resonatorVolume = 0.15
+usePrettyGUIs = true
+reverseTroveExtraction = false
+syncJeiSearch = false
+

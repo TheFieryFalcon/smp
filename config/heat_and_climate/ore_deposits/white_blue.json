@@ -1,0 +1,71 @@
+{
+  "veinName": "white_blue",
+  "color": "WHITE_BLUE",
+  "generateProbability": 30,
+  "altitude": -30,
+  "radius": 8,
+  "isDeep": true,
+  "layerStone": "minecraft:calcite",
+  "entries": [
+    {
+      "weight": 40,
+      "ore": "dcs_climate:main/stone_skarn",
+      "ore2": "dcs_climate:main/ore_larimar",
+      "ore3": "dcs_climate:main/ore_aquamarine",
+      "hasSecondary": true,
+      "hasTertiary": true,
+      "probability1": 10,
+      "probability2": 2
+    },
+    {
+      "weight": 10,
+      "ore": "dcs_climate:main/ore_white",
+      "ore2": "dcs_climate:main/ore_white",
+      "ore3": "dcs_climate:main/ore_white",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 10,
+      "ore": "dcs_climate:main/ore_blue",
+      "ore2": "dcs_climate:main/ore_blue",
+      "ore3": "dcs_climate:main/ore_blue",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 15,
+      "ore": "dcs_climate:main/ore_white_deep",
+      "ore2": "dcs_climate:main/ore_white_deep",
+      "ore3": "dcs_climate:main/ore_white_deep",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 15,
+      "ore": "dcs_climate:main/ore_blue_deep",
+      "ore2": "dcs_climate:main/ore_blue_deep",
+      "ore3": "dcs_climate:main/ore_blue_deep",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 10,
+      "ore": "minecraft:calcite",
+      "ore2": "minecraft:calcite",
+      "ore3": "minecraft:calcite",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    }
+  ]
+}

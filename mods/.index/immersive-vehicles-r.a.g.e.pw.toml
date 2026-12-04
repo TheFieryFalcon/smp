@@ -1,0 +1,22 @@
+filename = 'R.A.G.E 3.0_beta2_1.16.5-26.1.jar'
+name = '[Immersive Vehicles] R.A.G.E - Best cars to drive!'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.16.5', '1.18.2', '1.19.2', '1.20.1', '1.21.1', '26.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'V3.0beta2'
+
+[download]
+hash = '362593b1ca8722fd58c4654cac3c8fed1e3010504b1c5a3ea82f63834298e7eb04766fd1b423f3d6a463f91bfcfa60ca6e0ad09cfccaf22956e91fc05a594ace'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/U9grspy8/versions/8RnEiCxv/R.A.G.E 3.0_beta2_1.16.5-26.1.jar'
+
+[update.modrinth]
+mod-id = 'U9grspy8'
+version = '8RnEiCxv'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BCzBuhJ5'
+type = 'REQUIRED'

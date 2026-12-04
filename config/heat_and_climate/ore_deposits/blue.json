@@ -1,0 +1,31 @@
+{
+  "veinName": "blue",
+  "color": "BLUE",
+  "generateProbability": 60,
+  "altitude": 20,
+  "radius": 4,
+  "isDeep": false,
+  "layerStone": "minecraft:calcite",
+  "entries": [
+    {
+      "weight": 50,
+      "ore": "minecraft:calcite",
+      "ore2": "dcs_climate:main/ore_fluorite",
+      "ore3": "minecraft:calcite",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 5,
+      "probability2": 0
+    },
+    {
+      "weight": 50,
+      "ore": "dcs_climate:main/ore_blue",
+      "ore2": "dcs_climate:main/ore_blue",
+      "ore3": "dcs_climate:main/ore_blue",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    }
+  ]
+}

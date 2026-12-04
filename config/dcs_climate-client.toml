@@ -1,0 +1,45 @@
+
+#========= Render Setting ========
+#Setting for rendering
+[render_config]
+	#Gives some additional tooltips to the item.
+	"Show Additional Tooltips" = true
+	#Display taste level in tooltips for non-HaC items.
+	"Show Food Taste Tooltips" = true
+	#Set the screen effect when climate damage occurs.
+	"Show Damage Effect" = true
+	#Show climate info on HUD.
+	"Show Climate HUD" = true
+	#Disable potion effects particles in first person view.
+	"Disable potion particles in FPV" = true
+
+#======== HUD Setting ========
+#Setting for the HUD display.
+[hud_config]
+	#Select a color number for the climate HUD.
+	#Range: 0 ~ 4
+	"HUD Color Select" = 0
+	#Show biome name in the climate HUD.
+	"HUD Biome Name" = true
+	#Show biome temperature in the climate HUD.
+	"HUD Biome Temp" = true
+	# Adjust the display position of the HUD.
+	#Range: -100 ~ 400
+	"HUD X Offset" = 3
+	# Adjust the display position of the HUD.
+	#Range: -100 ~ 240
+	"HUD Y Offset" = 160
+
+#======== Keybind Setting ========
+#Setting for the keybind.
+[key_config]
+	# Set the key to switch HUD design. default:R-shift
+	#Range: 32 ~ 348
+	"HUD Switch Key" = 344
+	# Sets the using charm effect key. default:X
+	#Range: 32 ~ 348
+	"Charm Using Key" = 88
+	# Sets the using item tooltip expantion. default:L-shift
+	#Range: 32 ~ 348
+	"Item Tooltip Key" = 340
+

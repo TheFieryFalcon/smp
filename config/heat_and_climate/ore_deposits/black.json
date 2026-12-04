@@ -1,0 +1,41 @@
+{
+  "veinName": "black",
+  "color": "BLACK",
+  "generateProbability": 60,
+  "altitude": 40,
+  "radius": 4,
+  "isDeep": false,
+  "layerStone": "minecraft:clay",
+  "entries": [
+    {
+      "weight": 50,
+      "ore": "dcs_climate:main/stone_mud",
+      "ore2": "dcs_climate:main/ore_jet",
+      "ore3": "dcs_climate:main/stone_mud",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 5,
+      "probability2": 0
+    },
+    {
+      "weight": 30,
+      "ore": "dcs_climate:main/ore_black",
+      "ore2": "dcs_climate:main/ore_black",
+      "ore3": "dcs_climate:main/ore_black",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 20,
+      "ore": "minecraft:coal_ore",
+      "ore2": "minecraft:coal_ore",
+      "ore3": "minecraft:coal_ore",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    }
+  ]
+}

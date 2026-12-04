@@ -1,0 +1,71 @@
+{
+  "veinName": "blue_black",
+  "color": "BLUE_BLACK",
+  "generateProbability": 30,
+  "altitude": -30,
+  "radius": 8,
+  "isDeep": true,
+  "layerStone": "dcs_climate:main/stone_mud",
+  "entries": [
+    {
+      "weight": 40,
+      "ore": "dcs_climate:main/stone_hornfels",
+      "ore2": "dcs_climate:main/ore_iolite",
+      "ore3": "dcs_climate:main/ore_opal",
+      "hasSecondary": true,
+      "hasTertiary": true,
+      "probability1": 10,
+      "probability2": 2
+    },
+    {
+      "weight": 10,
+      "ore": "dcs_climate:main/ore_black",
+      "ore2": "dcs_climate:main/ore_black",
+      "ore3": "dcs_climate:main/ore_black",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 10,
+      "ore": "dcs_climate:main/ore_blue",
+      "ore2": "dcs_climate:main/ore_blue",
+      "ore3": "dcs_climate:main/ore_blue",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 15,
+      "ore": "dcs_climate:main/ore_black_deep",
+      "ore2": "dcs_climate:main/ore_black_deep",
+      "ore3": "dcs_climate:main/ore_black_deep",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 15,
+      "ore": "dcs_climate:main/ore_blue_deep",
+      "ore2": "dcs_climate:main/ore_blue_deep",
+      "ore3": "dcs_climate:main/ore_blue_deep",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 10,
+      "ore": "dcs_climate:main/stone_mud",
+      "ore2": "dcs_climate:main/ore_jet",
+      "ore3": "dcs_climate:main/stone_mud",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 5,
+      "probability2": 0
+    }
+  ]
+}

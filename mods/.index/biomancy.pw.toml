@@ -1,0 +1,34 @@
+filename = 'biomancy-neoforge-1.20.1-2.9.8.1-alpha.0.jar'
+name = 'Biomancy'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Alpha'
+x-prismlauncher-version-number = 'Biomancy 2.9.8.1-alpha.0'
+
+[download]
+hash = '1bd1a270f9c974296ff4000fabe117eafd3fa6f2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7417643
+project-id = 492939
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '319596'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '250419'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'

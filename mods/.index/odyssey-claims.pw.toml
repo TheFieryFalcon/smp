@@ -1,0 +1,22 @@
+filename = 'cadmus-forge-1.20.1-1.0.8.jar'
+name = 'Odyssey Claims'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Forge] Cadmus 1.0.8'
+
+[download]
+hash = 'af2422495a8e5e271f4b2b729c0eb1e85b5bda49'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5263334
+project-id = 845832
+
+[[x-prismlauncher-dependencies]]
+addonId = '570073'
+type = 'REQUIRED'

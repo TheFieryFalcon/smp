@@ -1,0 +1,19 @@
+filename = 'claysoldiers-1.20.1-1.0.0.jar'
+name = 'Clay Soliders Reborn'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '8be1a8999bf6d0e36817b2151c485b31aefd1caee32a335e123fc705e3cce73952b28a3268d3f4ab31b2da389f6c4fdd38b8b9d960cedc3d210018e4a147a230'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VT5YuWDh/versions/XNkfupdn/claysoldiers-1.20.1-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'VT5YuWDh'
+version = 'XNkfupdn'

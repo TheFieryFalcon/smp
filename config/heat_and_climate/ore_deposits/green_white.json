@@ -1,0 +1,71 @@
+{
+  "veinName": "green_white",
+  "color": "GREEN_WHITE",
+  "generateProbability": 30,
+  "altitude": -30,
+  "radius": 8,
+  "isDeep": true,
+  "layerStone": "minecraft:granite",
+  "entries": [
+    {
+      "weight": 40,
+      "ore": "dcs_climate:main/stone_greisen",
+      "ore2": "dcs_climate:main/ore_heliodor",
+      "ore3": "dcs_climate:main/ore_topaz",
+      "hasSecondary": true,
+      "hasTertiary": true,
+      "probability1": 10,
+      "probability2": 2
+    },
+    {
+      "weight": 10,
+      "ore": "dcs_climate:main/ore_white",
+      "ore2": "dcs_climate:main/ore_white",
+      "ore3": "dcs_climate:main/ore_white",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 10,
+      "ore": "dcs_climate:main/ore_green",
+      "ore2": "dcs_climate:main/ore_green",
+      "ore3": "dcs_climate:main/ore_green",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 15,
+      "ore": "dcs_climate:main/ore_white_deep",
+      "ore2": "dcs_climate:main/ore_white_deep",
+      "ore3": "dcs_climate:main/ore_white_deep",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 15,
+      "ore": "dcs_climate:main/ore_green_deep",
+      "ore2": "dcs_climate:main/ore_green_deep",
+      "ore3": "dcs_climate:main/ore_green_deep",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    },
+    {
+      "weight": 10,
+      "ore": "minecraft:granite",
+      "ore2": "minecraft:granite",
+      "ore3": "minecraft:granite",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    }
+  ]
+}

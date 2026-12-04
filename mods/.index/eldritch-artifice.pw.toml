@@ -1,0 +1,26 @@
+filename = 'eldritchartifice-0.12.4-alpha.jar'
+name = 'Eldritch Artifice'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'eldritch artifice v0.12.4'
+
+[download]
+hash = 'bf940dddf88b6d5ef8dbd76ae5a2a27f812ca10d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9217382
+project-id = 1717201
+
+[[x-prismlauncher-dependencies]]
+addonId = '284876'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '406360'
+type = 'REQUIRED'

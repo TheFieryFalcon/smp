@@ -1,0 +1,30 @@
+filename = 'theoneprobe-1.20.1-10.0.5.jar'
+name = 'The One Probe'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'TheOneProbe - 1.20.1-10.0.5'
+
+[download]
+hash = '48705c66eeee44c2232ff263f898fb9f3fafb982'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9523565
+project-id = 245211
+
+[[x-prismlauncher-dependencies]]
+addonId = '227083'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '270789'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '244651'
+type = 'OPTIONAL'

@@ -1,0 +1,31 @@
+{
+  "veinName": "red",
+  "color": "RED",
+  "generateProbability": 60,
+  "altitude": 20,
+  "radius": 4,
+  "isDeep": false,
+  "layerStone": "minecraft:red_sandstone",
+  "entries": [
+    {
+      "weight": 60,
+      "ore": "dcs_climate:main/stone_gypsum",
+      "ore2": "dcs_climate:main/ore_desertrose",
+      "ore3": "dcs_climate:main/stone_gypsum",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 5,
+      "probability2": 0
+    },
+    {
+      "weight": 40,
+      "ore": "dcs_climate:main/ore_red",
+      "ore2": "dcs_climate:main/ore_red",
+      "ore3": "dcs_climate:main/ore_red",
+      "hasSecondary": false,
+      "hasTertiary": false,
+      "probability1": 0,
+      "probability2": 0
+    }
+  ]
+}

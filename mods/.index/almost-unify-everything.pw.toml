@@ -1,0 +1,22 @@
+filename = 'unifyeverything-1.20.1-1.0.2.9.jar'
+name = 'Almost Unify Everything'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'unifyeverything-1.20.1-1.0.2.9.jar'
+
+[download]
+hash = '9756781358351f03410a98ec3584cd731589c282'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5829724
+project-id = 1119261
+
+[[x-prismlauncher-dependencies]]
+addonId = '633823'
+type = 'REQUIRED'

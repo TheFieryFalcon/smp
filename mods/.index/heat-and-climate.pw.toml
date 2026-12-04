@@ -1,0 +1,19 @@
+filename = 'HeatAndClimate-1.20.1-v5.0.6.jar'
+name = 'Heat And Climate'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'HeatAndClimate-1.20.1-v5.0.6.jar'
+
+[download]
+hash = 'f8e5dab4794c54fb3cff27ac6e814778bb416d38'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9322626
+project-id = 296096

@@ -1,0 +1,51 @@
+{
+  "veinName": "nether",
+  "color": "NETHER",
+  "generateProbability": 30,
+  "altitude": 60,
+  "radius": 8,
+  "isDeep": false,
+  "layerStone": "minecraft:netherrack",
+  "entries": [
+    {
+      "weight": 40,
+      "ore": "dcs_climate:main/stone_schist_nether",
+      "ore2": "dcs_climate:main/ore_dragonseye",
+      "ore3": "dcs_climate:main/stone_schist_nether",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 3,
+      "probability2": 0
+    },
+    {
+      "weight": 20,
+      "ore": "dcs_climate:main/ore_red",
+      "ore2": "dcs_climate:main/ore_red_deep",
+      "ore3": "dcs_climate:main/ore_red",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 20,
+      "probability2": 0
+    },
+    {
+      "weight": 20,
+      "ore": "dcs_climate:main/ore_black",
+      "ore2": "dcs_climate:main/ore_black_deep",
+      "ore3": "dcs_climate:main/ore_black",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 20,
+      "probability2": 0
+    },
+    {
+      "weight": 20,
+      "ore": "minecraft:netherrack",
+      "ore2": "dcs_climate:main/stone_sulfur",
+      "ore3": "minecraft:netherrack",
+      "hasSecondary": true,
+      "hasTertiary": false,
+      "probability1": 40,
+      "probability2": 0
+    }
+  ]
+}

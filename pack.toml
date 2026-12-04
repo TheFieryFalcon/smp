@@ -9,8 +9,8 @@ hash-format = "sha256"
 hash = "c4e577d46bf88f811613f0e8742947f334d733f14a355cebeaf4bb689772b7f6"
 
 [versions]
+forge = "47.4.29"
 minecraft = "1.20.1"
-neoforge = "47.1.106"
 
 [options]
 acceptable-game-versions = ["1.20.1"]

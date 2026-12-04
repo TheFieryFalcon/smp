@@ -1,0 +1,13 @@
+name = "Immersive Flight Simulator [IFS] - Immersive Vehicles content pack"
+filename = "Immersive-Flight-Simulator 2.1.2 16-20.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ea21e1dd79467e4bf88041371c8963f34a6e7912"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8503855
+project-id = 1381045

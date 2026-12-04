@@ -1,0 +1,13 @@
+name = "The One Probe"
+filename = "theoneprobe-1.20.1-10.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "48705c66eeee44c2232ff263f898fb9f3fafb982"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9523565
+project-id = 245211

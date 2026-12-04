@@ -1,0 +1,13 @@
+name = "Saro´s Road Blocks"
+filename = "Saros-Road-Blocks-Forge-1.20.1-5.16.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0c0802bcee21b992700dbacbb613e38d775dc355"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9429041
+project-id = 711583

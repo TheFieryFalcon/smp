@@ -65,6 +65,10 @@ file = "config/compasstomap-common.toml"
 hash = "cfbc8249de4b4afbc04621cbeda8d756b1b62799aca273d9a706f0215473f73f"
 
 [[files]]
+file = "config/connectiblechains.toml"
+hash = "ee67bf5b38d9b1d68f51fb369d6f106ed687c1570d018985c5670f2279a570dd"
+
+[[files]]
 file = "config/connector.json"
 hash = "060e296a5fddce603e50034e3cdb6059c3a0e122d0aae3d85a0523341c82ea22"
 
@@ -466,11 +470,11 @@ hash = "14870f7731fe7381871e17a10d3cb962a041f31ae613cf6872e9debd20775a8c"
 
 [[files]]
 file = "config/plasmovoice/client.toml"
-hash = "94098de313ed4c19ce48dc1a8e41cccefeba20b701d4503833b009c4dd9fd21e"
+hash = "cdf970066db8924a73f9c7e041a89158a9ba9ffa07f995f183287e738372915c"
 
 [[files]]
 file = "config/plasmovoice/meta_cache.json"
-hash = "3e3e6a7326a8b1891189b0217ac38fc97c060ff73992b316ee84cf493864f7de"
+hash = "b8def260166bfa2bd99088c17b5c48d8cda9a6c4b92009a48fcdb37dbd872c95"
 
 [[files]]
 file = "config/plasmovoice/server/config.toml"
@@ -666,7 +670,7 @@ hash = "a59667baa54738c1b294393a9b3652bcf7d392cdb8cba1c08a8006885b18e919"
 
 [[files]]
 file = "config/roughlyenoughitems/config.json5"
-hash = "bcc57736b4f78938c24e485929785092061263bc449c352ff2eb156639df686c"
+hash = "1de96cffe4c262f6901d0504fa370373441cd54d848955307bf61d408744e64a"
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5"
@@ -678,11 +682,11 @@ hash = "ba8ab48fe905955450cdcb5e04dab9b39ecdc5cec51c8ca3740a1546b7bae387"
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties"
-hash = "1b6a676bf68a9959f1ab8e4fe524ad3df291c40dd7507ec1ba2f5cb8c39e52af"
+hash = "513f88b04a34ba4d7e21c50338f5d59cafc80f11e7283b9f6ab910b5178b860f"
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties"
-hash = "98e9b44f2e3505de839c7e550e301fd7342d1e2673043a612bbed768ba79ac51"
+hash = "0fe9e81408a5f36a802745d617bc13d9e8cbb1ab481c6f8402b834d7e9b2d283"
 
 [[files]]
 file = "config/saros_road_blocks_mod-common.toml"
@@ -934,11 +938,6 @@ hash = "fee58a333eaf51d4862fee34fe8ba7cb70140500023e06aca3c9fcf0e0f34719"
 metafile = true
 
 [[files]]
-file = "mods/create-tacz-automation.pw.toml"
-hash = "ede39a5a2d5c7b934069ff3bbf322e10ea0ba95c4a55bf2e4b4b899ad243068c"
-metafile = true
-
-[[files]]
 file = "mods/create.pw.toml"
 hash = "9d7971a7af2ff4a96a0e5aede76f9cf8dc978da601e2754f79d6ec8631125bb9"
 metafile = true
@@ -999,6 +998,11 @@ hash = "a1575677daaaf6ea6dac12e5a10073e34025e5ca2c35b6d36ad4a5a0edbc0e82"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "724ef5d1976e623bccf155159410708893b16fb1f35911ab7911ef6f047552ad"
+metafile = true
+
+[[files]]
 file = "mods/expanded-ecosphere.pw.toml"
 hash = "b239213b05549a5a767022bb68c058b329f4f78a58deaab139301c4c0f42ca21"
 metafile = true
@@ -1049,6 +1053,11 @@ hash = "2824dc467b0b0931119e45ab2c617e4c5335b4f7bdd07856912c1fe724d7fc93"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
+metafile = true
+
+[[files]]
 file = "mods/journeymap.pw.toml"
 hash = "d0ee92431583a1bf9ec07c83b79c4542dd4421d78234df782e805056398ff30e"
 metafile = true
@@ -1091,6 +1100,11 @@ metafile = true
 [[files]]
 file = "mods/mantle.pw.toml"
 hash = "87794d8ea2eefedf0c045fdfc9bb70b97f2b40130b95e61af773dfbbcd4205a1"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "97a0aa0bfbad2bc5ae3e3454033df72c54b0e3ad45b95ecde451804a77a9eb0b"
 metafile = true
 
 [[files]]
@@ -1234,16 +1248,6 @@ hash = "70acbe76903121faa88da57c77a8a1eada9c0e4b58143abb8ccd57b766b14148"
 metafile = true
 
 [[files]]
-file = "mods/roughly-enough-items-hacks.pw.toml"
-hash = "7a39d6d8faddf9ac5f10aa1b3c271b8dc27b1f79531bdbeefb8d268b68e9eef5"
-metafile = true
-
-[[files]]
-file = "mods/roughly-enough-items.pw.toml"
-hash = "e38945b50b973d994c16480820661aada73212ed7e60fafdbf17b0e7f6740378"
-metafile = true
-
-[[files]]
 file = "mods/saro-s-road-blocks-mod.pw.toml"
 hash = "91d77a151738d2b5145bbc444e1d1e0d6c7d3a95410d2b458af2698cbad8c297"
 metafile = true
@@ -1271,6 +1275,11 @@ metafile = true
 [[files]]
 file = "mods/sweetmagic.pw.toml"
 hash = "6287983a61918617a8f406d8ea351fee56d719fb865a443ec2107a3289644add"
+metafile = true
+
+[[files]]
+file = "mods/tacz-create.pw.toml"
+hash = "e417ff955d6d43c4df74f7859be0dbddf406d33e67c643150b5befd60a2f09fc"
 metafile = true
 
 [[files]]
@@ -1362,3 +1371,7 @@ metafile = true
 file = "mods/ziplines-rezipped.pw.toml"
 hash = "03cc35e556fffe1cc025478cbe6c7e84d50daf079332034e36296d848c8a6781"
 metafile = true
+
+[[files]]
+file = "usercache.json"
+hash = "cb901e79835ccb39255445e37e8dbde55127bdafbbf3b70e6454930c1040765e"

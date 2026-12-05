@@ -1,0 +1,7 @@
+/** Quanpack EMI settings: light vanilla-style panels instead of the dark transparent default. */
+ui {
+	left-sidebar-theme: vanilla;
+	right-sidebar-theme: vanilla;
+	top-sidebar-theme: vanilla;
+	bottom-sidebar-theme: vanilla;
+}

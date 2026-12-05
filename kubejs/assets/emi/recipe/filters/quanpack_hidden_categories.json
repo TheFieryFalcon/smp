@@ -1,0 +1,13 @@
+{
+  "filters": [
+    { "category": "create:fan_smoking" },
+    { "category": "create:fan_blasting" },
+    { "category": "create:fan_haunting" },
+    { "category": "create:automatic_shapeless" },
+    { "category": "create:automatic_shaped" },
+    { "category": "tacz:gun_smith_table/tacz_ammo_workbench" },
+    { "category": "fossil:worktable" },
+    { "category": "emi:tag" },
+    { "category": "emi:anvil_repairing" }
+  ]
+}

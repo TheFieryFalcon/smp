@@ -1,0 +1,9 @@
+{
+  "filters": [
+    "cb_microblock:microblock",
+    "quark:seed_pouch"
+  ],
+  "added": [
+    { "stack": "item:quark:seed_pouch" }
+  ]
+}

@@ -25,7 +25,7 @@ icon.png
 # Jars that packwiz downloads from the .pw.toml files
 mods/*.jar
 !mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar
-!mods/skyplaceholder-1.0.2.jar
+!mods/skyplaceholder-1.1.0.jar
 mods/.connector/
 mods/.index/
 config/QuantifiedAPI/cache/

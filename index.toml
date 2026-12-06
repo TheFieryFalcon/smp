@@ -65,6 +65,10 @@ file = "config/compasstomap-common.toml"
 hash = "cfbc8249de4b4afbc04621cbeda8d756b1b62799aca273d9a706f0215473f73f"
 
 [[files]]
+file = "config/connectiblechains.toml"
+hash = "ee67bf5b38d9b1d68f51fb369d6f106ed687c1570d018985c5670f2279a570dd"
+
+[[files]]
 file = "config/connector.json"
 hash = "060e296a5fddce603e50034e3cdb6059c3a0e122d0aae3d85a0523341c82ea22"
 
@@ -162,11 +166,11 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+hash = "b78e1a745d5080dc2e50dd192982aeb59f32b1645626b77ac38a2b725ea52122"
 
 [[files]]
 file = "config/emi.css"
-hash = "7b8c49948911dcfb23068de7d2aa2b736c2740bb2123f33de7f4bc4287a7b00b"
+hash = "92c87633286d3a54ca7c823dc778e7bfee76e21976a33f54dc536baba88c718e"
 
 [[files]]
 file = "config/essential-mod-partner/config.json"
@@ -317,6 +321,30 @@ file = "config/heat_and_climate/ore_deposits/white_blue.json"
 hash = "eacf37244933ca4814535734dc1cedf86d5943e1966546b7e519b759f71c19b9"
 
 [[files]]
+file = "config/jei/blacklist.json"
+hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "73a006a720e58ed98177e641d36465dbb5bb3c1d49399957d3420a7f7c0dd586"
+
+[[files]]
 file = "config/kleeslabs-common.toml"
 hash = "b630e660d677e22c694d5b87b5f2da9d8029e2a0ca9cbecbcdb6a774eae6e5c0"
 
@@ -335,6 +363,10 @@ hash = "c056a537b6cbc9cf4c49f29ec98480537a68932e412f7c5dbd7f0a70bee69ce4"
 [[files]]
 file = "config/mantle-client.toml"
 hash = "610c9fdab3f48d2e8ab962afcf80bea465fa60570827bd56880c2943230817b4"
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
 
 [[files]]
 file = "config/mna-client.toml"
@@ -374,7 +406,7 @@ hash = "c64204b383a12f3a1b2d4320c54c9bee06c2294674db79e053379c2c321c61ab"
 
 [[files]]
 file = "config/mtsconfigclient.json"
-hash = "24d8e996854169a0c0cfb69c7d27d31c638dc1e5de3a7db8e8d422cf93ad7d9c"
+hash = "565127f1b80eefa584be61bed8c94eee5728905629916f1f8bbe8adbb735e54f"
 
 [[files]]
 file = "config/northstar-client.toml"
@@ -474,7 +506,7 @@ hash = "94098de313ed4c19ce48dc1a8e41cccefeba20b701d4503833b009c4dd9fd21e"
 
 [[files]]
 file = "config/plasmovoice/meta_cache.json"
-hash = "3e3e6a7326a8b1891189b0217ac38fc97c060ff73992b316ee84cf493864f7de"
+hash = "56d62d6b6ba8186ca0518828d6e10fdbfaf61cf08098f2c7c4f132cae9e08c1c"
 
 [[files]]
 file = "config/plasmovoice/server/config.toml"

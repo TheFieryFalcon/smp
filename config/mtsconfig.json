@@ -257,25 +257,53 @@
     "comment5": "The first entry in the list is the registered fluid name, while the second entry will be the displayed name.  Only use the first name, as the second name changes based on game language settings.",
     "fuels": {
       "diesel": {
-        "biofuel": 1.0
+        "biofuel": 1.0,
+        "hydrocarbon": 1.0,
+        "hydrogen": 1.0,
+        "liquid_hydrogen": 1.0,
+        "methane": 1.0
       },
       "furnace": {
-        "biofuel": 1.0
+        "biofuel": 1.0,
+        "hydrocarbon": 1.0,
+        "hydrogen": 1.0,
+        "liquid_hydrogen": 1.0,
+        "methane": 1.0
       },
       "brewing_stand": {
-        "biofuel": 1.0
+        "biofuel": 1.0,
+        "hydrocarbon": 1.0,
+        "hydrogen": 1.0,
+        "liquid_hydrogen": 1.0,
+        "methane": 1.0
       },
       "avgas": {
-        "biofuel": 1.0
+        "biofuel": 1.0,
+        "hydrocarbon": 1.0,
+        "hydrogen": 1.0,
+        "liquid_hydrogen": 1.0,
+        "methane": 1.0
       },
       "gasoline": {
-        "biofuel": 1.0
+        "biofuel": 1.0,
+        "hydrocarbon": 1.0,
+        "hydrogen": 1.0,
+        "liquid_hydrogen": 1.0,
+        "methane": 1.0
       },
       "jet": {
-        "biofuel": 1.0
+        "biofuel": 1.0,
+        "hydrocarbon": 1.0,
+        "hydrogen": 1.0,
+        "liquid_hydrogen": 1.0,
+        "methane": 1.0
       },
       "electricity": {
-        "biofuel": 1.0
+        "biofuel": 1.0,
+        "hydrocarbon": 1.0,
+        "hydrogen": 1.0,
+        "liquid_hydrogen": 1.0,
+        "methane": 1.0
       }
     },
     "lastLoadedFluids": {

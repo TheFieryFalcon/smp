@@ -402,7 +402,7 @@ hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "f80ba66e7bcd4d0bd7c8615c628430bc12044c16d78401cf675127c9b2690421"
+hash = "24f60f4bdac76405a5269b8aaf24ae4c82f023f219854ac8484170ba13fa7ddd"
 
 [[files]]
 file = "config/mtsconfigclient.json"

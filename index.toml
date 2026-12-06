@@ -166,7 +166,11 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+hash = "b78e1a745d5080dc2e50dd192982aeb59f32b1645626b77ac38a2b725ea52122"
+
+[[files]]
+file = "config/emi.css"
+hash = "92c87633286d3a54ca7c823dc778e7bfee76e21976a33f54dc536baba88c718e"
 
 [[files]]
 file = "config/essential-mod-partner/config.json"
@@ -317,6 +321,30 @@ file = "config/heat_and_climate/ore_deposits/white_blue.json"
 hash = "eacf37244933ca4814535734dc1cedf86d5943e1966546b7e519b759f71c19b9"
 
 [[files]]
+file = "config/jei/blacklist.json"
+hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "73a006a720e58ed98177e641d36465dbb5bb3c1d49399957d3420a7f7c0dd586"
+
+[[files]]
 file = "config/kleeslabs-common.toml"
 hash = "b630e660d677e22c694d5b87b5f2da9d8029e2a0ca9cbecbcdb6a774eae6e5c0"
 
@@ -335,6 +363,10 @@ hash = "c056a537b6cbc9cf4c49f29ec98480537a68932e412f7c5dbd7f0a70bee69ce4"
 [[files]]
 file = "config/mantle-client.toml"
 hash = "610c9fdab3f48d2e8ab962afcf80bea465fa60570827bd56880c2943230817b4"
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
 
 [[files]]
 file = "config/mna-client.toml"
@@ -374,7 +406,7 @@ hash = "c64204b383a12f3a1b2d4320c54c9bee06c2294674db79e053379c2c321c61ab"
 
 [[files]]
 file = "config/mtsconfigclient.json"
-hash = "24d8e996854169a0c0cfb69c7d27d31c638dc1e5de3a7db8e8d422cf93ad7d9c"
+hash = "565127f1b80eefa584be61bed8c94eee5728905629916f1f8bbe8adbb735e54f"
 
 [[files]]
 file = "config/northstar-client.toml"
@@ -470,11 +502,11 @@ hash = "14870f7731fe7381871e17a10d3cb962a041f31ae613cf6872e9debd20775a8c"
 
 [[files]]
 file = "config/plasmovoice/client.toml"
-hash = "cdf970066db8924a73f9c7e041a89158a9ba9ffa07f995f183287e738372915c"
+hash = "94098de313ed4c19ce48dc1a8e41cccefeba20b701d4503833b009c4dd9fd21e"
 
 [[files]]
 file = "config/plasmovoice/meta_cache.json"
-hash = "b8def260166bfa2bd99088c17b5c48d8cda9a6c4b92009a48fcdb37dbd872c95"
+hash = "56d62d6b6ba8186ca0518828d6e10fdbfaf61cf08098f2c7c4f132cae9e08c1c"
 
 [[files]]
 file = "config/plasmovoice/server/config.toml"
@@ -665,30 +697,6 @@ file = "config/ribbits-options.json"
 hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 
 [[files]]
-file = "config/roughlyenoughitems/collapsible.json5"
-hash = "a59667baa54738c1b294393a9b3652bcf7d392cdb8cba1c08a8006885b18e919"
-
-[[files]]
-file = "config/roughlyenoughitems/config.json5"
-hash = "1de96cffe4c262f6901d0504fa370373441cd54d848955307bf61d408744e64a"
-
-[[files]]
-file = "config/roughlyenoughitems/favorites.json5"
-hash = "e59145e48771c35c5e925840089f84f092e1e86fb282b75770e8acc75e6d4c8f"
-
-[[files]]
-file = "config/roughlyenoughitems/hints.json"
-hash = "ba8ab48fe905955450cdcb5e04dab9b39ecdc5cec51c8ca3740a1546b7bae387"
-
-[[files]]
-file = "config/roughlyenoughitems/pinyin.properties"
-hash = "513f88b04a34ba4d7e21c50338f5d59cafc80f11e7283b9f6ab910b5178b860f"
-
-[[files]]
-file = "config/roughlyenoughitems/pinyin_double.properties"
-hash = "0fe9e81408a5f36a802745d617bc13d9e8cbb1ab481c6f8402b834d7e9b2d283"
-
-[[files]]
 file = "config/saros_road_blocks_mod-common.toml"
 hash = "be682ec7eefbd1b497cc6ce5a94e93347dd26a62b61312c86ece5b08ad778092"
 
@@ -785,8 +793,20 @@ file = "config/zipline.json"
 hash = "0e4dbde7a8b4b31df8537537c91a6853d4902c89c433d00b3f373c80a42ed7f5"
 
 [[files]]
+file = "emi.json"
+hash = "03f5d40b509625fb5cb9ffbc4f4062697b63db0f7e699cb8055324769d041b91"
+
+[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/assets/emi/index/stacks/quanpack_hidden.json"
+hash = "68ba954874e12c531f8236fc91aab488bd501d1854c940ed56d46a4c28337d07"
+
+[[files]]
+file = "kubejs/assets/emi/recipe/filters/quanpack_hidden_categories.json"
+hash = "7d6400235b611637c7cff3b02702a967dab4f6161c48b9dd829917bb4f848f79"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
@@ -905,6 +925,11 @@ metafile = true
 [[files]]
 file = "mods/compass-to-map.pw.toml"
 hash = "7483aeaa0b8f71192dec795f29ca37b3c3cc1cdd00e44ca5495709c9ade37f9d"
+metafile = true
+
+[[files]]
+file = "mods/construction-wand.pw.toml"
+hash = "f0a3b2a75840024a3dfc03dc073b20e61aa41cf939cef2698308029a5f870c35"
 metafile = true
 
 [[files]]
@@ -1371,6 +1396,38 @@ metafile = true
 file = "mods/ziplines-rezipped.pw.toml"
 hash = "03cc35e556fffe1cc025478cbe6c7e84d50daf079332034e36296d848c8a6781"
 metafile = true
+
+[[files]]
+file = "schematics/a.nbt"
+hash = "8ffd90d502e5f7b3b6e7dfc1554b931dfc1834d530536b2ab26cbcb3e3c5978a"
+
+[[files]]
+file = "schematics/a_1.nbt"
+hash = "ff682f258604fc016ff59da22750b1940d3e8ac7a120ab5786d8bb8c67b0452d"
+
+[[files]]
+file = "schematics/plane_slot.nbt"
+hash = "636c019aaa5fcaad1b4a6cc71437b680396acda22d264210f5923274b12033ab"
+
+[[files]]
+file = "schematics/runway.nbt"
+hash = "436017c1538989b814081aa5db016a57b54928c4c63502bdf1672f52ee891e27"
+
+[[files]]
+file = "schematics/runway2.nbt"
+hash = "e8be2488bfbd63722e22212308b34b01b4a3f5735fcdfddabba01e9a6a9f09f1"
+
+[[files]]
+file = "schematics/runway3.nbt"
+hash = "c7e23af2570534656a9916da8ed5740d73738222e30c1b875a34ee8a147a2a7b"
+
+[[files]]
+file = "schematics/runway4.nbt"
+hash = "49a9037d23b52533e3a7c6c62e6e0e11789fef372244dab5d27adb4491c157de"
+
+[[files]]
+file = "schematics/runway5.nbt"
+hash = "b57ff5e7e3d09060c4a86d91d21a799a266bebdaf775e17a506d80e1ffc0b7ec"
 
 [[files]]
 file = "usercache.json"

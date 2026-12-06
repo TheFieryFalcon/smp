@@ -402,7 +402,7 @@ hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "c64204b383a12f3a1b2d4320c54c9bee06c2294674db79e053379c2c321c61ab"
+hash = "f80ba66e7bcd4d0bd7c8615c628430bc12044c16d78401cf675127c9b2690421"
 
 [[files]]
 file = "config/mtsconfigclient.json"
@@ -1282,6 +1282,10 @@ metafile = true
 file = "mods/selene.pw.toml"
 hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
 metafile = true
+
+[[files]]
+file = "mods/skyplaceholder-1.0.0.jar"
+hash = "ad2e5d5dccd493c43304338965740509637fe71e240dd53b38373b946cc260dd"
 
 [[files]]
 file = "mods/spark.pw.toml"

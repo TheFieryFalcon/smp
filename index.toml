@@ -1284,8 +1284,8 @@ hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
 metafile = true
 
 [[files]]
-file = "mods/skyplaceholder-1.1.0.jar"
-hash = "7afd6394e17eba39f5186fc1b2c8848c58ee3fb7a96583e1a6eb57731d216960"
+file = "mods/skyplaceholder-1.1.1.jar"
+hash = "ff23ef75f7629fa25813ae884d35b1d4ae62a34b79f96d783f6d9ff9564728f7"
 
 [[files]]
 file = "mods/spark.pw.toml"

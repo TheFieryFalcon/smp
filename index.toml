@@ -829,6 +829,10 @@ file = "kubejs/config/structure_set_originals.json"
 hash = "18520b259c0c0c7ebaf797e8e42121b5bf04f034208cfc422290a48612180a7b"
 
 [[files]]
+file = "kubejs/server_scripts/chain_anchor.js"
+hash = "52e89459222cfe87a7c00a56f2c01048908b7ae712ade94094fd2375287882e5"
+
+[[files]]
 file = "kubejs/server_scripts/example.js"
 hash = "a19b7c81a150bd965b153ded9c45ee7649eaad9e10d0a5ec1d662e7b15ceadb2"
 

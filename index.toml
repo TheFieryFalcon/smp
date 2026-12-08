@@ -182,7 +182,7 @@ hash = "dc48f72200c031ca713fb9bb1d5f233fbe4a40c1b708629b7ad24a076fcb5254"
 
 [[files]]
 file = "config/expanded_ecosphere/config.json5"
-hash = "0a1a233c018282e6cde0ff011e7d7ecf6cd97025b69d48cefb9c14df568dd186"
+hash = "29d8e0a9bb92a40ddfd9b1d4087d5ecdec2f853f2fb1dfe34812f28bbca26d08"
 
 [[files]]
 file = "config/expanded_ecosphere/replace_biomes.json5"

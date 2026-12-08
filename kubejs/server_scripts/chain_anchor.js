@@ -3,8 +3,8 @@
 // (about 7-8 chunks away) clicking the second post silently fails, whatever maxChainRange says.
 // Clicking a block with a chain item loads that chunk for 10 minutes; every further chain click
 // restarts the timer. The ticket expires on its own and is not saved with the world.
-// Note: keep maxChainRange in config/connectiblechains.toml at 192 or less. The mod searches that many
-// blocks around the post for the held chain, and on this pack entity searches reaching 256+ blocks out return nothing (200 still works).
+// Note: keep maxChainRange in config/connectiblechains.toml at 232 or less. The mod searches that many
+// blocks around the post (a cube), and Valkyrien Skies returns nothing for searches over 1e8 blocks³ (2*232 cubed fits).
 
 const ChainTicketType = Java.loadClass('net.minecraft.server.level.TicketType')
 const ChainChunkPos = Java.loadClass('net.minecraft.world.level.ChunkPos')

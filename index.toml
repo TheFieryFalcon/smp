@@ -66,7 +66,7 @@ hash = "cfbc8249de4b4afbc04621cbeda8d756b1b62799aca273d9a706f0215473f73f"
 
 [[files]]
 file = "config/connectiblechains.toml"
-hash = "9d074364212270983dfcea041a12a34892d69883be19795ef3e83a819d46fcf2"
+hash = "8a5ffc4286d23b85fb355423630cd4ee93d472a52a77fdb8b03adc24c6e41465"
 
 [[files]]
 file = "config/connector.json"
@@ -830,7 +830,7 @@ hash = "18520b259c0c0c7ebaf797e8e42121b5bf04f034208cfc422290a48612180a7b"
 
 [[files]]
 file = "kubejs/server_scripts/chain_anchor.js"
-hash = "015eba730213991780e785b2c91ab7e38d0dfd32d2402cbefc22fb71bfdf1405"
+hash = "8357efd2ae281166c81fad204cd3078fc6b7729799a194284d46dc0db8c8dc12"
 
 [[files]]
 file = "kubejs/server_scripts/example.js"

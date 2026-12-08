@@ -4,7 +4,7 @@
 // Clicking a block with a chain item loads that chunk for 10 minutes; every further chain click
 // restarts the timer. The ticket expires on its own and is not saved with the world.
 // Note: keep maxChainRange in config/connectiblechains.toml at 192 or less. The mod searches that many
-// blocks around the post for the held chain, and on this pack entity searches 256+ blocks wide return nothing.
+// blocks around the post for the held chain, and on this pack entity searches reaching 256+ blocks out return nothing (200 still works).
 
 const ChainTicketType = Java.loadClass('net.minecraft.server.level.TicketType')
 const ChainChunkPos = Java.loadClass('net.minecraft.world.level.ChunkPos')

@@ -66,7 +66,7 @@ hash = "cfbc8249de4b4afbc04621cbeda8d756b1b62799aca273d9a706f0215473f73f"
 
 [[files]]
 file = "config/connectiblechains.toml"
-hash = "ee67bf5b38d9b1d68f51fb369d6f106ed687c1570d018985c5670f2279a570dd"
+hash = "39e58dec892cf3cd0d37bc2c683768acfcf0c2351c9d4513120f224a1c5cbf23"
 
 [[files]]
 file = "config/connector.json"

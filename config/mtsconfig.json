@@ -89,7 +89,7 @@
       "comment": "How high planes can fly.  Setting this to 0 (default) will allow planes to fly as high as their natural physics allows.  Useful if you want to cap vertical height for some reason."
     },
     "engineSpeedTempFactor": {
-      "value": 1.0,
+      "value": 0.5,
       "comment": "Factor for how RPM affects engine temp.  Higher values will make engines heat up quicker at higher RPMs."
     },
     "engineBiomeTempFactor": {

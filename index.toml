@@ -1073,6 +1073,10 @@ hash = "2824dc467b0b0931119e45ab2c617e4c5335b4f7bdd07856912c1fe724d7fc93"
 metafile = true
 
 [[files]]
+file = "mods/ivcollisionfix-1.0.0.jar"
+hash = "9211a7815e342cba27a2dfe4c81faf72236b7360b097da485de82ce9677cfb10"
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
 metafile = true

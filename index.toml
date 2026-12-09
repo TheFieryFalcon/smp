@@ -1053,6 +1053,10 @@ file = "kubejs/server_scripts/example.js"
 hash = "a19b7c81a150bd965b153ded9c45ee7649eaad9e10d0a5ec1d662e7b15ceadb2"
 
 [[files]]
+file = "kubejs/server_scripts/nether_mobs_list.js"
+hash = "4c5eb48f12d4304af26ee5eba83972400ef26e4d5f7df8d2eb0e278a622f7418"
+
+[[files]]
 file = "kubejs/server_scripts/recipes.js"
 hash = "e9163905ab31d79ef5349be18ef140d6a539ab94ea0a4b6b6f9dda86b6bdd52d"
 
@@ -1070,7 +1074,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"
-hash = "57d62044959b02afce5d2d49f6aa587d6b82ff27f06f17e1a970bc57261ec71a"
+hash = "64b2c616ba98fdbef426da2621863c5bb4826b9c60d0826233927e33f4cae6e4"
 
 [[files]]
 file = "mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar"

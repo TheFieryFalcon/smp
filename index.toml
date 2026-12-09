@@ -1199,11 +1199,6 @@ hash = "55d77d596c2d805f28b47ea53725ccaa220d2857177cad3909e48d8c12b2a2cb"
 metafile = true
 
 [[files]]
-file = "mods/decocraft.pw.toml"
-hash = "ce8a10d34b2eaa10ba6f4a1b93751617fc16c9f22c95b98aa5479ae46c5da2f4"
-metafile = true
-
-[[files]]
 file = "mods/dimensionaldoors.pw.toml"
 hash = "a716901105d5753dfc6feca9da07ebc73cb8258d0e01509be3b4fcaa3c02e6b5"
 metafile = true

@@ -85,6 +85,10 @@ file = "config/craftingtweaks-common.toml"
 hash = "7ac94e5c0a1bfbe7611666c05491a2da0009940cfa6e7886d6a4f6051f672c09"
 
 [[files]]
+file = "config/craftingtweaks/grids/arcanearchives_radiant_crafting_table.json"
+hash = "9688815cdab7536badfda5b7bd3d7252f6f24f5f46954730c8fbb57868ae4b99"
+
+[[files]]
 file = "config/create-client.toml"
 hash = "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c"
 
@@ -946,7 +950,7 @@ hash = "11ef4c2666fa094b456310710c2b5cb8babbd71982d4d187c9a80ad4011d8014"
 
 [[files]]
 file = "config/theoneprobe-client.toml"
-hash = "3b7545e751c71d7afd41855e0c82d9abefc9aef9a2d6232a0c52ab7a51eb9f67"
+hash = "e913783b4d54518c88870a4fba4a2949340d28b0a0106cd2069b407760022358"
 
 [[files]]
 file = "config/theoneprobe-common.toml"

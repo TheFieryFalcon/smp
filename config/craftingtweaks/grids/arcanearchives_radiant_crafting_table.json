@@ -1,0 +1,7 @@
+{
+  "modid": "arcanearchives",
+  "containerClass": "com.arcanearchives.reborn.RadiantCraftingMenu",
+  "gridSlotNumber": 1,
+  "gridSize": 9,
+  "alignToGrid": "left"
+}

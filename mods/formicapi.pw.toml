@@ -1,0 +1,13 @@
+name = "FormicAPI"
+filename = "formicapi-1.20.1-2.5.1-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wun33LcK/versions/q3oFS2CY/formicapi-1.20.1-2.5.1-all.jar"
+hash-format = "sha512"
+hash = "befb300cfd1b4c7e5e79068105b3256b51281e30038debe403d7e4e28243edb16b0bbef3cd54132c752005b6eceef7ccef7b2282d80b181083acb5123b762ed8"
+
+[update]
+[update.modrinth]
+mod-id = "Wun33LcK"
+version = "q3oFS2CY"

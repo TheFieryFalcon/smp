@@ -1,0 +1,13 @@
+name = "Create : CROWNS"
+filename = "crowns-1.20.1-2.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RCsqeVSp/versions/FOlkaz8P/crowns-1.20.1-2.2.5.jar"
+hash-format = "sha512"
+hash = "0960e7954217d980df9b42f8f15bd2dfb99270cfcfd65a00b723d8df304db2d67b96fd73cb029eaf9f4aa2f677022048b3ef249161df6ecd6f5d69027840dad5"
+
+[update]
+[update.modrinth]
+mod-id = "RCsqeVSp"
+version = "FOlkaz8P"

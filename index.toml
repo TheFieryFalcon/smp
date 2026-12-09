@@ -1190,6 +1190,11 @@ hash = "d74c24dc8f27226c5aafecf82718dbc03f261d4ddbc2008ba388120a152753bb"
 metafile = true
 
 [[files]]
+file = "mods/create-crowns.pw.toml"
+hash = "8ea5ec7058bae35e52c0498f86d3db0e34a63697613fd919e5d7625847ef88d2"
+metafile = true
+
+[[files]]
 file = "mods/create-deco.pw.toml"
 hash = "fee58a333eaf51d4862fee34fe8ba7cb70140500023e06aca3c9fcf0e0f34719"
 metafile = true
@@ -1272,6 +1277,11 @@ metafile = true
 [[files]]
 file = "mods/forgery.pw.toml"
 hash = "ec62a05c819247f95c84be51feabe829b18fe6b52d625a2fe674f73912a6a420"
+metafile = true
+
+[[files]]
+file = "mods/formicapi.pw.toml"
+hash = "7d7690d39eddc49e046c824e9e23f89654248eece70e3cdebc2b13359f1d43d9"
 metafile = true
 
 [[files]]

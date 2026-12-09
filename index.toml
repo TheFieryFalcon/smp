@@ -269,6 +269,102 @@ file = "config/heat_and_climate/armor_resistance/sample.json"
 hash = "855a240e14b6645dd53d33427d8e8dcbe73128ffcc873faff58317b6de16a1ac"
 
 [[files]]
+file = "config/heat_and_climate/armor_resistance/smp_northstar_broken_iron_space_suit_boots.json"
+hash = "65933608f6fe043abb670e742e00d0ee3684f3e56e2c2f07ee41478be08ea765"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_northstar_broken_iron_space_suit_chestpiece.json"
+hash = "0da7f32c9f6289792e5c0e79452bf90ed84d2eaa82c2f5daa2d63dfc490309ab"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_northstar_broken_iron_space_suit_helmet.json"
+hash = "03509e903b085902fc86c98bcb59e5936887bfa774fc0de0be339c0e46826e1b"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_northstar_broken_iron_space_suit_leggings.json"
+hash = "dad5f71c1369c49ac2faa52248e159c0200aebebd5c7ca72fb680ad230b7b442"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_arlaune_robe.json"
+hash = "ddac7a21398fca4a3fe6a782481788d6e12e68d4f57d6d08a18928d9913a93a3"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_blize_robe.json"
+hash = "3e1b3e35c659685a8a518691f7e21f6f2f595f162188da143aacdae60fe6e850"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_butler_robe.json"
+hash = "f5c527446a87c680a9bc79526426a19c45dd324580825999b953dc12d3f76f68"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_curious_robe.json"
+hash = "38941fcdd540bbda8d58e5f008cf852d8617118e6e52b9a7dd1e2f05cd59ec09"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_feary_robe.json"
+hash = "ab1f918be5f5fc7fe2a6902ed56d1ca267aa034e0cbba2ee8d4aa61a819b49f2"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_flora_robe.json"
+hash = "2374d2ccb02eb160eafe199cb3f78a5f72ca5e6ae960f209764565994a5556c5"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_holyangel_robe.json"
+hash = "fcdcea6f398402f13190b71c76cf230b19888f1907042422cf2e27835edd67b8"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_hora_robe.json"
+hash = "5ec3a2ddf261129b8897883f8b83ddc4654fa3845d5b3fb9ee576569b69e334b"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_ifrite_robe.json"
+hash = "69706d072e16c90eed88ee6b7fb87ea18dc0a3b28ea68f06c124ca1fa4893dc2"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_ignisknight_robe.json"
+hash = "2d4e7a7da45e9ebaede4d68207a992fd807e6b632285c2c8723e6f765c0f89e7"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_kitt_robe.json"
+hash = "0eed7415d721b113329b9020c6f7933e666567e32c8f617ea44d7a0c8e34a6af"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_kronos_robe.json"
+hash = "3d1883548845868da506efe76f909684fff26c4eb3b81477171f4d048220ca7d"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_magicians_robe.json"
+hash = "0b41e4a8d5d40a0f7890d568368ec3e7eacbaefce585873db5e2414f4e67c584"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_queenfrost_robe.json"
+hash = "b2ab19c1e847e7314c69666dc4900590d4933788ea27e2f8f14827f7e99a3937"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_sleeper_robe.json"
+hash = "c959f57a3fc8149aa058c978e30424e07318f7ea516a9b379c0ae4c9a9c3501f"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_stella_robe.json"
+hash = "c7034e109c286be97588eb37a797edce0a1fb7d8ca085c5755adde678e7f99a4"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_windine_robe.json"
+hash = "66d670a5cc37d33f93e2af4db935e05b418f416d83981b32a214f5b291f12d62"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_windwitch_master_robe.json"
+hash = "e85b0fb44cebea903040710e6a88b62a58a81874d20e4a2c0d0ab568b98b35e9"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_windwitch_robe.json"
+hash = "ef8343bb96ce07ab67569057fe1674ba122f64b6279cfc0b76147705d0c52bb3"
+
+[[files]]
+file = "config/heat_and_climate/armor_resistance/smp_sweetmagic_witchmadame_robe.json"
+hash = "af66e49b74d5364bf195bf30a9677a56a9c999b6328f64eeece6331eef04ec08"
+
+[[files]]
 file = "config/heat_and_climate/block_climate/sample.json"
 hash = "4c9517e137339d6d33ca352b0d2615eef1deb7e05f588b0f523f1011338ed77e"
 
@@ -279,6 +375,114 @@ hash = "b05b8cc2992595aad1b7f6a4a4bb3cab715c4316643f21b617575828a72aae46"
 [[files]]
 file = "config/heat_and_climate/material_resistance/sample.json"
 hash = "c352f4ba54a984adc78f45320b182fa441e6c0f4fc2a6f1f14288a4ac5945707"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_biomancy_acolyte.json"
+hash = "a5bdfd69c134f54f63765f0a7a5101904c7b642e58e5e91dd16117faa49e057a"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_biomancy_warrior.json"
+hash = "838b40bfc31a997d46517350c1ec40b65eefb47b460279f8b52a10ac49493f27"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_chef_toque.json"
+hash = "072e7377e724d442ecb0973809a6ac5dafd36320176badd8f7154358dcb35534"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_create_cardboard.json"
+hash = "64042af9514fcbcd12298669a9e01e4537dcd3bd5c8dcdbf29b412511dd68ccf"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_create_copper.json"
+hash = "cd030e023a47ed848268c39c75cace0d41033e87bb569eb2becacfcba56f92a4"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_farmer_hat.json"
+hash = "42f67bb3cbbfb3f0267612c8c0597802873aa11d7cf50d641ce4d7f5aa44c071"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_fez.json"
+hash = "750326074f2bd372bc0fe832063d3820b9bedfb30e6a79d2525a26ff8b856bfa"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_garment_of_reality.json"
+hash = "38b9788a37a638cad245e131b2e5513cb7bac8a80e7e83c11296d515b04900a8"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_generic_hat.json"
+hash = "d0d9c1de4b41a453edb5f460d21d804490af9379f94fba99af4a0020596c3864"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_ghost_hat.json"
+hash = "d19ec9d44bf297def918ab54b276ef34b52f2b3f57f7a34b61d4aa33828ed174"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_mna_bone.json"
+hash = "42e77a9b1a36263e6ca809df1f834a3d797a57811fac3e18950aa68cc4015b61"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_mna_broken.json"
+hash = "8999568356b7d7f39e5b8ffd5f673e4fc0cc11ee362d9b479f5ecafe1830ea6b"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_mna_council.json"
+hash = "59bc813eb6fc82e11876543e41c6c7bdc04f15de6be904c5a951e2df2777d0ac"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_mna_demon.json"
+hash = "8a32dfd4a434e15bff79cf32847ceead4011bb0cd2473e0a410f30f1229addee"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_mna_fey.json"
+hash = "624ad3388f76be025c6dcafe34115b2d0969eef64d55e2fadf3632db8b571d99"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_mna_infused_silk.json"
+hash = "751c45f66176a45429f7a16ef05ae8c2bbdab3d115e6f30256f2168100a37888"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_northstar_iron_space_suit.json"
+hash = "0d37e54ccc08d7c27ca4a2fcc07da76291d6374728c4c83c3b157ef2f3b06549"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_northstar_martian_steel_space_suit.json"
+hash = "2a08e62bc955ac98de813ad05e049f5b33aafe255ca99d3526aab33461c84992"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_piper_hat.json"
+hash = "31e9501ca38b92f2d3fa35ba7864ba2d442a38c6d136666463129e23f3d94e3c"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_plague_mask.json"
+hash = "08d5c607da3b5ed08feb840d9c6b236b2c3341d2b61455ae96872c11ab7181c8"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_railcraft_overalls.json"
+hash = "1d2fa75c3361a27d8d3619966462c8b58699865fd06c8bf9856aaed0dc03ba75"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_santa_hat.json"
+hash = "9aff77527ec38c0e00f83456c7c9fea9a396348a528ca46481d624ca144ab90e"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_sm_tier1.json"
+hash = "fbfc0d6c8302011daca0ef17ed22980d995392ac86bc5c785d7cc7804f14ffd0"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_sm_tier2.json"
+hash = "3e12b5b92b7c07b81941079d78c2948bd7bc4dbdb7f8701ca35567abc52948fd"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_top_hat.json"
+hash = "23c1390182c059e69a35e8bea0776e15ee9d9171632918cabac3ec612fb0396e"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_vs_clockwork_flight.json"
+hash = "27f4c484fa01736aeec386e42e5088b67cc20d5fa9591f1411036d9bd9807c51"
+
+[[files]]
+file = "config/heat_and_climate/material_resistance/smp_world_thread.json"
+hash = "9971e8420a8eac92dc9da10432985aad07b8fe02dc22c506b7400fcc49d7d244"
 
 [[files]]
 file = "config/heat_and_climate/ore_deposits/black.json"

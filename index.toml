@@ -1053,6 +1053,10 @@ file = "kubejs/server_scripts/recipes.js"
 hash = "e9163905ab31d79ef5349be18ef140d6a539ab94ea0a4b6b6f9dda86b6bdd52d"
 
 [[files]]
+file = "kubejs/server_scripts/rice_tags.js"
+hash = "dcba2feada1623878dbfe96c73df9d5aceee2b3824d33a8bd651f9fb3706ed85"
+
+[[files]]
 file = "kubejs/server_scripts/structures.js"
 hash = "1411a6c49eb72b12d9eff3da59b87b5eacc3498bdd2e8d68c665290f82e7cb53"
 

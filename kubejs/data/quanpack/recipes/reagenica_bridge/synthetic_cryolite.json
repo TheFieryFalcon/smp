@@ -1,0 +1,31 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:gems/fluorite"
+    },
+    {
+      "tag": "forge:gems/fluorite"
+    },
+    {
+      "tag": "forge:gems/fluorite"
+    },
+    {
+      "item": "reagenica:aluminium_hydroxide"
+    },
+    {
+      "fluid": "reagenica:sulfuric_acid",
+      "amount": 250
+    },
+    {
+      "fluid": "reagenica:sodium_hydroxide",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "item": "reagenica:powder_cryolite"
+    }
+  ]
+}

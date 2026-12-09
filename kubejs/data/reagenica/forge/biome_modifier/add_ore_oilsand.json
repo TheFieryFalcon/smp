@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#northstar:venus_biomes",
+  "features": [
+    "quanpack:venus_ore_oilsand"
+  ],
+  "step": "underground_ores"
+}

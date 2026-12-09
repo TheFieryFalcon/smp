@@ -1,0 +1,19 @@
+{
+  "type": "reagenica:cooking",
+  "inputs": [
+    {
+      "item": "reagenica:dough"
+    },
+    {
+      "tag": "forge:crops/tomato"
+    },
+    {
+      "item": "reagenica:milk"
+    }
+  ],
+  "result": {
+    "item": "reagenica:pizza_margherita",
+    "count": 2
+  },
+  "no_bowl": true
+}

@@ -1,0 +1,18 @@
+{
+  "type": "reagenica:fermentation",
+  "inputs": [
+    {
+      "tag": "forge:crops/corn"
+    },
+    {
+      "tag": "forge:crops/corn"
+    }
+  ],
+  "result_fluid": {
+    "fluid": "reagenica:bioethanol",
+    "amount": 200
+  },
+  "catalyst": {
+    "item": "reagenica:yeast"
+  }
+}

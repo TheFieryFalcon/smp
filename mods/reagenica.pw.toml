@@ -1,0 +1,13 @@
+name = "Reagenica / KagakuCraft"
+filename = "reagenica-1.14.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4sRTr2YD/versions/98wj3Kpz/reagenica-1.14.0.jar"
+hash-format = "sha512"
+hash = "3b406b04e6952b8beee1db164b56b8122109d63abc48d1d852e9fe8c2f1d4712dbedb59d06bd46e3bd1c3126ef67af1090264c7efdba85e36dfb54b5e789f91f"
+
+[update]
+[update.modrinth]
+mod-id = "4sRTr2YD"
+version = "98wj3Kpz"

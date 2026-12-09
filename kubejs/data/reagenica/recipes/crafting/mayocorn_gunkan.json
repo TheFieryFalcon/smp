@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "reagenica:sumeshi"
+    },
+    {
+      "tag": "forge:crops/corn"
+    },
+    {
+      "item": "reagenica:mayonnaise"
+    },
+    {
+      "item": "reagenica:nori"
+    }
+  ],
+  "result": {
+    "item": "reagenica:mayocorn_gunkan",
+    "count": 4
+  }
+}

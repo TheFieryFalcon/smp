@@ -1,0 +1,14 @@
+{
+  "type": "reagenica:fermentation",
+  "inputs": [
+    {
+      "tag": "forge:crops/rice"
+    }
+  ],
+  "result_item": {
+    "item": "reagenica:koji"
+  },
+  "catalyst": {
+    "item": "reagenica:aspergillus_oryzae"
+  }
+}

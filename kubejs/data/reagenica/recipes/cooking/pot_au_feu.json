@@ -1,0 +1,24 @@
+{
+  "type": "reagenica:cooking",
+  "inputs": [
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "tag": "reagenica:onions"
+    },
+    {
+      "tag": "reagenica:meats"
+    },
+    {
+      "item": "reagenica:salt"
+    }
+  ],
+  "result": {
+    "item": "reagenica:pot_au_feu",
+    "count": 2
+  }
+}

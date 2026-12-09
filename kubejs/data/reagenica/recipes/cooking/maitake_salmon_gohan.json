@@ -1,0 +1,27 @@
+{
+  "type": "reagenica:cooking",
+  "inputs": [
+    {
+      "tag": "forge:crops/rice"
+    },
+    {
+      "tag": "forge:crops/rice"
+    },
+    {
+      "item": "reagenica:soy_sauce"
+    },
+    {
+      "item": "reagenica:mirin"
+    },
+    {
+      "item": "reagenica:grifola_frondosa"
+    },
+    {
+      "item": "minecraft:salmon"
+    }
+  ],
+  "result": {
+    "item": "reagenica:maitake_salmon_gohan",
+    "count": 2
+  }
+}

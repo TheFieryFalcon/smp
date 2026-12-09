@@ -1,0 +1,9 @@
+{
+  "type": "reagenica:crushing",
+  "input": {
+    "tag": "forge:raw_materials/aluminum"
+  },
+  "result": {
+    "item": "reagenica:powder_bauxite"
+  }
+}

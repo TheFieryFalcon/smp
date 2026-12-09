@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " + ",
+    "#C#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "reagenica:pink_gold_ingot"
+    },
+    "+": {
+      "tag": "forge:ingots/lead"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    }
+  },
+  "result": {
+    "item": "reagenica:location_compass_lead",
+    "count": 1
+  }
+}

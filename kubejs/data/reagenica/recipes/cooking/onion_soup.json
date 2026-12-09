@@ -1,0 +1,18 @@
+{
+  "type": "reagenica:cooking",
+  "inputs": [
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "reagenica:onions"
+    },
+    {
+      "item": "reagenica:salt"
+    }
+  ],
+  "result": {
+    "item": "reagenica:onion_soup",
+    "count": 2
+  }
+}

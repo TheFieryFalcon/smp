@@ -1,0 +1,13 @@
+name = "Lumina Flora"
+filename = "opium-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6c77f6f0a8f31dd583fb426f6f970f35f395f4d6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8341663
+project-id = 1560990

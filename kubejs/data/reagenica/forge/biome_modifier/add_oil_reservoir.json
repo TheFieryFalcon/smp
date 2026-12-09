@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#northstar:venus_biomes",
+  "features": [
+    "quanpack:venus_oil_reservoir"
+  ],
+  "step": "local_modifications"
+}

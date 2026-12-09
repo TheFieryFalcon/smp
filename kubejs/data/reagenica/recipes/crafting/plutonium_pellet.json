@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#P#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/lead"
+    },
+    "P": {
+      "item": "reagenica:plutonium_ingot"
+    }
+  },
+  "result": {
+    "item": "reagenica:plutonium_pellet",
+    "count": 1
+  }
+}

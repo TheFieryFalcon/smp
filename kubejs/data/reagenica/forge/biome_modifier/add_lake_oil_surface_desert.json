@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "northstar:venusian_wastes",
+  "features": [
+    "quanpack:venus_lake_oil_wastes"
+  ],
+  "step": "local_modifications"
+}

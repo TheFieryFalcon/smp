@@ -1,0 +1,21 @@
+{
+  "type": "reagenica:cooking",
+  "inputs": [
+    {
+      "tag": "forge:crops/rice"
+    },
+    {
+      "tag": "forge:crops/rice"
+    },
+    {
+      "item": "reagenica:soy_sauce"
+    },
+    {
+      "item": "reagenica:roasted_ginkgo"
+    }
+  ],
+  "result": {
+    "item": "reagenica:ginkgo_gohan",
+    "count": 2
+  }
+}

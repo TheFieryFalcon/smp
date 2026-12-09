@@ -1,0 +1,12 @@
+{
+  "type": "reagenica:cooking",
+  "inputs": [
+    {
+      "tag": "forge:crops/rice"
+    }
+  ],
+  "result": {
+    "item": "reagenica:gohan",
+    "count": 1
+  }
+}

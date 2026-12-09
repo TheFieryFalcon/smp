@@ -610,7 +610,7 @@ hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "e79294694a3bcfac33010126323ac87fed36f07e21774bce9e94acaccb07de8d"
+hash = "d7fde3c11999567074b87b0a0e184d3e6766cb14df52009dbd25e64a1ec470ed"
 
 [[files]]
 file = "config/mtsconfigclient.json"
@@ -1041,6 +1041,294 @@ file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_koj
 hash = "22250bd8ca168cc92a7fffb8a829dceefa0f68b659d5c73e84fb7eb99c940b9d"
 
 [[files]]
+file = "kubejs/data/forge/tags/items/crops/corn.json"
+hash = "057df9104892d8d763c218d02191d3d847aaa4fd05e89fdbd7a73393ac5e9ea3"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/crops/onion.json"
+hash = "a937b541c4dca77f51031552d0f57a3b8b8ff7d6bd7b505434f66bf688fba8bb"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/crops/rice.json"
+hash = "785a0bd719b8c9077d5f6158e084623d61fcfe0d9d85b86e9751b58d1d3d68a9"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/crops/soybean.json"
+hash = "e953dea66d8240460a2135118ad3e8577938115a4821a5ac1436cf887ef6c57e"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/crops/tomato.json"
+hash = "2434bb31037687973eb19643fd3cf552edf3cf8b44909d16d499bb9d46cab4d7"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/ingots/lead.json"
+hash = "eb9e7578e5363eaec3ad8ae859c09fe88f1d97971b3baa00c0c4202a67e31917"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/ores/lead.json"
+hash = "8c84a6e9abf7b8f4d08defff44335ef56ef9ac3eccf28abbeb7b65b2ea56ebd8"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/raw_materials/lead.json"
+hash = "249e80547ba3b58997220153e643a75144235bfa6bcfbce83fd468ea0b4c8c27"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/storage_blocks/lead.json"
+hash = "6daba1c61c9d74056f7f0daaa3ddd2ed616fd4a3f8e5c10dc9e92aea61529b0c"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/storage_blocks/raw_lead.json"
+hash = "d70ddd7f4607f4b882820d62829ad0741b6a92ba49c4a6a9e1f5bd789f9660f5"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/reagenica_bridge/bauxite_from_raw_aluminum.json"
+hash = "24b847b57862271455598578e35e59277304fbc1d7b8e632dd5c98fd96bcb8d4"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/reagenica_bridge/synthetic_cryolite.json"
+hash = "12e88c33339e480d43e9903f62e9740bae14509aa2ddf6b6cea2379fe035500c"
+
+[[files]]
+file = "kubejs/data/quanpack/worldgen/configured_feature/venus_lake_oil.json"
+hash = "9c0c67477428cff47b7af922f7b3a0cd2a0ec13eac463f5a704a3cf1d0c53c5d"
+
+[[files]]
+file = "kubejs/data/quanpack/worldgen/configured_feature/venus_ore_oilsand.json"
+hash = "84f0426b16e45fb450902602488df2bc20ec1739e03bfa80aa2b9015600e62be"
+
+[[files]]
+file = "kubejs/data/quanpack/worldgen/placed_feature/venus_lake_oil_surface.json"
+hash = "075512b3bec1f399208aa0a54c8c45ec7da5d3aa77fc34b4bea57b49cee98406"
+
+[[files]]
+file = "kubejs/data/quanpack/worldgen/placed_feature/venus_lake_oil_underground.json"
+hash = "e6b6705e1cf0af6c5a67ac7054678e0ef865d70604522be9cc1938b460c7fb42"
+
+[[files]]
+file = "kubejs/data/quanpack/worldgen/placed_feature/venus_lake_oil_wastes.json"
+hash = "4004cc82bedb7eb02c8e50b8d9a075810841244bba92b259917a116e1534d926"
+
+[[files]]
+file = "kubejs/data/quanpack/worldgen/placed_feature/venus_oil_reservoir.json"
+hash = "d5e162f11f226297305557a0527bdce04c07ae618eb2265f9788a1197cc0a012"
+
+[[files]]
+file = "kubejs/data/quanpack/worldgen/placed_feature/venus_ore_oilsand.json"
+hash = "24a62eac2cee585139220badf99a10e4436e1849010cf6b60a1af4e0a48d5eb9"
+
+[[files]]
+file = "kubejs/data/reagenica/forge/biome_modifier/add_lake_oil_surface.json"
+hash = "72fb1801cf36a62b06ec3a4e043036770586b16e46d583f65ae0c455bad55288"
+
+[[files]]
+file = "kubejs/data/reagenica/forge/biome_modifier/add_lake_oil_surface_desert.json"
+hash = "f5b9f3bf8a5e66bc00713df30e878127b3dc29f419bc78c04d5605a2cb167418"
+
+[[files]]
+file = "kubejs/data/reagenica/forge/biome_modifier/add_lake_oil_underground.json"
+hash = "b2bd9cecbee2cc5d93cc641aa6325d9424992317e65a88d8435716cd27541754"
+
+[[files]]
+file = "kubejs/data/reagenica/forge/biome_modifier/add_oil_reservoir.json"
+hash = "6ffff5e7a5605f9c39ca44dd4c5c2bda772c44202d83a6f8515d24c6f78e0984"
+
+[[files]]
+file = "kubejs/data/reagenica/forge/biome_modifier/add_ore_oilsand.json"
+hash = "ae891baa5c2fab4551bc051d9b3b197bcc05b81e73d856baee8f2f2836997469"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/beans_soup.json"
+hash = "5f147b207ed342ce3fa69a0af67e000885bb6b33d8759c4c896fc6f13c46069b"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/corn_soup.json"
+hash = "2db5793b658f5d5cd91eb241333a77a20a73c12274c61cf7f3376e3961622970"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/ginkgo_gohan.json"
+hash = "64d35e87dbe729f6f5d192abe9a626a9b7dd6ab473dc587f80ce59248fd5a992"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/gohan.json"
+hash = "7c062fb46f0317665e55b98448b44a0af7e301ef5d3f8e8c2c656c971208c473"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/maitake_salmon_gohan.json"
+hash = "f0b7cc3f53357e2dc59ff21975bb597e2d71137c394a224ff1b4b33ea3f41909"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/matsutake_gohan.json"
+hash = "d296dfb63e670b56c565960875abf4f35b5653b8e85cdd4edf7321a43bd1e77b"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/meatsauce_pasta.json"
+hash = "509dea8156ffebde9c3c7b8e8ecba46d80998125515403317853e0d16a449785"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/minestrone.json"
+hash = "c373f4e2f0f0f2e954890cf899fc7f7e6790824533f8757a4fa86fe95581cc90"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/onion_soup.json"
+hash = "9353e7424547319b1ae365b191f12d2dddd9da0decdca0da99f9a4f971e93e19"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/pizza_corn.json"
+hash = "609b5e3d43cd1d6a0b87443e797088eb4ff4ba6a4a730461a75639be0262c914"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/pizza_margherita.json"
+hash = "1f9027ce333a888bf7b2e62f794f078be1d8d92f51b0c105553be0fe9ad9af4d"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/pot_au_feu.json"
+hash = "e683411c4d8e1be16c8808cd13acb7ebca9659d624c6fa729d9369edb545b4ec"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/seasoned_gohan.json"
+hash = "6ec03b067323c1d0494a1d12a9f66b4df38fce230318b9f722883d64dd0efab4"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/tomato_soup.json"
+hash = "f94ab459492c872de87b8f4819920da049d38d9a5e8952ccc24fdc8ad148eca0"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/auto_recycler.json"
+hash = "9dbb52901f1d99fa9d0c1b25cb2f49117d835057b4e6d2674024e1d723cbabac"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/compass_lead.json"
+hash = "397148c70eced57941a91294a3963a06dafbe651757f3aa9250307f8e2bd5711"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/corn_bread.json"
+hash = "c959efd95f756d0dbf070b986ea4191c3aca508283482e5bcf22ef8999151f1b"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/garden_salad.json"
+hash = "38fbb8cf14e51b4c8bd7df4be3f3186e409393aec9503e39c4dc37bfc2fb0fed"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/lead_battery.json"
+hash = "b00ac559ccca8eb1b39115cd4996d1b9155963569b54b592dd37b620291ae505"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/lead_glass.json"
+hash = "88232e6f560ab0f005de100a72aa3081c93ed1e3824c2200ce56ea43805c240f"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/mayocorn_gunkan.json"
+hash = "f7477257f12fb0075b7133fb551ed33e033d8e83f652a1f51a7d5e33e633fe04"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/pem_device.json"
+hash = "f09d48b5bdb52e848863c3ac228d0509c0dc91796bc2cb047b7f79b0955f6810"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/plutonium_pellet.json"
+hash = "bff1857feb4b454257400446d354c0764d8168ea038857028ca6ec881e84f37c"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/radioisotope_generator.json"
+hash = "75a89dcb8fd9b849884b685bfcf397cd5e2874a3fa29def5ac65d3bd7291128a"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/reinforced_ingot.json"
+hash = "412417b3f011cbda789900cdfde440ed912a5942ebfa1b5f012682ccceb765d2"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/rice_dough.json"
+hash = "f372844231733f072c5c89ce45b0fde484e0f6970c6833ab83a2352d87834796"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/uv_lamp.json"
+hash = "be30e8300eaec05ed50611004ac5b3ba209a2931d5c1e93f6ee6a2990f637c03"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crusher/lead_crush.json"
+hash = "a3826d27b4491d3f8c5be643a0e5c56c2f572eeba967bb14ea966480046a2a81"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/fermenting/cooking_sake.json"
+hash = "e6a29f90ccb6ade5b2d0ac6acad35934325d1d3c675e1f3c2225ba3d6f02f0ca"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/fermenting/corn_ethanol.json"
+hash = "b78fc32ac1133cb782242a5f2fb186b799ecf04068c0097917b9dd6794e59ac9"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/fermenting/koji.json"
+hash = "270b8e77a5a4317ce841ba17ac57405b570059ceb814b4f81e6de3796fbe4d2e"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/fermenting/mirin.json"
+hash = "6178e9c4d050ea5427e8312900e9867f3b09d9ce1c0ec65c32ab99dd944e3b03"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/fermenting/miso.json"
+hash = "010c8d8928fd58d3e43008a76e41e68ff95c9c3858436a8a5417d229b4de7187"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/frier/cooking_oil.json"
+hash = "6a6db9ecedb87a47472c0c2b03d9d61bbcc1ed8a65972e646868828bc0f02656"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/lead_block.json"
+hash = "f30202ffc0f226c57238b6597ff58178abba7cacf9c2b7d705116bf97a3ccfb3"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/lead_ingot.json"
+hash = "7122628db49dc8f51ca7d477d3c84b3004e10b4bba7fa06bce23eb15511a5210"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/raw_lead.json"
+hash = "c8ebf721cd327f619e446edea3323ebcc86165031c054057cd630e7fc4d65534"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/raw_lead_block.json"
+hash = "daa33e9198af5239ae6a1dbd5defffba545f2a4f40646f998a96c5bc0cbbe451"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/cooked_onion.json"
+hash = "8ef77e5e55b6f7186df40c9ff0e80f41c08f02cbc4a44ac6f14c8f561960bc06"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/cooked_onion_campfire.json"
+hash = "950e926dff6c1f3d989df73a77ef928d73cd8ecb8c5fec450d3f078f0310a9e2"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/cooked_onion_smoking.json"
+hash = "bca67b7239898d8eb7ab1f738617c77d622aa292f1cd700a5e5f5036d9b03c89"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/popcorn.json"
+hash = "2c60ab27cfb5941536cdab7ccc33194528e2d18f32b7f940faf6dba448da281e"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/popcorn_campfire.json"
+hash = "f3630ea5152a1e336ae8ec711b7da7201a5569648a5b333be0ef67bbb00a612c"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/popcorn_smoking.json"
+hash = "e4c47e02ed43a0ba1e06e7ebf620fdb51a084b54c6644cc5ee50acd8fda3855a"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/roasted_soybeans.json"
+hash = "8d269dce98b2c39cfcb14749486514f528d661217ae8bce010385a37646565cd"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/roasted_soybeans_campfire.json"
+hash = "730ebba6e22d4425c1014a9235215667444ff1ed4e59ff16c2181b21fe63c3e8"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/smelting/roasted_soybeans_smoking.json"
+hash = "7bc669fdc5cf01fdc947ba97fc5855fba5dd1b8542bdd2e5e79178e82c4b2186"
+
+[[files]]
+file = "kubejs/data/reagenica/tags/items/onions.json"
+hash = "29a59d45570ff55d00ed13468461360a4d562aa6559b735ee726fa38bebba0c3"
+
+[[files]]
 file = "kubejs/data/sweetmagic/loot_modifiers/hemp_from_grass.json"
 hash = "7929e1bb92f1ba72dff894e1b01f12c8e6ffc006a771284725f7ea2147f888a0"
 
@@ -1369,6 +1657,11 @@ hash = "e8b4876d403b4f4daab64bad9704a5b271a33031d1ff8d19d23ebd1e3b8dd39a"
 metafile = true
 
 [[files]]
+file = "mods/lumina-flora.pw.toml"
+hash = "06666ea793e2dd40a0e35e59bd5aa7661bd5be27b1ddd968cb6def0e08e774b1"
+metafile = true
+
+[[files]]
 file = "mods/mana-and-artifice.pw.toml"
 hash = "3435128be37d46d9c18039a8ec4aa9764da4fb39ff4197a4b1090fea0547641b"
 metafile = true
@@ -1509,6 +1802,11 @@ hash = "c4b46cb349e3f111af5711429b444dcb790e73f312feb5f9b8e04cd41a9c7b75"
 metafile = true
 
 [[files]]
+file = "mods/reagenica.pw.toml"
+hash = "7f4584340f6d4ce6b4145e3f5cae413b6c1315f7382aef37740c3a7978e9e317"
+metafile = true
+
+[[files]]
 file = "mods/reconnectible-chains.pw.toml"
 hash = "9516a3c2eb7314280174f812769c88e3f590c7c358465b01fdbb1b57390132a7"
 metafile = true
@@ -1546,6 +1844,11 @@ metafile = true
 [[files]]
 file = "mods/selene.pw.toml"
 hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
+metafile = true
+
+[[files]]
+file = "mods/shimmer.pw.toml"
+hash = "b7c40362da7523ea01f38a15d0974c19ad6332142ffe39196b84c5512a9e6484"
 metafile = true
 
 [[files]]

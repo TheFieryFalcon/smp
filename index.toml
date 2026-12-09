@@ -1033,6 +1033,14 @@ file = "kubejs/config/structure_set_originals.json"
 hash = "18520b259c0c0c7ebaf797e8e42121b5bf04f034208cfc422290a48612180a7b"
 
 [[files]]
+file = "kubejs/data/sweetmagic/loot_modifiers/hemp_from_grass.json"
+hash = "7929e1bb92f1ba72dff894e1b01f12c8e6ffc006a771284725f7ea2147f888a0"
+
+[[files]]
+file = "kubejs/data/sweetmagic/loot_modifiers/hemp_from_tall_grass.json"
+hash = "d967adba0acdcef1e5d7f8e5543148e22a8ac3c694b52b98ef29769fa2063c8d"
+
+[[files]]
 file = "kubejs/server_scripts/chain_anchor.js"
 hash = "8357efd2ae281166c81fad204cd3078fc6b7729799a194284d46dc0db8c8dc12"
 
@@ -1051,6 +1059,10 @@ hash = "1411a6c49eb72b12d9eff3da59b87b5eacc3498bdd2e8d68c665290f82e7cb53"
 [[files]]
 file = "kubejs/startup_scripts/example.js"
 hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
+
+[[files]]
+file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"
+hash = "3dcc5fe2ba226554cb73c44b9e22104199f356e1e3041236cdfd723c4eb8c7f7"
 
 [[files]]
 file = "mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar"
@@ -1552,6 +1564,11 @@ metafile = true
 [[files]]
 file = "mods/transport-simulator-official-vehicle-set.pw.toml"
 hash = "fd5edfd59aadb46cf1316882ee7333503f4fd6ef71e375bb5df005c2a37bece9"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "4d18e1f93525f313ccba193e0600373f4c117616fda26dcb33bf3361d106dca0"
 metafile = true
 
 [[files]]

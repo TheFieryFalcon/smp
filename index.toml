@@ -1232,6 +1232,11 @@ hash = "3374b17465daf9ca3eb5c069d1ee6043ba8b3a0dbe3a219212d24d3894ab4764"
 metafile = true
 
 [[files]]
+file = "mods/pv-addon-groups.pw.toml"
+hash = "7a51b041979e7584c922ae8aefdb6de7b1a4d3ac443d16d594a4508ff6ac41a0"
+metafile = true
+
+[[files]]
 file = "mods/quantified-api.pw.toml"
 hash = "ceb833b23cd930d7ec0ee2bca4312722f408bdd4d238e5d5b5dd835c8a95eff7"
 metafile = true

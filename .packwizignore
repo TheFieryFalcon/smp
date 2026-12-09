@@ -29,4 +29,4 @@ mods/*.jar
 !mods/ivcollisionfix-1.0.1.jar
 mods/.connector/
 mods/.index/
-config/QuantifiedAPI/cache/
+config/QuantifiedAPI/cache/!mods/radiantsortfix-1.0.0.jar

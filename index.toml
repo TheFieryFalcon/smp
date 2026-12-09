@@ -878,7 +878,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "fedbbde3fe40c39afe3628c07d6ca35c40c8626a715d47a6048c34748b44f606"
+hash = "bcf73bec17b0d19e676da93c6efc79c3a01a58474850f7c3b38250508c1e1b69"
 
 [[files]]
 file = "config/railcraft-client.toml"

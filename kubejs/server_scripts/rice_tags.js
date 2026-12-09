@@ -1,7 +1,11 @@
-// Heat and Climate rice dishes accept Urushi's cooked rice.
-// forge:foods/boiled_rice: cooked-rice dishes (chazuke, curry rice, mochi...).
-// forge:ingredients/rices: pot dishes and other rice recipes (pilaf, paella, porridge, rice noodles...).
+// Heat and Climate rice dishes take Urushi's cooked rice only; HaC's own rice no longer works in them.
+// forge:foods/boiled_rice: cooked-rice dishes (chazuke, curry rice, mochi...) and koji (see kubejs/data).
+// forge:ingredients/rices: pot dishes and other rice recipes (pilaf, paella, porridge, rice noodles, sake, vinegar...).
+// forge:ingredients/aroma_rice: biryani.
+// No other mod in the pack uses these tags.
 ServerEvents.tags('item', event => {
-  event.add('forge:foods/boiled_rice', 'urushi:rice')
-  event.add('forge:ingredients/rices', 'urushi:rice')
+  ;['forge:foods/boiled_rice', 'forge:ingredients/rices', 'forge:ingredients/aroma_rice'].forEach(t => {
+    event.removeAll(t)
+    event.add(t, 'urushi:rice')
+  })
 })

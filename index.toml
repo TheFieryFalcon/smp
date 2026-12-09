@@ -1033,6 +1033,10 @@ file = "kubejs/config/structure_set_originals.json"
 hash = "18520b259c0c0c7ebaf797e8e42121b5bf04f034208cfc422290a48612180a7b"
 
 [[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_koji_1.json"
+hash = "22250bd8ca168cc92a7fffb8a829dceefa0f68b659d5c73e84fb7eb99c940b9d"
+
+[[files]]
 file = "kubejs/data/sweetmagic/loot_modifiers/hemp_from_grass.json"
 hash = "7929e1bb92f1ba72dff894e1b01f12c8e6ffc006a771284725f7ea2147f888a0"
 
@@ -1054,7 +1058,7 @@ hash = "e9163905ab31d79ef5349be18ef140d6a539ab94ea0a4b6b6f9dda86b6bdd52d"
 
 [[files]]
 file = "kubejs/server_scripts/rice_tags.js"
-hash = "dcba2feada1623878dbfe96c73df9d5aceee2b3824d33a8bd651f9fb3706ed85"
+hash = "79868cc488627ffee1572fea20d41557ec6d6b8ab24aee336e19b65851c96fca"
 
 [[files]]
 file = "kubejs/server_scripts/structures.js"

@@ -9,9 +9,15 @@ var NETHER_MOBS = [
 ]
 var NETHER_MOB_SET = {}
 NETHER_MOBS.forEach(id => { NETHER_MOB_SET[id] = true })
+var $EntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 
 ForgeEvents.onEvent('defeatedcrow.hac.api.damage.ClimateDamageEvent', event => {
-  if (event.getClimate().getHeat().getTier() <= 0) return // cold or neutral: leave it alone
-  var id = String(event.getEntity().getType().arch$registryName())
-  if (NETHER_MOB_SET[id]) event.setCanceled(true)
+  // Never let an error here escape: an exception in this handler crashes the server tick.
+  try {
+    if (event.getClimate().getHeat().getTier() <= 0) return // cold or neutral: leave it alone
+    var id = String($EntityType.getKey(event.getEntity().getType()))
+    if (NETHER_MOB_SET[id]) event.setCanceled(true)
+  } catch (e) {
+    console.error('nether_mobs_heat_immune: ' + e)
+  }
 })

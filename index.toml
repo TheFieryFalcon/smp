@@ -1062,7 +1062,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"
-hash = "3dcc5fe2ba226554cb73c44b9e22104199f356e1e3041236cdfd723c4eb8c7f7"
+hash = "57d62044959b02afce5d2d49f6aa587d6b82ff27f06f17e1a970bc57261ec71a"
 
 [[files]]
 file = "mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar"

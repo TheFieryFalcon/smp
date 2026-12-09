@@ -1200,6 +1200,11 @@ hash = "fee58a333eaf51d4862fee34fe8ba7cb70140500023e06aca3c9fcf0e0f34719"
 metafile = true
 
 [[files]]
+file = "mods/create-propulsion.pw.toml"
+hash = "b6edf645c174173abb72cef12c2dcfb402f449fdba515a55310e52c04d56ffe5"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "9d7971a7af2ff4a96a0e5aede76f9cf8dc978da601e2754f79d6ec8631125bb9"
 metafile = true
@@ -1580,6 +1585,11 @@ metafile = true
 [[files]]
 file = "mods/tofucraftreload.pw.toml"
 hash = "0d743d78b173ee7cf7bdfbf4756a7f45576f7db504cdd8cc4d30b36e4165eb05"
+metafile = true
+
+[[files]]
+file = "mods/trackwork.pw.toml"
+hash = "973388a9461c0012eb1c13d5868d37c4ad310b54900f8ab42f507bf159f399c2"
 metafile = true
 
 [[files]]

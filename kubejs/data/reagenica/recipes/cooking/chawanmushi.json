@@ -1,0 +1,27 @@
+{
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "item": "minecraft:egg"
+  },
+  {
+   "tag": "reagenica:edible_mushrooms"
+  },
+  {
+   "item": "reagenica:roasted_ginkgo"
+  },
+  {
+   "item": "minecraft:chicken"
+  },
+  {
+   "item": "reagenica:soy_sauce"
+  },
+  {
+   "item": "tofucraft:bottle_dashi"
+  }
+ ],
+ "result": {
+  "item": "reagenica:chawanmushi",
+  "count": 2
+ }
+}

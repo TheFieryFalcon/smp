@@ -1,0 +1,101 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "dcs_climate:food/fried_egg_bacon",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/muesli",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/omelet_basic",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/omelet_vegi",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pancake",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/porridge_saffron",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/porridge_squid",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:bagel",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:butter_toast",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:croissant",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:french_toast",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:hotcake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:jam_toast",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:natto_rice",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:ogura_toast",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:omelet",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:omelet_rice",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:raw_egg_rice",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:sandwitch_egg",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:spinach_egg",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:sushi_egg",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:waffle",
+   "required": false
+  },
+  {
+   "id": "urushi:egg_sushi",
+   "required": false
+  },
+  {
+   "id": "urushi:tkg",
+   "required": false
+  }
+ ]
+}

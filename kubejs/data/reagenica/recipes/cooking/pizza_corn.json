@@ -1,6 +1,6 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
   {
    "item": "reagenica:dough"
   },
@@ -14,9 +14,10 @@
    "tag": "forge:ingredients/cheese"
   }
  ],
- "result": {
-  "item": "reagenica:pizza_corn",
-  "count": 2
- },
- "no_bowl": true
+ "result": [
+  {
+   "item": "reagenica:pizza_corn",
+   "count": 2
+  }
+ ]
 }

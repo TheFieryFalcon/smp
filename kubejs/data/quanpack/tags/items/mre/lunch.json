@@ -1,0 +1,289 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "dcs_climate:food/pasta_basil",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_beef",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_carbonara",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_cod",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_ketchup",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_krill",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_oil",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_prawn",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_puttanesca",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_roe",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_squid",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pasta_tomato",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pizza_margherita_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pizza_mentai_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pizza_romana_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pizza_sausage_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/pizza_tonno_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_houtou",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_lanzhou_beef",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_miso",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_naeng_myeon",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_okinawa",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_shoyu",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_tantan",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_tantan_sesami",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_tomyum",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/ramen_tonkotsu",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/soba_kitsune",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/soba_simple",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/soba_tenpura",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/soba_tsukimi",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/taco_avocado",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/taco_fish",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/taco_meat",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/taco_quesadilla",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_quiche_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_quiche_cod_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_quiche_potato_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_quiche_salmon_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/udon_kitsune",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/udon_simple",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/udon_tenpura",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/udon_tsukimi",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/zarusoba",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/zarusoba_siso",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/zarusoba_tea",
+   "required": false
+  },
+  {
+   "id": "rats:rat_burger",
+   "required": false
+  },
+  {
+   "id": "reagenica:ikura_gunkan",
+   "required": false
+  },
+  {
+   "id": "reagenica:mayocorn_gunkan",
+   "required": false
+  },
+  {
+   "id": "reagenica:meatsauce_spaghetti",
+   "required": false
+  },
+  {
+   "id": "reagenica:onigiri_mentai",
+   "required": false
+  },
+  {
+   "id": "reagenica:onigiri_miso",
+   "required": false
+  },
+  {
+   "id": "reagenica:onigiri_salmon",
+   "required": false
+  },
+  {
+   "id": "reagenica:onigiri_soysauce",
+   "required": false
+  },
+  {
+   "id": "reagenica:onigiri_tunamayo",
+   "required": false
+  },
+  {
+   "id": "reagenica:pizza_corn",
+   "required": false
+  },
+  {
+   "id": "reagenica:pizza_margherita",
+   "required": false
+  },
+  {
+   "id": "reagenica:sushi",
+   "required": false
+  },
+  {
+   "id": "reagenica:sushi_fugu",
+   "required": false
+  },
+  {
+   "id": "reagenica:sushi_seabream",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:fish_and_chips",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:gyuudon",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:hamburger",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:pizza",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:sandwich",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:steamed_bun",
+   "required": false
+  },
+  {
+   "id": "tofucraft:meatwrapped_yuba",
+   "required": false
+  },
+  {
+   "id": "tofucraft:riceburger",
+   "required": false
+  },
+  {
+   "id": "tofucraft:tofu_buns_burger",
+   "required": false
+  },
+  {
+   "id": "tofucraft:tttburger",
+   "required": false
+  },
+  {
+   "id": "urushi:salt_ramen",
+   "required": false
+  }
+ ]
+}

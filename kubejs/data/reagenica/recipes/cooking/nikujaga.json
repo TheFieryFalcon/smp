@@ -1,0 +1,27 @@
+{
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "item": "minecraft:carrot"
+  },
+  {
+   "item": "minecraft:potato"
+  },
+  {
+   "tag": "reagenica:beef_or_pork"
+  },
+  {
+   "tag": "reagenica:onions"
+  },
+  {
+   "item": "reagenica:soy_sauce"
+  },
+  {
+   "item": "tofucraft:bottle_dashi"
+  }
+ ],
+ "result": {
+  "item": "reagenica:nikujaga",
+  "count": 2
+ }
+}

@@ -2605,12 +2605,36 @@ file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_walliserops.json"
 hash = "e46f0c0376288c5bb467eead654951f9bb460c872fc7d6ff93202697bca191b5"
 
 [[files]]
+file = "kubejs/data/quanpack/recipes/oyakodon.json"
+hash = "203cdff28b7fd6e59529f7a589b284ef94435f4af428b90c977d48b6c02b183b"
+
+[[files]]
 file = "kubejs/data/quanpack/recipes/reagenica_bridge/bauxite_from_raw_aluminum.json"
 hash = "24b847b57862271455598578e35e59277304fbc1d7b8e632dd5c98fd96bcb8d4"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenica_bridge/synthetic_cryolite.json"
 hash = "12e88c33339e480d43e9903f62e9740bae14509aa2ddf6b6cea2379fe035500c"
+
+[[files]]
+file = "kubejs/data/quanpack/tags/items/mre/breakfast.json"
+hash = "ec96a4ee1c9e0d368ff62684d71f4f99b3d46914a5c4ab4f592fc0b5aa18f9b6"
+
+[[files]]
+file = "kubejs/data/quanpack/tags/items/mre/dinner.json"
+hash = "a320e09c0b36d4864cc34e40672ca1b093ec428555783d66be5a51fad82813d5"
+
+[[files]]
+file = "kubejs/data/quanpack/tags/items/mre/drink.json"
+hash = "bdccb3404b5ba7e107f1023164d23f8286b91d7f8d57aeb583e8548eeaff4174"
+
+[[files]]
+file = "kubejs/data/quanpack/tags/items/mre/lunch.json"
+hash = "67d0db24eb8c59417ae346c9aa176be8914bed392161227040891b9f7fc6380e"
+
+[[files]]
+file = "kubejs/data/quanpack/tags/items/mre/snack.json"
+hash = "0c71da9c423706441cfa9e02fc4d95cd79dcfb6592a287fd05c56f65324cd218"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/sashimi.json"
@@ -2833,8 +2857,16 @@ file = "kubejs/data/reagenica/recipes/cooking/beans_soup.json"
 hash = "77d5a86c688fd8c4386ff33b7639d704c5970eb436359a21c8911a3f5ec0744e"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/cooking/beef_stew.json"
+hash = "399c7026c9cc686151ef3ea8e93161b3d6a6a0df6c7667f4023d2622ad7dbb0e"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/cooking/candied_fig.json"
 hash = "05ef6bdf4ebdeae74c764bd2ce90dcbbcde6a319e6a50bb63f1824612baff59d"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/chawanmushi.json"
+hash = "681ce45bdc513f8c4a7cd9458caadcef95a736e41acec95687743004cedff43b"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/chicken_saute.json"
@@ -2845,12 +2877,16 @@ file = "kubejs/data/reagenica/recipes/cooking/chicken_saute_with_potato.json"
 hash = "bc13e4601fb5ece626c6e134c40ed7d6f5b51a18bf8a3d0c83a340476966a185"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/cooking/chikuzenni.json"
+hash = "b6c354d2ea25b9d70ce7617c68a1271dfd7e244b902c5b88ed9dddf0e29fe155"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/cooking/corn_soup.json"
 hash = "518d481be79c02f339179ee5ca64e34a8dc216f553825121296f043578e0261e"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/cream_stew.json"
-hash = "09b09b68dc91203d24c30e5702d8476addaaad13e8ee28e22ca334ea40d20928"
+hash = "460734ffadcf374215ee0ea408608aff05c519e1158667a4d790c35381ce42df"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/dango_kinako.json"
@@ -2870,7 +2906,7 @@ hash = "ef4cdfbf0c9b38fd60ee3f582200c94f692e53f57468e4eaf1f3e2d06b7244f5"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/ginkgo_gohan.json"
-hash = "1c3591b176ad64fb61a2ae1116aa9ee14b2fdf0bb5bdb5dcbbc93f688c25a496"
+hash = "252bb463a38463921abcfc25585f5b0854d861735f21064899b30be7ffa40e80"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/gohan.json"
@@ -2882,15 +2918,15 @@ hash = "82c432b4b73d957d702adcd5825f1e5bf5cf5936de301e60edf542e82008c6c6"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/matsutake_gohan.json"
-hash = "a3107e36d91c7914e946c4ba0ee866d6d7c45da0ff125c5e942cfd38cf752867"
+hash = "749e202f3053e2f4c898f71de7f377022f7a15c2b618c854415c4ee7675a0138"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/meat_wine.json"
-hash = "ba7ec249c87540ead36cf44a23683636bdc9a60b95f64a63c8d3b5fe3bd9d95b"
+hash = "75a59f4ec2e717241da7951fbff9baeebde19e563ea5088f66b8c30c862eb692"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/meatsauce_pasta.json"
-hash = "7ac9fde2661411cac11547e15456895d038507f92743848e0fb4be96ca7890b1"
+hash = "1500761d2f67f68140b523273033f291aac127f54d7e173b3bfcc84cbbb3675d"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/minestrone.json"
@@ -2905,20 +2941,28 @@ file = "kubejs/data/reagenica/recipes/cooking/mushroom_stew.json"
 hash = "d0576c506303ef1d5f8db46b2725a64bb453bbb0978f2807032a5e10e30b1a88"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/cooking/nanbanzuke.json"
+hash = "2e3aec01b437ee5edc5baf8fa61d3ee9919b1e3e79845feb0a2fe7d45b79b500"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/nikujaga.json"
+hash = "eb359ffa9328b585e03471b861ca9a41608e6ba6451e68dabe546750621cf332"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/cooking/onion_soup.json"
 hash = "4bcacb3f81988b1325e63875b8afb188587f53b4fc12c5587c8b14c036bcbf07"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/oyakodon.json"
-hash = "d98feb0607fa6414b1aa433fa1eabe01ab0dbda2d72e55195f22179db7a7195d"
+hash = "97751f85cdf4b1b6f2f8ec5ab44240d2b18d72f8fbc688d06c7f828628d2d417"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/pizza_corn.json"
-hash = "9ec05098494c84e2337934ffc260c4109147b8d9294075fee9334358436f44d0"
+hash = "f56d94974df2dde35667e96fcd20a2d6becb244bd1c9eae4ecb8871b20e0b81c"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/pizza_margherita.json"
-hash = "c1ca56b83280d5ab4d70884028e3a1fd4284bfa12b70b3f34fe7a0e0b86b7765"
+hash = "502a2d9452b2fc64e662ddd9a8f96251615eeadad7a0f489a1c487ce7468b30c"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/pork_miso_grill.json"
@@ -2942,7 +2986,7 @@ hash = "c7a2e75c995ed32925b24006a0d8c6f324e075d1d000458ba43fb875c7016f68"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/simmered_mizuna_and_mushroom.json"
-hash = "a1d210c3220a3306f11ca4bf45a899d68886295dca5ce40c6aef0a0556c26347"
+hash = "213d1010c2391021db5bd4ec14971c5764079ad3af4b5ff8bf82087b8354f30e"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/tomato_soup.json"
@@ -4305,12 +4349,16 @@ file = "kubejs/startup_scripts/food_values.js"
 hash = "69f13c5c66db35601bbc2838945955ce2ff80f98efd116b626312e4afd3bda4b"
 
 [[files]]
+file = "kubejs/startup_scripts/iv_food.js"
+hash = "3de7d8416c5862030ecbd9cc0999367172ea7d4ef08b224002383f0da835e85c"
+
+[[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"
 hash = "64b2c616ba98fdbef426da2621863c5bb4826b9c60d0826233927e33f4cae6e4"
 
 [[files]]
 file = "kubejs/startup_scripts/quanpack_items.js"
-hash = "8627b7b33beca54c54a587070f8077e80433dddc144211682f896bc3e4022f79"
+hash = "2fc1a87342b3063b5890db9c89c6c5c82691c3fecd3b176aa2848c0332297d2a"
 
 [[files]]
 file = "kubejs/startup_scripts/rabbit_stew.js"

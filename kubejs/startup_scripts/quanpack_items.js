@@ -10,6 +10,10 @@ StartupEvents.registry('item', event => {
       .displayName('Glazed Butadon Pork')
       .texture('minecraft:item/cooked_porkchop')
       .color(0, 0xC89060)
+    event.create('quanpack:oyako_topping')
+      .displayName('Simmered Oyako Chicken and Egg')
+      .texture('minecraft:item/cooked_chicken')
+      .color(0, 0xF0D080)
   } catch (e) {
     console.warn('quanpack_items.js: ' + e)
   }

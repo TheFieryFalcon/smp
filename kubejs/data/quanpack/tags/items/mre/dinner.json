@@ -1,0 +1,225 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "dcs_climate:food/casserole_doria_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/casserole_gratin_shrimp_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/casserole_janssons_frestelese_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/casserole_moussaka_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/casserole_shepherds_pie_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/plate_beef_cooked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/plate_big_chicken_cooked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/plate_big_garlic_cooked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/plate_meat_cooked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/plate_pumpkin_cooked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/plate_stuffed_bellpepper_cooked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/plate_stuffed_paprika_cooked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_baiqieji",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_cashew_chicken",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_fuyung_dan",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_gan_shao_xia",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_gan_shao_yu",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_green_squid",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_koushuiji",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_mabo_tofu",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_sanbeiji",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_yuxiang_qiezi",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/saute_yuxiang_rousi",
+   "required": false
+  },
+  {
+   "id": "rats:confit_byaldi",
+   "required": false
+  },
+  {
+   "id": "rats:potato_knishes",
+   "required": false
+  },
+  {
+   "id": "reagenica:beef_stew",
+   "required": false
+  },
+  {
+   "id": "reagenica:chicken_saute",
+   "required": false
+  },
+  {
+   "id": "reagenica:chicken_saute_with_potato",
+   "required": false
+  },
+  {
+   "id": "reagenica:chikuzenni",
+   "required": false
+  },
+  {
+   "id": "reagenica:cream_stew",
+   "required": false
+  },
+  {
+   "id": "reagenica:fig_and_meat_saute",
+   "required": false
+  },
+  {
+   "id": "reagenica:fried_cod",
+   "required": false
+  },
+  {
+   "id": "reagenica:fried_salmon",
+   "required": false
+  },
+  {
+   "id": "reagenica:ginkgo_gohan",
+   "required": false
+  },
+  {
+   "id": "reagenica:maitake_salmon_gohan",
+   "required": false
+  },
+  {
+   "id": "reagenica:matsutake_gohan",
+   "required": false
+  },
+  {
+   "id": "reagenica:nanbanzuke",
+   "required": false
+  },
+  {
+   "id": "reagenica:nikujaga",
+   "required": false
+  },
+  {
+   "id": "reagenica:oyakodon",
+   "required": false
+  },
+  {
+   "id": "reagenica:pot_au_feu",
+   "required": false
+  },
+  {
+   "id": "reagenica:tonkatsu",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:cheese_gyudon",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:katsudon",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:nikujaga",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:stew",
+   "required": false
+  },
+  {
+   "id": "tofucraft:sukiyaki",
+   "required": false
+  },
+  {
+   "id": "tofucraft:tastybeefstew",
+   "required": false
+  },
+  {
+   "id": "tofucraft:tastystew",
+   "required": false
+  },
+  {
+   "id": "urushi:butadon",
+   "required": false
+  },
+  {
+   "id": "urushi:cheese_gyudon",
+   "required": false
+  },
+  {
+   "id": "urushi:cheese_gyudon_with_onsen_egg",
+   "required": false
+  },
+  {
+   "id": "urushi:green_onion_and_raw_egg_gyudon",
+   "required": false
+  },
+  {
+   "id": "urushi:gyudon",
+   "required": false
+  },
+  {
+   "id": "urushi:kitsune_udon",
+   "required": false
+  },
+  {
+   "id": "urushi:mustard_leaf_and_cod_caviar_gyudon",
+   "required": false
+  }
+ ]
+}

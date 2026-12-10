@@ -1,0 +1,24 @@
+{
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "reagenica:vinegars"
+  },
+  {
+   "tag": "reagenica:onions"
+  },
+  {
+   "item": "dcs_climate:food/tempura_fish"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "item": "minecraft:carrot"
+  }
+ ],
+ "result": {
+  "item": "reagenica:nanbanzuke",
+  "count": 2
+ }
+}

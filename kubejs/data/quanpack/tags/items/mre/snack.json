@@ -1,0 +1,413 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomancy:nutrient_bar",
+   "required": false
+  },
+  {
+   "id": "create:bar_of_chocolate",
+   "required": false
+  },
+  {
+   "id": "create:chocolate_glazed_berries",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/bread_nuts_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_baklava",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_berry",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_butter",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_cassata",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_chocolate",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_cream_mango",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_cream_sesami",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_cream_vanilla",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_greentea",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_jelly_grape",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_jelly_rose",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_lemon",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/cake_tarte_tatin",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/crepe_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/crepe_berry",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/crepe_caramel",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/crepe_cocoa",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/crepe_cream",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/crepe_sugar",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/crepe_tuna",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/donut_berry",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/donut_cocoa",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/donut_coconut",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/donut_jelly",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/donut_mint",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/donut_rose",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/donut_sugar",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/icecream_cocoa",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/icecream_nuts",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/icecream_pudding",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/salad_nuts",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/stew_palmnuts",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_berry_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_cocoa_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_lemon_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_peach_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/tart_pistachio_baked",
+   "required": false
+  },
+  {
+   "id": "dcs_climate:food/wagashi_daifuku",
+   "required": false
+  },
+  {
+   "id": "northstar:chocolate_ice_cream",
+   "required": false
+  },
+  {
+   "id": "rats:potato_pancake",
+   "required": false
+  },
+  {
+   "id": "reagenica:dango_kinako",
+   "required": false
+  },
+  {
+   "id": "reagenica:dango_sanshoku",
+   "required": false
+  },
+  {
+   "id": "reagenica:popcorn",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:apple_muffin",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:applecandy",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:baked_rice_cake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:blueberry_muffin",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:cake_chiffon",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:cake_roll",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:caramel_popcorn",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:cheese_cake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:chocolate",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:chocolate_muffin",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:coconuts_cookie",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:cookie_jam",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:cup_cake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:devil_cake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:donut_choco",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:donut_plane",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:donut_strawberrychoco",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:fruit_crepe",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:german_tree_cake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:icebox_cookie",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:icing_cookies",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:kinakomochi",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:lemon_cookie",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:ohagi",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:orange_tart",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:pretzel",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:pudding",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:red_bean_dango",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:salt_popcorn",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:scone",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:short_cake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:softcream_chocolate",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:sponge_cake",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:strawberry_tart",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:tri_color_dango",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:white_chocolate",
+   "required": false
+  },
+  {
+   "id": "sweetmagic:witch_cake",
+   "required": false
+  },
+  {
+   "id": "tofucraft:goheimochi",
+   "required": false
+  },
+  {
+   "id": "tofucraft:kinako_mochi",
+   "required": false
+  },
+  {
+   "id": "tofucraft:monster_jerky",
+   "required": false
+  },
+  {
+   "id": "tofucraft:okara_donut",
+   "required": false
+  },
+  {
+   "id": "tofucraft:pudding",
+   "required": false
+  },
+  {
+   "id": "tofucraft:pudding_soymilk",
+   "required": false
+  },
+  {
+   "id": "tofucraft:zunda_mochi",
+   "required": false
+  },
+  {
+   "id": "urushi:color_dango",
+   "required": false
+  },
+  {
+   "id": "urushi:kusa_dango",
+   "required": false
+  },
+  {
+   "id": "urushi:kusa_mochi",
+   "required": false
+  },
+  {
+   "id": "urushi:matcha_yokan",
+   "required": false
+  },
+  {
+   "id": "urushi:mitarashi_dango",
+   "required": false
+  },
+  {
+   "id": "urushi:ohagi",
+   "required": false
+  },
+  {
+   "id": "urushi:rice_cake",
+   "required": false
+  },
+  {
+   "id": "urushi:roasted_rice_cake",
+   "required": false
+  },
+  {
+   "id": "urushi:sakura_mochi",
+   "required": false
+  },
+  {
+   "id": "urushi:sakura_yokan",
+   "required": false
+  },
+  {
+   "id": "urushi:yokan",
+   "required": false
+  }
+ ]
+}

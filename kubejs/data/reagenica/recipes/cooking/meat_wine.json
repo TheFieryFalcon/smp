@@ -9,6 +9,12 @@
   },
   {
    "tag": "forge:butter"
+  },
+  {
+   "item": "dcs_climate:food/food_basesoup_beef"
+  },
+  {
+   "tag": "reagenica:onions"
   }
  ],
  "result": {

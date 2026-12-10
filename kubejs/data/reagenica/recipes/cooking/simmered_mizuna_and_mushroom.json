@@ -17,7 +17,7 @@
    "tag": "forge:ingredients/basesoup"
   },
   {
-   "tag": "forge:soysauce"
+   "item": "tofucraft:bottle_dashi"
   }
  ],
  "result": {

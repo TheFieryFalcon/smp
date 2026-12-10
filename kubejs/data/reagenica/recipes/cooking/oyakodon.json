@@ -14,11 +14,15 @@
    "item": "reagenica:mirin"
   },
   {
-   "tag": "forge:soysauce"
+   "item": "dcs_climate:food/food_basesoup_chicken"
+  },
+  {
+   "tag": "reagenica:onions"
   }
  ],
  "result": {
-  "item": "reagenica:oyakodon",
+  "item": "quanpack:oyako_topping",
   "count": 2
- }
+ },
+ "no_bowl": true
 }

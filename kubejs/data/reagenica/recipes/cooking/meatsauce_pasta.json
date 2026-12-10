@@ -5,10 +5,7 @@
    "item": "reagenica:noodle"
   },
   {
-   "tag": "forge:crops/tomato"
-  },
-  {
-   "tag": "reagenica:meats"
+   "item": "dcs_climate:food/food_bolognese_sauce"
   },
   {
    "tag": "forge:butter"

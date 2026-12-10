@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "quanpack:oyako_topping"
+  },
+  {
+   "item": "urushi:rice"
+  }
+ ],
+ "result": {
+  "item": "reagenica:oyakodon",
+  "count": 1
+ }
+}

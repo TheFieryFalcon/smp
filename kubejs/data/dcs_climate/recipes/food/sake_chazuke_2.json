@@ -1,0 +1,37 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/chazuke_sake",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "tag": "forge:foods/boiled_rice"
+  },
+  {
+   "item": "dcs_climate:food/cup_tea_green"
+  },
+  {
+   "tag": "forge:foods/cooked_salmon"
+  },
+  {
+   "item": "dcs_climate:food/food_tsukemono"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

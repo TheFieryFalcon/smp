@@ -1,12 +1,15 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "tag": "forge:crops/rice"
-    }
-  ],
-  "result": {
-    "item": "reagenica:gohan",
-    "count": 1
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "forge:foods/boiled_rice"
+  },
+  {
+   "tag": "forge:soysauce"
   }
+ ],
+ "result": {
+  "item": "reagenica:gohan",
+  "count": 1
+ }
 }

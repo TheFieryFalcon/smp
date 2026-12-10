@@ -1,0 +1,37 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:mitarashi_dango",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:glowstone_dust"
+  },
+  {
+   "item": "urushi:rice_cake"
+  },
+  {
+   "item": "urushi:rice_cake"
+  },
+  {
+   "tag": "forge:rods/wooden"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

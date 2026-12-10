@@ -1,0 +1,34 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:tofu_buns_burger",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "tofucraft:tofugrilled"
+  },
+  {
+   "item": "tofucraft:tofugrilled"
+  },
+  {
+   "item": "tofucraft:tofuhamburg"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:soy_sauce"
+  },
+  {
+   "tag": "forge:crops/green_onion",
+   "count": 4
+  },
+  {
+   "tag": "forge:crops/cabbage",
+   "count": 2
+  },
+  {
+   "tag": "forge:raw_pork",
+   "count": 2
+  },
+  {
+   "tag": "forge:flour",
+   "count": 4
+  },
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:water"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:dumpling",
+   "count": 2
+  }
+ ]
+}

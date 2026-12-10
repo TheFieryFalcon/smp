@@ -1,0 +1,34 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:sakura_mochi",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "urushi:rice_cake"
+  },
+  {
+   "item": "urushi:sakura_leaves"
+  },
+  {
+   "tag": "forge:crops/adzuki"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

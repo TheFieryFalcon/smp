@@ -1,0 +1,30 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/chestnut",
+   "count": 8
+  },
+  {
+   "tag": "forge:cook/rice",
+   "count": 4
+  },
+  {
+   "tag": "forge:salt",
+   "count": 2
+  },
+  {
+   "tag": "forge:water",
+   "count": 4
+  },
+  {
+   "tag": "forge:seaweed"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:kurigohan",
+   "count": 1
+  }
+ ]
+}

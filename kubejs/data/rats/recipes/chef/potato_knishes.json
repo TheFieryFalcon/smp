@@ -1,0 +1,8 @@
+{
+ "type": "rats:chef",
+ "count": 1,
+ "ingredient": {
+  "item": "dcs_climate:food/tart_quiche_potato_baked"
+ },
+ "result": "rats:potato_knishes"
+}

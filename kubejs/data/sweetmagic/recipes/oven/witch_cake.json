@@ -1,0 +1,41 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:dyes"
+  },
+  {
+   "tag": "forge:dyes"
+  },
+  {
+   "tag": "forge:chocolate"
+  },
+  {
+   "tag": "forge:flour",
+   "count": 4
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 2
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:ingredients/cow_milk",
+   "count": 2
+  },
+  {
+   "tag": "forge:sugar"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:witch_cake",
+   "count": 2
+  }
+ ]
+}

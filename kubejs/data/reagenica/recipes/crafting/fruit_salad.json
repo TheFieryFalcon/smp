@@ -1,0 +1,43 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:fruit_salad",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "item": "reagenica:mizuna"
+  },
+  {
+   "item": "reagenica:grape"
+  },
+  {
+   "item": "reagenica:fig"
+  },
+  {
+   "item": "minecraft:sweet_berries"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "item": "minecraft:bowl"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

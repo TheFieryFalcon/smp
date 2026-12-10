@@ -1,0 +1,37 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:natto_rice",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:cook/rice"
+  },
+  {
+   "tag": "forge:cook/rice"
+  },
+  {
+   "tag": "forge:natto"
+  },
+  {
+   "tag": "forge:natto"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

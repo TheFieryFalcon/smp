@@ -1,0 +1,27 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/coconut",
+   "count": 4
+  },
+  {
+   "tag": "forge:ingredients/cow_milk",
+   "count": 4
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 4
+  },
+  {
+   "item": "sweetmagic:rum",
+   "count": 8
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:coconut_milk_liqueur",
+   "count": 6
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:salmon_sushi",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "urushi:salmon_sashimi"
+  },
+  {
+   "item": "urushi:syari"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

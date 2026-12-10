@@ -1,0 +1,44 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/potato",
+   "count": 4
+  },
+  {
+   "tag": "forge:crops/carrot",
+   "count": 2
+  },
+  {
+   "tag": "forge:crops/onion",
+   "count": 2
+  },
+  {
+   "tag": "forge:crops/greenbeans"
+  },
+  {
+   "tag": "forge:raw_beef"
+  },
+  {
+   "tag": "forge:soy_sauce",
+   "count": 2
+  },
+  {
+   "tag": "forge:wine",
+   "count": 2
+  },
+  {
+   "tag": "forge:water",
+   "count": 3
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:nikujaga",
+   "count": 2
+  }
+ ]
+}

@@ -1,18 +1,21 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "item": "reagenica:noodle"
-    },
-    {
-      "tag": "forge:crops/tomato"
-    },
-    {
-      "tag": "reagenica:meats"
-    }
-  ],
-  "result": {
-    "item": "reagenica:meatsauce_spaghetti",
-    "count": 2
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "item": "reagenica:noodle"
+  },
+  {
+   "tag": "forge:crops/tomato"
+  },
+  {
+   "tag": "reagenica:meats"
+  },
+  {
+   "tag": "forge:butter"
   }
+ ],
+ "result": {
+  "item": "reagenica:meatsauce_spaghetti",
+  "count": 2
+ }
 }

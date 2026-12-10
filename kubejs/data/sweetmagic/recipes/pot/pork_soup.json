@@ -1,0 +1,36 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:raw_pork"
+  },
+  {
+   "tag": "forge:miso",
+   "count": 3
+  },
+  {
+   "tag": "forge:crops/onion",
+   "count": 2
+  },
+  {
+   "tag": "forge:crops/japanese_radish"
+  },
+  {
+   "tag": "forge:crops/carrot"
+  },
+  {
+   "tag": "forge:bonito_flakes",
+   "count": 2
+  },
+  {
+   "tag": "forge:water",
+   "count": 4
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:pork_soup",
+   "count": 2
+  }
+ ]
+}

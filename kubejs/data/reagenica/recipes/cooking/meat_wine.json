@@ -1,0 +1,18 @@
+{
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "reagenica:meats"
+  },
+  {
+   "item": "reagenica:wine"
+  },
+  {
+   "tag": "forge:butter"
+  }
+ ],
+ "result": {
+  "item": "reagenica:meat_wine",
+  "count": 2
+ }
+}

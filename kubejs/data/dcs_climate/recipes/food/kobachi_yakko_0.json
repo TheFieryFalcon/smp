@@ -1,0 +1,34 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/kobachi_yakko",
+  "count": 3
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/tofu"
+  },
+  {
+   "tag": "forge:crops/leeks"
+  },
+  {
+   "tag": "forge:ingredients/soysauce"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

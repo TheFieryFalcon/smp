@@ -1,0 +1,29 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:mushroom",
+   "count": 3
+  },
+  {
+   "tag": "forge:crops/cabbage",
+   "count": 2
+  },
+  {
+   "tag": "forge:crops/lemon",
+   "count": 2
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:sauteed_mushrooms",
+   "count": 1
+  }
+ ]
+}

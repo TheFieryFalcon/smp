@@ -1,0 +1,21 @@
+{
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "reagenica:fig"
+  },
+  {
+   "item": "reagenica:fruit_vinegar"
+  },
+  {
+   "tag": "forge:butter"
+  }
+ ],
+ "result": {
+  "item": "reagenica:candied_fig",
+  "count": 2
+ }
+}

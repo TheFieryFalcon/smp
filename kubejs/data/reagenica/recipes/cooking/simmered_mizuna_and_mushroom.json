@@ -1,0 +1,27 @@
+{
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "reagenica:edible_mushrooms"
+  },
+  {
+   "item": "reagenica:mizuna"
+  },
+  {
+   "item": "reagenica:soy_sauce"
+  },
+  {
+   "item": "reagenica:mirin"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "result": {
+  "item": "reagenica:simmered_mizuna_and_mushroom",
+  "count": 2
+ }
+}

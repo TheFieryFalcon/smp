@@ -1,0 +1,43 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/taco_fish",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/bread_tortilla_baked"
+  },
+  {
+   "tag": "forge:foods/cooked_fishes"
+  },
+  {
+   "tag": "forge:crops/avocado"
+  },
+  {
+   "tag": "forge:crops/green_leafs"
+  },
+  {
+   "tag": "forge:ingredients/salsa"
+  },
+  {
+   "tag": "forge:ingredients/mayonnaise"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

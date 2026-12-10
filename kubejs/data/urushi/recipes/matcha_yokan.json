@@ -1,0 +1,37 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:matcha_yokan",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "urushi:kanten_powder"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "urushi:matcha_dust"
+  },
+  {
+   "tag": "forge:crops/adzuki"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

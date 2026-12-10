@@ -1,19 +1,22 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "item": "reagenica:dough"
-    },
-    {
-      "tag": "forge:crops/corn"
-    },
-    {
-      "item": "reagenica:milk"
-    }
-  ],
-  "result": {
-    "item": "reagenica:pizza_corn",
-    "count": 2
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "item": "reagenica:dough"
   },
-  "no_bowl": true
+  {
+   "tag": "forge:crops/corn"
+  },
+  {
+   "item": "reagenica:milk"
+  },
+  {
+   "tag": "forge:ingredients/cheese"
+  }
+ ],
+ "result": {
+  "item": "reagenica:pizza_corn",
+  "count": 2
+ },
+ "no_bowl": true
 }

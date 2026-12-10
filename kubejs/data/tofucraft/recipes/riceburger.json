@@ -1,0 +1,31 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:riceburger",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "tofucraft:onigiri"
+  },
+  {
+   "item": "minecraft:cooked_beef"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

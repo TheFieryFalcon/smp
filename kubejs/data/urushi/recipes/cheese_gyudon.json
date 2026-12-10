@@ -1,0 +1,31 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:cheese_gyudon",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "urushi:so"
+  },
+  {
+   "item": "urushi:gyudon"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

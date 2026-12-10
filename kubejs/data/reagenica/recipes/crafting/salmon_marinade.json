@@ -1,0 +1,40 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:salmon_marinade",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "item": "reagenica:fruit_vinegar"
+  },
+  {
+   "item": "minecraft:salmon"
+  },
+  {
+   "tag": "reagenica:onions"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "item": "minecraft:bowl"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

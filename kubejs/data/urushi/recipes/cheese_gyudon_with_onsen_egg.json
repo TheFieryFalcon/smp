@@ -1,0 +1,31 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:cheese_gyudon_with_onsen_egg",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "urushi:onsen_egg"
+  },
+  {
+   "item": "urushi:cheese_gyudon"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

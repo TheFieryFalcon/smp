@@ -1,0 +1,29 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:dyes/pink"
+  },
+  {
+   "tag": "forge:dyes/lime"
+  },
+  {
+   "tag": "forge:flour",
+   "count": 6
+  },
+  {
+   "tag": "forge:water",
+   "count": 5
+  },
+  {
+   "item": "minecraft:stick",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:tri_color_dango",
+   "count": 2
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "sweetmagic:freezer_craft",
+ "ingredients": [
+  {
+   "tag": "forge:raw_salmon",
+   "count": 4
+  },
+  {
+   "tag": "forge:crops/onion",
+   "count": 4
+  },
+  {
+   "tag": "forge:crops/lemon"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:water",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:salmon_carpaccio",
+   "count": 2
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:carrot_stick_with_misomayo",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "tag": "forge:miso"
+  },
+  {
+   "tag": "forge:mayonnaise"
+  },
+  {
+   "item": "minecraft:carrot"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

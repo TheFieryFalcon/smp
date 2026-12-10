@@ -1,0 +1,47 @@
+{
+ "type": "tofucraft:tofu_pot_shapeless",
+ "category": "meal",
+ "cook_time": 400,
+ "exp": 0.6,
+ "fluid": [],
+ "ingredients": [
+  {
+   "item": "minecraft:brown_mushroom"
+  },
+  {
+   "item": "minecraft:red_mushroom"
+  },
+  [
+   {
+    "item": "minecraft:cooked_chicken"
+   },
+   {
+    "item": "minecraft:cooked_mutton"
+   },
+   {
+    "item": "minecraft:cooked_porkchop"
+   },
+   {
+    "item": "minecraft:cooked_rabbit"
+   }
+  ],
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  },
+  {
+   "tag": "forge:crops/wheat"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:tastystew"
+ }
+}

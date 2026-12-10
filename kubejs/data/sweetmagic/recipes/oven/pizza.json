@@ -1,0 +1,49 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:ketchup",
+   "count": 3
+  },
+  {
+   "tag": "forge:crops/onion",
+   "count": 3
+  },
+  {
+   "tag": "forge:crops/greenpepper",
+   "count": 2
+  },
+  {
+   "tag": "forge:foods/meat/raw",
+   "count": 2
+  },
+  {
+   "tag": "forge:ingredients/cheese",
+   "count": 5
+  },
+  {
+   "tag": "forge:flour",
+   "count": 5
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:oil",
+   "count": 2
+  },
+  {
+   "tag": "forge:water",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:pizza",
+   "count": 2
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:toast",
+   "count": 4
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 2
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  },
+  {
+   "item": "minecraft:sugar"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:french_toast",
+   "count": 1
+  }
+ ]
+}

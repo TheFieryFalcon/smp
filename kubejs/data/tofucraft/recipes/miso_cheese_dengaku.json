@@ -1,0 +1,40 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:miso_cheese_dengaku",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "tag": "forge:miso"
+  },
+  {
+   "item": "tofucraft:soy_cheese"
+  },
+  {
+   "item": "tofucraft:soy_cheese"
+  },
+  {
+   "tag": "forge:tofu"
+  },
+  {
+   "item": "minecraft:stick"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

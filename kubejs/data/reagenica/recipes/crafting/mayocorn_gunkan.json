@@ -1,21 +1,37 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "item": "reagenica:sumeshi"
-    },
-    {
-      "tag": "forge:crops/corn"
-    },
-    {
-      "item": "reagenica:mayonnaise"
-    },
-    {
-      "item": "reagenica:nori"
-    }
-  ],
-  "result": {
-    "item": "reagenica:mayocorn_gunkan",
-    "count": 4
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:mayocorn_gunkan",
+  "count": 4
+ },
+ "ingredients": [
+  {
+   "item": "reagenica:sumeshi"
+  },
+  {
+   "tag": "forge:crops/corn"
+  },
+  {
+   "tag": "forge:mayonnaise"
+  },
+  {
+   "item": "reagenica:nori"
   }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

@@ -1,15 +1,21 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "tag": "forge:crops/corn"
-    },
-    {
-      "item": "reagenica:milk"
-    }
-  ],
-  "result": {
-    "item": "reagenica:corn_soup",
-    "count": 2
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "forge:crops/corn"
+  },
+  {
+   "item": "reagenica:milk"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
+  },
+  {
+   "tag": "forge:wine"
   }
+ ],
+ "result": {
+  "item": "reagenica:corn_soup",
+  "count": 2
+ }
 }

@@ -1,18 +1,24 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "item": "minecraft:carrot"
-    },
-    {
-      "tag": "reagenica:onions"
-    },
-    {
-      "item": "reagenica:salt"
-    }
-  ],
-  "result": {
-    "item": "reagenica:onion_soup",
-    "count": 2
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "item": "minecraft:carrot"
+  },
+  {
+   "tag": "reagenica:onions"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
+  },
+  {
+   "tag": "forge:wine"
   }
+ ],
+ "result": {
+  "item": "reagenica:onion_soup",
+  "count": 2
+ }
 }

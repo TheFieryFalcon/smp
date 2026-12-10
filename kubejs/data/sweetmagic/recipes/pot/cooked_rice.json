@@ -1,0 +1,19 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:foods/boiled_rice",
+   "count": 4
+  },
+  {
+   "tag": "forge:water",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:cooked_rice",
+   "count": 3
+  }
+ ]
+}

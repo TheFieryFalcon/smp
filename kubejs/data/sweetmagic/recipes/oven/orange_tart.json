@@ -1,0 +1,37 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/orange",
+   "count": 8
+  },
+  {
+   "tag": "forge:crops/mint",
+   "count": 2
+  },
+  {
+   "tag": "forge:flour",
+   "count": 4
+  },
+  {
+   "tag": "forge:custard",
+   "count": 3
+  },
+  {
+   "tag": "forge:cream"
+  },
+  {
+   "tag": "forge:vannila_essence",
+   "count": 4
+  },
+  {
+   "tag": "forge:sugar"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:orange_tart",
+   "count": 2
+  }
+ ]
+}

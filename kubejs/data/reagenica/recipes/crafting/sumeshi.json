@@ -1,0 +1,34 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:sumeshi",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "reagenica:rice_vinegar"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "reagenica:gohan"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:onigiri_miso",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "item": "reagenica:gohan"
+  },
+  {
+   "tag": "forge:miso"
+  },
+  {
+   "item": "reagenica:nori"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

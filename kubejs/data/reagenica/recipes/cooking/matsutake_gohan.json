@@ -1,18 +1,21 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "tag": "forge:crops/rice"
-    },
-    {
-      "item": "reagenica:soy_sauce"
-    },
-    {
-      "item": "reagenica:tricholoma_matsutake"
-    }
-  ],
-  "result": {
-    "item": "reagenica:matsutake_gohan",
-    "count": 1
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "forge:foods/boiled_rice"
+  },
+  {
+   "item": "reagenica:soy_sauce"
+  },
+  {
+   "item": "reagenica:tricholoma_matsutake"
+  },
+  {
+   "tag": "forge:soysauce"
   }
+ ],
+ "result": {
+  "item": "reagenica:matsutake_gohan",
+  "count": 1
+ }
 }

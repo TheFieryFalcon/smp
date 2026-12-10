@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:foods/boiled_rice"
+  }
+ ],
+ "result": {
+  "count": 2,
+  "item": "tofucraft:onigiri"
+ }
+}

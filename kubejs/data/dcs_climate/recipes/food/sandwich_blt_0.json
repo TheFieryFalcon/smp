@@ -1,0 +1,37 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/sandwich_blt",
+  "count": 3
+ },
+ "ingredients": [
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "tag": "forge:crops/lettuce"
+  },
+  {
+   "tag": "forge:crops/tomato"
+  },
+  {
+   "tag": "forge:ingredients/bacon"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

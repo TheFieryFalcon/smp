@@ -1,0 +1,42 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/cabbage",
+   "count": 4
+  },
+  {
+   "tag": "forge:crops/onion",
+   "count": 3
+  },
+  {
+   "tag": "forge:crops/carrot",
+   "count": 2
+  },
+  {
+   "tag": "forge:vegetables"
+  },
+  {
+   "tag": "forge:foods/meat/raw",
+   "count": 2
+  },
+  {
+   "tag": "forge:soy_sauce",
+   "count": 1
+  },
+  {
+   "tag": "forge:wine",
+   "count": 2
+  },
+  {
+   "tag": "forge:oil",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:salad_mixoil",
+   "count": 1
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "item": "minecraft:pumpkin"
+  },
+  {
+   "tag": "forge:water"
+  },
+  {
+   "item": "minecraft:sugar"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:pumpkin_nituke",
+   "count": 1
+  }
+ ]
+}

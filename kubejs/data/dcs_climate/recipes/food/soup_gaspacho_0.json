@@ -1,0 +1,43 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/soup_gaspacho",
+  "count": 3
+ },
+ "ingredients": [
+  {
+   "tag": "forge:crops/tomato"
+  },
+  {
+   "tag": "forge:crops/cucumber"
+  },
+  {
+   "tag": "forge:crops/paprika"
+  },
+  {
+   "tag": "forge:crops/garlic"
+  },
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "tag": "forge:ingredients/plant_oil"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

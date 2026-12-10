@@ -1,0 +1,35 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:hamburg",
+   "count": 2
+  },
+  {
+   "tag": "forge:toast",
+   "count": 4
+  },
+  {
+   "tag": "forge:crops/onion",
+   "count": 2
+  },
+  {
+   "tag": "forge:crops/lettuce",
+   "count": 2
+  },
+  {
+   "tag": "forge:ingredients/cheese",
+   "count": 4
+  },
+  {
+   "tag": "forge:ketchup",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:hamburger",
+   "count": 1
+  }
+ ]
+}

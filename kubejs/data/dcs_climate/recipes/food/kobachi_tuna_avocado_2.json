@@ -1,0 +1,40 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/kobachi_tuna_avocado",
+  "count": 3
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/tuna"
+  },
+  {
+   "tag": "forge:crops/avocado"
+  },
+  {
+   "tag": "forge:crops/onions"
+  },
+  {
+   "tag": "forge:ingredients/kukui_nuts"
+  },
+  {
+   "tag": "forge:ingredients/soysauce"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

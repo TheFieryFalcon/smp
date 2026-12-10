@@ -1,27 +1,43 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "item": "reagenica:mizuna"
-    },
-    {
-      "item": "reagenica:mizuna"
-    },
-    {
-      "tag": "forge:crops/tomato"
-    },
-    {
-      "item": "minecraft:carrot"
-    },
-    {
-      "item": "minecraft:bowl"
-    },
-    {
-      "item": "minecraft:bowl"
-    }
-  ],
-  "result": {
-    "item": "reagenica:garden_salad",
-    "count": 2
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:garden_salad",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "item": "reagenica:mizuna"
+  },
+  {
+   "item": "reagenica:mizuna"
+  },
+  {
+   "tag": "forge:crops/tomato"
+  },
+  {
+   "item": "minecraft:carrot"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "item": "minecraft:bowl"
   }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

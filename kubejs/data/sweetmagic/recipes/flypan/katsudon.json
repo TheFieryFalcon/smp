@@ -1,0 +1,45 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:pork_cutlet",
+   "count": 2
+  },
+  {
+   "tag": "forge:cook/rice",
+   "count": 3
+  },
+  {
+   "tag": "forge:crops/onion",
+   "count": 2
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 8
+  },
+  {
+   "tag": "forge:bonito_flakes"
+  },
+  {
+   "tag": "forge:wine",
+   "count": 2
+  },
+  {
+   "tag": "forge:soy_sauce",
+   "count": 2
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 2
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:katsudon",
+   "count": 1
+  }
+ ]
+}

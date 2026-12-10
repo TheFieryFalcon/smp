@@ -1,27 +1,27 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "tag": "forge:crops/tomato"
-    },
-    {
-      "tag": "forge:crops/tomato"
-    },
-    {
-      "tag": "reagenica:onions"
-    },
-    {
-      "item": "minecraft:carrot"
-    },
-    {
-      "item": "minecraft:potato"
-    },
-    {
-      "item": "reagenica:salt"
-    }
-  ],
-  "result": {
-    "item": "reagenica:minestrone",
-    "count": 2
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "forge:crops/tomato"
+  },
+  {
+   "tag": "forge:crops/tomato"
+  },
+  {
+   "tag": "reagenica:onions"
+  },
+  {
+   "item": "minecraft:carrot"
+  },
+  {
+   "item": "minecraft:potato"
+  },
+  {
+   "tag": "forge:wine"
   }
+ ],
+ "result": {
+  "item": "reagenica:minestrone",
+  "count": 2
+ }
 }

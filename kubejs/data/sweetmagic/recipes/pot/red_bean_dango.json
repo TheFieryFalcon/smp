@@ -1,0 +1,31 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/adzukibeans",
+   "count": 6
+  },
+  {
+   "tag": "forge:flour",
+   "count": 6
+  },
+  {
+   "tag": "forge:salt",
+   "count": 3
+  },
+  {
+   "tag": "forge:water",
+   "count": 5
+  },
+  {
+   "item": "minecraft:stick",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:red_bean_dango",
+   "count": 2
+  }
+ ]
+}

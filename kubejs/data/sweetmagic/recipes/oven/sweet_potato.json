@@ -1,0 +1,30 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/sweetpotato",
+   "count": 4
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  },
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:sugar"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:sweet_potato",
+   "count": 1
+  }
+ ]
+}

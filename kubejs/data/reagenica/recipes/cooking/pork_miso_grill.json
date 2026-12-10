@@ -1,0 +1,24 @@
+{
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "item": "minecraft:porkchop"
+  },
+  {
+   "tag": "reagenica:onions"
+  },
+  {
+   "tag": "forge:miso"
+  },
+  {
+   "item": "reagenica:mirin"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "result": {
+  "item": "reagenica:pork_miso_grill",
+  "count": 2
+ }
+}

@@ -1,15 +1,21 @@
 {
-  "type": "reagenica:cooking",
-  "inputs": [
-    {
-      "tag": "forge:crops/tomato"
-    },
-    {
-      "item": "reagenica:salt"
-    }
-  ],
-  "result": {
-    "item": "reagenica:tomato_soup",
-    "count": 2
+ "type": "reagenica:cooking",
+ "inputs": [
+  {
+   "tag": "forge:crops/tomato"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
+  },
+  {
+   "tag": "forge:wine"
   }
+ ],
+ "result": {
+  "item": "reagenica:tomato_soup",
+  "count": 2
+ }
 }

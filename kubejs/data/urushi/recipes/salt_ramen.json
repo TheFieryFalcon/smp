@@ -1,0 +1,40 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:salt_ramen",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:cooked_porkchop"
+  },
+  {
+   "item": "minecraft:egg"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "urushi:alkaline_noodles"
+  },
+  {
+   "item": "urushi:water_bamboo_cup"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

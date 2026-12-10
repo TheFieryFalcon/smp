@@ -1,0 +1,34 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:kusa_mochi",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "urushi:rice_cake"
+  },
+  {
+   "tag": "forge:weed"
+  },
+  {
+   "tag": "forge:crops/adzuki"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

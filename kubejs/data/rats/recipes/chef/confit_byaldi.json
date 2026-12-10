@@ -1,0 +1,8 @@
+{
+ "type": "rats:chef",
+ "count": 1,
+ "ingredient": {
+  "item": "dcs_climate:food/plate_stuffed_paprika_cooked"
+ },
+ "result": "rats:confit_byaldi"
+}

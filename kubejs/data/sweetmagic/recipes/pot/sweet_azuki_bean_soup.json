@@ -1,0 +1,26 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/adzukibeans",
+   "count": 6
+  },
+  {
+   "tag": "forge:rice_cake",
+   "count": 3
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:water",
+   "count": 4
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:sweet_azuki_bean_soup",
+   "count": 1
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/green_onion"
+  },
+  {
+   "tag": "forge:raw_pork",
+   "count": 2
+  },
+  {
+   "tag": "forge:flour",
+   "count": 4
+  },
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:soy_sauce"
+  },
+  {
+   "tag": "forge:water",
+   "count": 4
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:oil",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:steamed_bun",
+   "count": 2
+  }
+ ]
+}

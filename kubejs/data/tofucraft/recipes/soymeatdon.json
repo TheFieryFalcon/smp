@@ -1,0 +1,27 @@
+{
+ "type": "tofucraft:tofu_pot_shapeless",
+ "category": "meal",
+ "cook_time": 300,
+ "exp": 0.5,
+ "fluid": [],
+ "ingredients": [
+  {
+   "item": "tofucraft:soymeat"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "item": "tofucraft:leek"
+  },
+  {
+   "tag": "forge:foods/boiled_rice"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:soymeatdon"
+ }
+}

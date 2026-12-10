@@ -1,0 +1,37 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:negima",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "tofucraft:leek"
+  },
+  {
+   "item": "tofucraft:soymeat"
+  },
+  {
+   "item": "minecraft:stick"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

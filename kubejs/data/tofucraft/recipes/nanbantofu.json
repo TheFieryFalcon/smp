@@ -1,0 +1,41 @@
+{
+ "type": "tofucraft:tofu_pot_shapeless",
+ "category": "meal",
+ "cook_time": 400,
+ "exp": 0.6,
+ "fluid": [],
+ "ingredients": [
+  [
+   {
+    "tag": "forge:tofu"
+   },
+   {
+    "tag": "forge:tofu"
+   }
+  ],
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "tag": "forge:crops/wheat"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "tofucraft:chili"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:nanbantofu"
+ }
+}

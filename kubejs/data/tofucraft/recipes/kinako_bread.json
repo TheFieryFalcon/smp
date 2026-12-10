@@ -1,0 +1,40 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:kinako_bread",
+  "count": 3
+ },
+ "ingredients": [
+  {
+   "item": "tofucraft:kinako"
+  },
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "item": "tofucraft:bottle_soyoil"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "type": "reagenica:distilling",
+ "influid": {
+  "fluid": "minecraft:water",
+  "amount": 250
+ },
+ "residual": {
+  "tag": "forge:salt"
+ },
+ "bottomfluid": {
+  "fluid": "reagenica:distilled_water",
+  "amount": 250
+ }
+}

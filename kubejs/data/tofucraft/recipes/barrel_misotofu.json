@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "tag": "forge:barrels/wooden"
+  },
+  "M": {
+   "tag": "forge:miso"
+  },
+  "T": {
+   "tag": "forge:tofu"
+  }
+ },
+ "pattern": [
+  "MMM",
+  "TTT",
+  " B "
+ ],
+ "result": {
+  "item": "tofucraft:barrel_misotofu"
+ },
+ "show_notification": true
+}

@@ -1,0 +1,27 @@
+{
+ "type": "tofucraft:tofu_pot_shapeless",
+ "category": "meal",
+ "cook_time": 400,
+ "exp": 0.6,
+ "fluid": [],
+ "ingredients": [
+  {
+   "item": "tofucraft:tofudried"
+  },
+  {
+   "item": "minecraft:brown_mushroom"
+  },
+  {
+   "item": "tofucraft:bottle_dashi"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:koyadofustew"
+ }
+}

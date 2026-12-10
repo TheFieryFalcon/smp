@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:natto"
+  },
+  {
+   "tag": "forge:tofu"
+  },
+  {
+   "item": "tofucraft:leek"
+  },
+  {
+   "item": "tofucraft:glassbowl"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:nattohiyayakko"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "type": "sweetmagic:freezer_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/strawberry",
+   "count": 4
+  },
+  {
+   "tag": "forge:crops/lemon"
+  },
+  {
+   "tag": "forge:crops/mint",
+   "count": 2
+  },
+  {
+   "tag": "forge:gelatin"
+  },
+  {
+   "tag": "forge:cream",
+   "count": 6
+  },
+  {
+   "tag": "forge:ingredients/cow_milk",
+   "count": 6
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 3
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:panna_cotta",
+   "count": 12
+  }
+ ]
+}

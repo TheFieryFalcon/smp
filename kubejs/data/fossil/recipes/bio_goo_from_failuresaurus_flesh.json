@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "item": "minecraft:wheat"
+  },
+  {
+   "item": "fossil:failuresaurus_flesh"
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  }
+ ],
+ "result": {
+  "item": "fossil:bio_goo",
+  "count": 4
+ }
+}

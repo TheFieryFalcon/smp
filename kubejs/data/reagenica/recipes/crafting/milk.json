@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "#X#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "reagenica:testtube"
+  },
+  "X": {
+   "tag": "forge:ingredients/cow_milk"
+  }
+ },
+ "result": {
+  "item": "reagenica:milk",
+  "count": 8
+ }
+}

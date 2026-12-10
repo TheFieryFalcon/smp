@@ -1,0 +1,30 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "fermentation",
+ "result": {
+  "item": "dcs_climate:food/food_doubanjiang",
+  "count": 3
+ },
+ "ingredients": [
+  {
+   "tag": "forge:crops/chili"
+  },
+  {
+   "tag": "forge:crops/beans"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "heat": [
+  "WARM",
+  "HOT"
+ ],
+ "hum": [
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "NORMAL"
+ ]
+}

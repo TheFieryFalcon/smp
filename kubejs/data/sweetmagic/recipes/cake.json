@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "E": {
+   "tag": "forge:eggs"
+  },
+  "F": {
+   "tag": "forge:flour"
+  },
+  "M": {
+   "tag": "forge:ingredients/cow_milk"
+  },
+  "S": {
+   "tag": "forge:sugar"
+  }
+ },
+ "pattern": [
+  "MMM",
+  "SES",
+  "FFF"
+ ],
+ "result": {
+  "item": "minecraft:cake"
+ }
+}

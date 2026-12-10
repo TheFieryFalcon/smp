@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "minecraft:cooked_salmon"
+  }
+ ],
+ "result": {
+  "item": "reagenica:salmon_flake",
+  "count": 4
+ }
+}

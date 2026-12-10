@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:crops/cabbage"
+  }
+ ],
+ "result": {
+  "item": "sweetmagic:cabbage_seed",
+  "count": 2
+ }
+}

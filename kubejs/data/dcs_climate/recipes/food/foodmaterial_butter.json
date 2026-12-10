@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/milk_cream"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_butter"
+ }
+}

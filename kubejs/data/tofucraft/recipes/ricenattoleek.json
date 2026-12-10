@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:onigiri"
+  },
+  {
+   "tag": "forge:natto"
+  },
+  {
+   "item": "tofucraft:leek"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:ricenattoleek"
+ }
+}

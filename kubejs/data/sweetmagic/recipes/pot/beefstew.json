@@ -1,0 +1,8 @@
+{
+ "type": "sweetmagic:pot_craft",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

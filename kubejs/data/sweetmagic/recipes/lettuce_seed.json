@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:crops/lettuce"
+  }
+ ],
+ "result": {
+  "item": "sweetmagic:lettuce_seed",
+  "count": 2
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:crops/green_leafs"
+  },
+  {
+   "tag": "forge:tofu"
+  },
+  {
+   "item": "minecraft:dried_kelp"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/salad_tofu"
+ }
+}

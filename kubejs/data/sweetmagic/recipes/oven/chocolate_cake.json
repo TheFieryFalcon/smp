@@ -1,0 +1,8 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

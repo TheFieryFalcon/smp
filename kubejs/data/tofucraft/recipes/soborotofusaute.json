@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:tofuminced"
+  },
+  {
+   "item": "minecraft:cooked_porkchop"
+  },
+  {
+   "item": "minecraft:carrot"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "item": "tofucraft:bottle_dashi"
+  },
+  {
+   "item": "tofucraft:bottle_soyoil"
+  },
+  {
+   "item": "minecraft:bowl"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:soborotofusaute"
+ }
+}

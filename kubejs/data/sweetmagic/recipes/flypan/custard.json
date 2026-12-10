@@ -1,0 +1,31 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/cow_milk",
+   "count": 4
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 4
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 2
+  },
+  {
+   "tag": "forge:flour",
+   "count": 3
+  },
+  {
+   "tag": "forge:vannila_essence",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:custard",
+   "count": 12
+  }
+ ]
+}

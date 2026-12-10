@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:onigiri"
+  },
+  {
+   "item": "tofucraft:tofuminced"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "item": "tofucraft:leek"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:ricesoborotofu"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "type": "sweetmagic:freezer_craft",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

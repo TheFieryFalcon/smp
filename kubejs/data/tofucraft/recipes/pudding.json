@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "item": "tofucraft:gelatin"
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "tofucraft:glassbowl"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:pudding"
+ }
+}

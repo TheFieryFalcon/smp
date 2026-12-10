@@ -1,0 +1,27 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "fermentation",
+ "result": {
+  "item": "dcs_climate:food/food_vinegar",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:sake"
+  },
+  {
+   "tag": "forge:ingredients/rices"
+  }
+ ],
+ "heat": [
+  "WARM",
+  "HOT"
+ ],
+ "hum": [
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "NORMAL"
+ ]
+}

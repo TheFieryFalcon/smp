@@ -1,0 +1,8 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

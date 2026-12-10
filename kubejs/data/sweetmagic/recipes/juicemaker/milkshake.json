@@ -1,0 +1,25 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/cow_milk",
+   "count": 2
+  },
+  {
+   "tag": "forge:vannila_essence",
+   "count": 2
+  },
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "tag": "forge:sugar"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:milkshake",
+   "count": 5
+  }
+ ]
+}

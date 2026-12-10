@@ -1,0 +1,16 @@
+{
+ "type": "reagenica:reagent_mixing",
+ "inputs": [
+  {
+   "item": "reagenica:water"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "requires_heat": false,
+ "result_a": {
+  "item": "reagenica:salt_water",
+  "count": 1
+ }
+}

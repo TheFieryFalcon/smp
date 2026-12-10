@@ -1,0 +1,30 @@
+{
+ "type": "sweetmagic:frypan_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/corn",
+   "count": 4
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:ingredients/cow_milk",
+   "count": 2
+  },
+  {
+   "tag": "forge:oil",
+   "count": 2
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:caramel_popcorn",
+   "count": 12
+  }
+ ]
+}

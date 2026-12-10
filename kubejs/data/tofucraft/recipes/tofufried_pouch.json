@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:starch"
+  },
+  {
+   "item": "tofucraft:bottle_soyoil"
+  },
+  [
+   {
+    "tag": "forge:tofu"
+   },
+   {
+    "tag": "forge:tofu"
+   }
+  ]
+ ],
+ "result": {
+  "item": "tofucraft:tofufried_pouch"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:tofufried_pouch"
+  },
+  {
+   "item": "tofucraft:bottle_dashi"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "item": "minecraft:bowl"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:agedashi_tofu"
+ }
+}

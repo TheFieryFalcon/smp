@@ -4,6 +4,46 @@
     "quark:seed_pouch"
   ],
   "added": [
-    { "stack": "item:quark:seed_pouch" }
+    {
+      "stack": "item:quark:seed_pouch"
+    }
+  ],
+  "removed": [
+    "item:dcs_climate:food/salad_simple",
+    "item:reagenica:dango_mitarashi",
+    "item:reagenica:miso_soup",
+    "item:reagenica:onigiri_salt",
+    "item:reagenica:sushi_salmon",
+    "item:sweetmagic:apple_juice",
+    "item:sweetmagic:beefstew",
+    "item:sweetmagic:beer",
+    "item:sweetmagic:butter",
+    "item:sweetmagic:cheese",
+    "item:sweetmagic:chocolate_cake",
+    "item:sweetmagic:coffee",
+    "item:sweetmagic:corn_soup",
+    "item:sweetmagic:fried_shrimp",
+    "item:sweetmagic:ketchup",
+    "item:sweetmagic:lemonade",
+    "item:sweetmagic:mayonnaise",
+    "item:sweetmagic:miso",
+    "item:sweetmagic:mochi",
+    "item:sweetmagic:natto",
+    "item:sweetmagic:orange_juice",
+    "item:sweetmagic:peach_tart",
+    "item:sweetmagic:sake",
+    "item:sweetmagic:salad_green",
+    "item:sweetmagic:salt",
+    "item:sweetmagic:soy_milk",
+    "item:sweetmagic:soy_sauce",
+    "item:sweetmagic:vinegar",
+    "item:sweetmagic:zunda",
+    "item:tofucraft:misosoup",
+    "item:urushi:green_tea",
+    "item:urushi:miso_ramen",
+    "item:urushi:miso_soup",
+    "item:urushi:sekihan",
+    "item:urushi:soy_source_ramen",
+    "item:urushi:tonkotsu_ramen"
   ]
 }

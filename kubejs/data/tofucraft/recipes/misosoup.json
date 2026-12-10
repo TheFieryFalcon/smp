@@ -1,0 +1,8 @@
+{
+ "type": "tofucraft:tofu_pot_shapeless",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

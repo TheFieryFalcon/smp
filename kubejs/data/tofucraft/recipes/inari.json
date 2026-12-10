@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "item": "tofucraft:oage"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "tofucraft:onigiri"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:inari"
+ }
+}

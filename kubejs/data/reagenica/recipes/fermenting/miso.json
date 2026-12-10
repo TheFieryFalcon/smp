@@ -1,21 +1,21 @@
 {
-  "type": "reagenica:fermentation",
-  "inputs": [
-    {
-      "tag": "forge:crops/soybean"
-    },
-    {
-      "item": "reagenica:salt"
-    },
-    {
-      "item": "reagenica:koji"
-    }
-  ],
-  "result_fluid": {
-    "fluid": "reagenica:soy_sauce",
-    "amount": 50
+ "type": "reagenica:fermentation",
+ "inputs": [
+  {
+   "tag": "forge:crops/soybean"
   },
-  "result_item": {
-    "item": "reagenica:miso"
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "reagenica:koji"
   }
+ ],
+ "result_fluid": {
+  "fluid": "reagenica:soy_sauce",
+  "amount": 50
+ },
+ "result_item": {
+  "item": "reagenica:miso"
+ }
 }

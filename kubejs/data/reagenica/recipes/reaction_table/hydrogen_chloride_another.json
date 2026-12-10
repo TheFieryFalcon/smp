@@ -1,0 +1,15 @@
+{
+ "type": "reagenica:reagent_mixing",
+ "inputs": [
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "reagenica:sulfuric_acid"
+  }
+ ],
+ "requires_heat": true,
+ "result_a": {
+  "item": "reagenica:hydrogen_chloride"
+ }
+}

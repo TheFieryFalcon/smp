@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:kyoninso"
+  },
+  {
+   "item": "tofucraft:kyoninso"
+  },
+  {
+   "item": "tofucraft:gelatin"
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:tofuannin"
+ }
+}

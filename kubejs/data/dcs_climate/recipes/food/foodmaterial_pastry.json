@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/wheat"
+  },
+  {
+   "tag": "forge:ingredients/fat"
+  },
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": {
+  "count": 3,
+  "item": "dcs_climate:food/food_pastry"
+ }
+}

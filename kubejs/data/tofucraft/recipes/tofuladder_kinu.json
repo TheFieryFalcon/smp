@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": {
+   "tag": "forge:tofu"
+  }
+ },
+ "pattern": [
+  "# #",
+  "###",
+  "# #"
+ ],
+ "result": {
+  "count": 6,
+  "item": "tofucraft:tofuladder_kinu"
+ },
+ "show_notification": true
+}

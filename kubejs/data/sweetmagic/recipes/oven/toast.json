@@ -1,0 +1,29 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:flour",
+   "count": 3
+  },
+  {
+   "tag": "forge:butter",
+   "count": 2
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  },
+  {
+   "tag": "forge:water",
+   "count": 2
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:toast",
+   "count": 5
+  }
+ ]
+}

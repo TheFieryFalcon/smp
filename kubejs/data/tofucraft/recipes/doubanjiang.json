@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:chili"
+  },
+  {
+   "tag": "forge:crops/wheat"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:doubanjiang"
+ }
+}

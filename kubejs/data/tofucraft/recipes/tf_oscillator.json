@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "C": {
+   "item": "minecraft:quartz"
+  },
+  "M": {
+   "item": "tofucraft:tofumetal"
+  },
+  "T": {
+   "tag": "forge:tofu"
+  }
+ },
+ "pattern": [
+  "TCT",
+  "M M"
+ ],
+ "result": {
+  "item": "tofucraft:tf_oscillator"
+ },
+ "show_notification": true
+}

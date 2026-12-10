@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:milk/soy_milk"
+  },
+  {
+   "item": "minecraft:cocoa_beans"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "tofucraft:leek"
+  }
+ ],
+ "result": {
+  "count": 6,
+  "item": "tofucraft:tofunian_soy_chocolate"
+ }
+}

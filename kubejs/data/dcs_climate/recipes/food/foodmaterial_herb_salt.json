@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:crops/herbs"
+  },
+  {
+   "tag": "forge:crops/spices"
+  }
+ ],
+ "result": {
+  "count": 8,
+  "item": "dcs_climate:food/food_herb_salt"
+ }
+}

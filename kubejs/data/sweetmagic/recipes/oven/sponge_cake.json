@@ -1,0 +1,29 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:flour",
+   "count": 5
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 2
+  },
+  {
+   "tag": "forge:ingredients/cow_milk"
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:sponge_cake",
+   "count": 10
+  }
+ ]
+}

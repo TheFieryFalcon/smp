@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "item": "tofucraft:onigiri"
+  },
+  "M": {
+   "tag": "forge:miso"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "pattern": [
+  "#",
+  "M",
+  "S"
+ ],
+ "result": {
+  "item": "tofucraft:goheimochi"
+ },
+ "show_notification": true
+}

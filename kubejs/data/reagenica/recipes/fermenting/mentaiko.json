@@ -1,0 +1,21 @@
+{
+ "type": "reagenica:fermentation",
+ "inputs": [
+  {
+   "item": "reagenica:tarako"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "reagenica:sodium_nitrite_food_additive"
+  }
+ ],
+ "input_fluid": {
+  "fluid": "reagenica:soy_sauce",
+  "amount": 50
+ },
+ "result_item": {
+  "item": "reagenica:mentaiko"
+ }
+}

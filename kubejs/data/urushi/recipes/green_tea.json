@@ -1,0 +1,8 @@
+{
+ "type": "urushi:kettle",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

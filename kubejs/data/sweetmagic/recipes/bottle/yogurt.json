@@ -1,0 +1,19 @@
+{
+ "type": "sweetmagic:bottle_craft",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/cow_milk",
+   "count": 4
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:yogurt",
+   "count": 4,
+   "time": 8
+  }
+ ]
+}

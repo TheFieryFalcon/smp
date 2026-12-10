@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:platinum_ingot"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": {
+  "item": "reagenica:platinum_catalyst",
+  "count": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:water"
+  },
+  {
+   "item": "minecraft:wheat"
+  },
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "item": "minecraft:bowl"
+  }
+ ],
+ "result": {
+  "item": "reagenica:batter_and_bread_crumbs"
+ }
+}

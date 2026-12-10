@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:crops/spinach"
+  }
+ ],
+ "result": {
+  "item": "sweetmagic:spinach_seed",
+  "count": 2
+ }
+}

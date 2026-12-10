@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:bottle_dashi"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "tofucraft:sprouts"
+  },
+  {
+   "item": "minecraft:bowl"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:moyashiitame"
+ }
+}

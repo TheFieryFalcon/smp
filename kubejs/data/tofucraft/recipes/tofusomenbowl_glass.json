@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:tofusomen"
+  },
+  {
+   "item": "tofucraft:glassbowl"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "item": "tofucraft:bottle_dashi"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:tofusomenbowl_glass"
+ }
+}

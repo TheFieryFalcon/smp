@@ -1,0 +1,8 @@
+{
+ "type": "sweetmagic:bottle_craft",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

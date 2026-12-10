@@ -1,0 +1,7 @@
+{
+ "type": "reagenica:reagenimart",
+ "merchandise": {"item": "opium:hops_seeds", "count": 1},
+ "price": {"item": "reagenica:sapphire", "count": 1},
+ "category": "naturals",
+ "order": 5
+}

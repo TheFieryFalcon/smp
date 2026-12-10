@@ -2305,6 +2305,18 @@ file = "kubejs/data/minecraft/recipes/rabbit_stew_from_red_mushroom.json"
 hash = "e7b56d4e24f3327e7bfa3cdbe3e1386f31deec30ab493d759a9f2f0aa9843211"
 
 [[files]]
+file = "kubejs/data/opium/forge/biome_modifier/add_wild_cannabis_forest.json"
+hash = "80a5cec4b049df2e1fe4ebe2ce5a61b19cc70894a303558bdedee182b59335c0"
+
+[[files]]
+file = "kubejs/data/opium/forge/biome_modifier/add_wild_cannabis_plains.json"
+hash = "80a5cec4b049df2e1fe4ebe2ce5a61b19cc70894a303558bdedee182b59335c0"
+
+[[files]]
+file = "kubejs/data/opium/forge/biome_modifier/add_wild_coca.json"
+hash = "80a5cec4b049df2e1fe4ebe2ce5a61b19cc70894a303558bdedee182b59335c0"
+
+[[files]]
 file = "kubejs/data/quanpack/recipes/chopping/fugusashi.json"
 hash = "00b2d218a0770aa81e0b051181688fe741e31dfdc7b13108f5007d209a2308c7"
 
@@ -2618,15 +2630,19 @@ hash = "12e88c33339e480d43e9903f62e9740bae14509aa2ddf6b6cea2379fe035500c"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/cannabis_seeds.json"
-hash = "f74081c22ac0b828edffaf3bc9c2bd7d2f8a40e83b3a33a6993fa5bbca3e4a73"
+hash = "cc199fd946943cb17ece2841a63dfa702367ee37bf64d6df0183a22327f57047"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/coca_seeds.json"
-hash = "29634a8c95a9f947cc50ce78f24983d27e5074e84398181abd4da91d00abba25"
+hash = "e865f229c3eb7f5ed43fb6c4abe4ddf8f63ef2e164cd658b3ba30c75f18e6e44"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/reagenimart/hops_seeds.json"
+hash = "6109c9cef551f6e37c8e2f6d88a97e79858de5532bd5fdfccc8a6ea97b041963"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/tobacco_seeds.json"
-hash = "81aa86119be95468b4d77db2e15fd7ebca1e6876868a229d4cde3e5ccc7b662f"
+hash = "4af86472444885aeb832c81903673fd6f26a84101744415810c7314446d44b1e"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/breakfast.json"
@@ -4370,7 +4386,7 @@ hash = "64b2c616ba98fdbef426da2621863c5bb4826b9c60d0826233927e33f4cae6e4"
 
 [[files]]
 file = "kubejs/startup_scripts/opium_seeds.js"
-hash = "b5e34ba8e2907f574992e3964aaf4e7a4587afe07b66f2500c2d4c8fcd0a434b"
+hash = "124c20e4ce7c6144c0558035ef564429a0202c89ec5c21e3345e026f0c565d77"
 
 [[files]]
 file = "kubejs/startup_scripts/quanpack_items.js"

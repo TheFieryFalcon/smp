@@ -4322,7 +4322,7 @@ hash = "a19b7c81a150bd965b153ded9c45ee7649eaad9e10d0a5ec1d662e7b15ceadb2"
 
 [[files]]
 file = "kubejs/server_scripts/food_tags.js"
-hash = "d488700d52152e0f48d9c195747a6e81d347757aec4e7f176df009142ea659a4"
+hash = "ef5d8884f40b397a7180c39ffa8a3c85f191442d615088a076c8f567b281d875"
 
 [[files]]
 file = "kubejs/server_scripts/nether_mobs_list.js"

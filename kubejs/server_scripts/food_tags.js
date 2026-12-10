@@ -161,6 +161,39 @@ const FOOD_TAG_ADDITIONS = {
  ],
  "forge:crops/tea": [
   "urushi:tea_leaf"
+ ],
+ "forge:crops/soybean": [
+  "dcs_climate:food/crop_peas_rare",
+  "reagenica:soybeans",
+  "sweetmagic:soybean_seed",
+  "tofucraft:seeds_soybeans",
+  "urushi:soy_crop"
+ ],
+ "forge:crops/soy": [
+  "dcs_climate:food/crop_peas_rare",
+  "reagenica:soybeans",
+  "sweetmagic:soybean_seed",
+  "tofucraft:seeds_soybeans",
+  "urushi:soy_crop"
+ ],
+ "forge:crops/soy_bean": [
+  "dcs_climate:food/crop_peas_rare",
+  "reagenica:soybeans",
+  "sweetmagic:soybean_seed",
+  "tofucraft:seeds_soybeans",
+  "urushi:soy_crop"
+ ],
+ "forge:seeds/soybean": [
+  "dcs_climate:food/cropblock_peas_rare",
+  "sweetmagic:soybean_seed",
+  "tofucraft:seeds_soybeans",
+  "urushi:soy_crop"
+ ],
+ "forge:seeds/soy": [
+  "dcs_climate:food/cropblock_peas_rare",
+  "sweetmagic:soybean_seed",
+  "tofucraft:seeds_soybeans",
+  "urushi:soy_crop"
  ]
 }
 ServerEvents.tags('item', event => {

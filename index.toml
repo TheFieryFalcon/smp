@@ -1006,7 +1006,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/emi/index/stacks/quanpack_hidden.json"
-hash = "68ba954874e12c531f8236fc91aab488bd501d1854c940ed56d46a4c28337d07"
+hash = "7d2d44b2526ce611d50a3f37b4df5f5221af354688e5aa9d9e601821dbd88419"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/filters/quanpack_hidden_categories.json"
@@ -1037,8 +1037,380 @@ file = "kubejs/config/structure_set_originals.json"
 hash = "18520b259c0c0c7ebaf797e8e42121b5bf04f034208cfc422290a48612180a7b"
 
 [[files]]
+file = "kubejs/data/create/recipes/filling/sweet_roll.json"
+hash = "35d22fa764d96e9e6d4485d36c7b9dbae29a4f8467a4f367f8a94d425ca15b41"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/core/drink_lassi_plane_2.json"
+hash = "8a23d28bd2a3228d1844e0c456833ee24381a75b7c8f4bdba062725e9428f1bf"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_food_hotsauce_1.json"
+hash = "45496476d7c9eaf480664a9d9fde88468729f644a595da53610f90bc964664b3"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_food_ketchup_1.json"
+hash = "cec08bb0e8f1e96998f6727686722aaa57da8e2045e815efcb0cb4226d1e3fcd"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_grilled_salmon_1.json"
+hash = "1bd0e7753284ffe6b38e0f2d13f67ad2c0aaed8b50d2125ba70fcf13c824ac4b"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_grilled_white_fish_1.json"
+hash = "3311a9fc5e0da00601931db083117c7c8bd9d67c691eab8eff234d3bf9b72bc0"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_large_bowl_acqua_pazza_1.json"
+hash = "7a1f483784454720fc736356fa5739dd189146a8fd0702b13d1ce6509d015d72"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_large_bowl_beef_1.json"
+hash = "174e73b459523102960628365a457327cf19d88695b067366ff319573e44d41b"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_large_bowl_lamb_1.json"
+hash = "552167d12a00e877128cd146e84f8e58e5f921b9f249128369684dbd54febc1f"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_porridge_simple_1.json"
+hash = "91e657e49855fc2b176f0c434000a8769b019e8a411a15b6e6bd3b10a8e43b9e"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_porridge_simple_2.json"
+hash = "3b2ca1d14a67f76ecea2955c09a417282d01b014b347991142b9ea09e289cadd"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_porridge_simple_3.json"
+hash = "90e91030e3325f10641d7673ea6550071883bf18671bea3419f5032d296fcfdf"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_porridge_simple_4.json"
+hash = "ee4d91971bc7a37c1bd4e6aa4a9eb85a03af918f2bdfe2eeac0ff97ddf35cf82"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_simmered_fish_1.json"
+hash = "338c21f8fc9c221ba4716c6d8453c2f6c37b2bfdb8da169ff6f8d1c52e0387dd"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_soup_cream_shrimp_1.json"
+hash = "276b6e9e7f95d0784606fd14c77aa080d48c94aea50e07f77729f2c5418a4a3c"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_soup_cream_shrimp_2.json"
+hash = "7bec74986d30dce276f3247f45435b27cc09353de660bafd9d69852c8e095c87"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_anchovy_1.json"
+hash = "c6381e4a52e2b3c45ff18fd9e9eedccd08910afe593fa1bf6b840092b655d12d"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_doubanjiang_1.json"
+hash = "a374815f0546e6dfea81bf7811eb02f17d1307b28d2f6c846628439c40b07c12"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_fish_sauce_1.json"
+hash = "44a62b802aabb4f97bed8c628347a080b3ffd2d8e5fdfe32c9219d5323b6bc07"
+
+[[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_koji_1.json"
 hash = "22250bd8ca168cc92a7fffb8a829dceefa0f68b659d5c73e84fb7eb99c940b9d"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_miso_1.json"
+hash = "1a276522615e2b2dcdb0d2c0f443ef5b6118e78558383a1a43ab1de2dc48a7b3"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_salt_pork_1.json"
+hash = "8726a97acbb268a44141536b5ef885270ed892cdb801c67397b898ed117b09f2"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_sauerkraut_1.json"
+hash = "44ebdf9b39c77aa9864df737af9c707f8a76dec87c5a5456babc6df46ac1e4de"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_shrimp_paste_1.json"
+hash = "fd9768f1f1a6191eb69126ae1a59fc6f4ca0639399798914a39dd27b5db077d1"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_soysauce_1.json"
+hash = "e7545a4b85ea49d03d295757271ed2dcdfaae20850e51c0aeb721534ea7499d2"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_tsukemono_2.json"
+hash = "9c7c4a733360ef4402c94cac82f8a94365f7a0f0b4490c4bc25fcc8ca06bd52e"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_tsukemono_3.json"
+hash = "09f6ad625bf1def91b4d71254c4b244f0c7be6bee4b596b3933035cc098d770b"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_umeboshi_1.json"
+hash = "53b998b7b38b0f454bff85022f8b0d9ab2d92f6ce0c35164dd7c45210710a982"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_vinegar_1.json"
+hash = "3b021d9c2dbc10e572b85a98178dffbff23962b0655ed6ec1a82d6885fac0c99"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_vinegar_2.json"
+hash = "d9436939875a3a1ad9678449b6d150caaa9ae6adab1f61ad4ef3b997025c5700"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_recipe/fermentation_food_food_vinegar_3.json"
+hash = "d9436939875a3a1ad9678449b6d150caaa9ae6adab1f61ad4ef3b997025c5700"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/boiled_spicy_chicken_0.json"
+hash = "795112b74fbb6f2f3c2cb2797822c45908fa95ca5c262a6cd03c6f8f69bc00ab"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/bread_round.json"
+hash = "335262ca86bc7cfd05249172bd44f4fc57706163efb73f36658d1cd8c572aacc"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/bread_tortilla.json"
+hash = "4093814d1355c874390e02c20f52852330ad7236d55a3dcdf509d7bef9bcbc98"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_apple_0.json"
+hash = "4ff63f7f625aa7bfa3a05e14a8e493c0559e4259a3acc451dd713c03a0165f30"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_berry_0.json"
+hash = "826b567798c1cec9dec14c115ccb6e13c4ea0b6b927cfdb2dbe3061baa04eec6"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_caramel_0.json"
+hash = "679613401bf2fbee682d0afccaea1925bf12836fddc69447e3cd30b9a695c3b8"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_cocoa_0.json"
+hash = "77cae38294e73074a9d4f88c7d6e9759db788d9fa5fa5890331c3fc61d7af4a0"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_cream_1.json"
+hash = "cb01c7b502da70ead4aa63d830619b97fb832ab431278c104a22e5652e74fd86"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_cream_2.json"
+hash = "5b1cba7b8abb0678420068191e725e83bef4069e7ffd0fa7eb4652cc8a2994a4"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_tuna_1.json"
+hash = "411eed146f60b2bd44e025f5fc13f7957075eca703727364ced0e1c2137bef9d"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/crepe_tuna_2.json"
+hash = "923e2c13d5a7aa32b725bc62cf05d854df19428895cc887487308585c6557cf2"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/curry_rice_0.json"
+hash = "c0b20356c3b4db421efc70e0d6f93dbcb40bd5d8b8a214d9fcc91386421bff59"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/foodmaterial_butter.json"
+hash = "69afabff621c3367a9dd4c2e0957ca0bc9810105370698fe14961cb4876dd5b4"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/foodmaterial_herb_salt.json"
+hash = "48758fa843fcf9cac207670898310f54d21d48c053a9b8222a8f7c7bebe37f68"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/foodmaterial_margarine.json"
+hash = "8fef39f3a0f76ea6f8fb8b9b8c0a86fcc91bd3f0f47da8d295394b15d2ab9ead"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/foodmaterial_pastry.json"
+hash = "bea2cb33d0ef6795b5f7e3357740a0997f7c18d44844700cae84c26a5cdc23c4"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/foodmaterial_wheat.json"
+hash = "56bd96f88c11bd40c78e4b070c5ea046d7f49622ab887f6df2bcccd99fd02595"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_namerou_0.json"
+hash = "7a73e12e79dc708b974ec1176e0193d39bb0d6b490439413975ed2d6ac0009a9"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_poisson_cru_0.json"
+hash = "8065701edbecbe22d597e9f9918a0781a31c01011395dc0be558cc406ab41958"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_poisson_cru_2.json"
+hash = "8bedd261cecda89b4c5e628f3328a4f19df3057dc6ec079648b161cc85ab279d"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_skipjack_avocado_0.json"
+hash = "499191986cbdd9270e536dea01b2d1241c2d8dcdb0c4f565947523b770c2cce2"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_skipjack_avocado_2.json"
+hash = "4a83234d5ba67d0531265f3a5c54f4182487cc23577522e510ebec4ab1690276"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_tuna_avocado_0.json"
+hash = "583a673109645440d5bbd6149dc1017647f374548f5e6e5ea0422c673c9d1cfa"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_tuna_avocado_2.json"
+hash = "ca50edd2c40bbe9329f92c4f004a0af0e7b0b1da744f5ebd8806378d41dfbfd5"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/kobachi_yakko_0.json"
+hash = "0e040da797bc32ee17e35963b73b48bd46452d7e3ed1370c1b515490ce6a1482"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/large_bowl_carpaccio_0.json"
+hash = "920dbd2b2a6a4aa92c152ebdb5b10b84bb7d4e3742c27c75ccb239582c0a710d"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/large_bowl_fish_carpaccio_0.json"
+hash = "f49342560af35f2c710d22b4ffc594e38455d7c2c2a8f4f1a03fafa21241c285"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/muesli_oat.json"
+hash = "d86245a3c66df930172643e56f73d173a0ac8a692fd44ebcc6416c9e405a18f2"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/nameshi_0.json"
+hash = "399fa018f8f60efce22af4fc4db464d8c2fc9099265238dea40be0eb5e1ca171"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/sake_chazuke_1.json"
+hash = "657cf2a7796a0e8bc8337190fc18ea6771e8474fad2e200552a26a1fce896189"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/sake_chazuke_2.json"
+hash = "2ebfc565f72e5ebed6204aa57db7e0781ff90b226b67d2cb49f325611bde57c7"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/salad_potato_0.json"
+hash = "2c3f3832275bdfb7174afaa0b8eec538311450606e8ef3ad1be443fa8eaa26cb"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/salad_simple_0.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/salad_tofu_0.json"
+hash = "863377c0beeccc6161e78ea46f9916a7c737161cd338df5d9b4cc1e75472c521"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/sandwich_blt_0.json"
+hash = "67342f25e1ce6e9bc4e404f5d86307b24f46dd30a01649f157fbc46074ed472b"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/sandwich_reuben_0.json"
+hash = "0a9667fa1389551de8705b31090dbfccaa78eace0f82c1f641ab07522a85b2e8"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_allium_common.json"
+hash = "dc67c26954d4eefc675f765a58822e5331cf9426c7a1f936cc0b9332202e2871"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_allium_epic.json"
+hash = "c5519a29b00083ff25712f11bb3c07a6ad3665a2429fb4591c8411312f100f6f"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_amaranth_rare.json"
+hash = "fc47d732ea768fabd0faa3c834c2b2c2974308d4bfc4e64ffdf2bb3da8e21cad"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_aster_common.json"
+hash = "74d0a606fc0d7a9d5d4695fc314e7e7d647b41719f0a43e17a2f1468004af1b1"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_brassica_rare.json"
+hash = "9d32ce9257cc3e2be37786e8d69732b4b5f490bbb5bf9d19ebdbfb43d5ace5bb"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_cherry_rare.json"
+hash = "e6831be148cd6454f786c18d4e4b85c081ca14c76419ca6489fb4ecaf17c58ec"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_citrus_rare.json"
+hash = "f3bd3ae7103e369e3c0482fef3b02d50f78c94c99f0f07a8b3f72d36442df519"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_palm_wild.json"
+hash = "40b8655571e6a5901e49141d00e9b45af3cf6dd6d6e3eee0eba343613bc1d777"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_reed_rare.json"
+hash = "53d1f8be3017fe3b936518e42b72805a474d84185c38dd4c15a0f3a44513062b"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/seeding/seeding_solanum_rare.json"
+hash = "0a77f5171c57dc5497852b5f35b56f52b02b98ff7910a59501d3a4fa35c7633c"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/soup_gaspacho_0.json"
+hash = "4e476d6f1dadda63b77e5daece34601e90fd1cc3a9b84b0bc3dd4f15ffc63f91"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/soup_gaspacho_2.json"
+hash = "191acd990958ceb135929c54cf92b9e145119134d73bfbe2425b50e6bec1ebbd"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/soup_tarator_0.json"
+hash = "1e3a62508dcde68cac1af970a8916f01d37fcae2f9c8413d7b4b4cb7e325bfb2"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tai_chazuke_1.json"
+hash = "075b2fe25e8b5d7c0e20b88b329b1110c1fb74808407e30b1e3727198318bd50"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tai_chazuke_2.json"
+hash = "c7eabb751402175659b03bc1083dda9475edd77352e8fe251ae5039d54665303"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tarako_chazuke_1.json"
+hash = "4c9cca4e5255c878411a2a8d5608cd6a1999fb63ec6bcc8479193566f13f7b91"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tarako_chazuke_2.json"
+hash = "f768f2bed296dc92e5a7d0d0e51ba17a6e4136baeeeaef5c076b0187e73a1e0f"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tortilla_avocado_1.json"
+hash = "55d9522954e77789f13cea34173b658ff02acaca118f3a3508cb9777d76ffa59"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tortilla_avocado_2.json"
+hash = "e4f960820fa63675fa583b19c95eee9354251a684cc8b135b2d51db4a7e3b2b1"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tortilla_fish_1.json"
+hash = "035822903502c909bafcf9f1bdb7b3f32cfb3deb3ebd9889e3e63715af38c0af"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tortilla_fish_2.json"
+hash = "2461ab88879d9f0649a0833eb633c46149d6b364b6585607dc3599e56d023ef1"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tortilla_meat_0.json"
+hash = "6323ac664edba9f82e326fbd7444b561c50c0c0e27682c4e59bc165610b50c4e"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/tuna_and_ginger_rice_0.json"
+hash = "a38dc85fb27970f5c69110270739a26c572dc089eea2e5bf2fa2f9e33add8e40"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/ume_chazuke_1.json"
+hash = "5b7d95f0b3f4a1847594ff03fc027556de3fcdb44ffdc556f60189b5180cac83"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/ume_chazuke_2.json"
+hash = "de79eeba4058f2638d4a37bc74cf063f3d67023910c4f8ac789a30c8e3ae44d0"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/wagashi_daihuku_0.json"
+hash = "e8eee819037d58c0c78622d10d85d9021136e48ca59ca09968deed6750d674a5"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/food/wagashi_sakura_0.json"
+hash = "bf034f530e84eeb3a2c4e3cf856fcd17676cf87022ad658d3b9a045d1f5a8097"
 
 [[files]]
 file = "kubejs/data/forge/tags/items/crops/corn.json"
@@ -1081,6 +1453,1066 @@ file = "kubejs/data/forge/tags/items/storage_blocks/raw_lead.json"
 hash = "d70ddd7f4607f4b882820d62829ad0741b6a92ba49c4a6a9e1f5bd789f9660f5"
 
 [[files]]
+file = "kubejs/data/fossil/recipes/bio_goo_from_failuresaurus_flesh.json"
+hash = "105ff65f44619d8fdca108cdb82ef31720416aeade54c3a31368995c0693f1bf"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/bio_goo_from_rotten_flesh.json"
+hash = "7929a131a2b23634acc8415de79d889b10e4d14acbe5620063720f9bd89b2a9c"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/chicken_soup_cooked_from_smelting.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/chicken_soup_cooked_from_smoker.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_alligator_gar.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_alligator_gar_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_alligator_gar_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_allosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_allosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_allosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ankylosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ankylosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ankylosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_aquilolamna.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_aquilolamna_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_aquilolamna_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_arthropleura.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_arthropleura_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_arthropleura_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_brachiosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_brachiosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_brachiosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ceratosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ceratosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ceratosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_citipati.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_citipati_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_citipati_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_coelacanth.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_coelacanth_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_coelacanth_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_compsognathus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_compsognathus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_compsognathus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_confuciusornis.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_confuciusornis_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_confuciusornis_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_crassigyrinus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_crassigyrinus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_crassigyrinus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_deinonychus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_deinonychus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_deinonychus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dicranurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dicranurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dicranurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dilophosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dilophosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dilophosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dimetrodon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dimetrodon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dimetrodon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dimorphodon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dimorphodon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dimorphodon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_diplocaulus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_diplocaulus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_diplocaulus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_diplodocus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_diplodocus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_diplodocus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dodo.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dodo_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dodo_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dryosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dryosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_dryosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_edaphosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_edaphosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_edaphosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_elasmotherium.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_elasmotherium_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_elasmotherium_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_gallimimus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_gallimimus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_gallimimus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_gastornis.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_gastornis_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_gastornis_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_henodus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_henodus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_henodus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ichthyosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ichthyosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ichthyosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_kelenken.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_kelenken_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_kelenken_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_liopleurodon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_liopleurodon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_liopleurodon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_lonchodomas.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_lonchodomas_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_lonchodomas_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_mammoth.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_mammoth_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_mammoth_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalania.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalania_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalania_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megaloceros.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megaloceros_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megaloceros_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalodon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalodon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalodon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalograptus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalograptus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_megalograptus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_meganeura.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_meganeura_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_meganeura_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_mosasaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_mosasaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_mosasaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_nautilus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_nautilus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_nautilus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ornitholestes.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ornitholestes_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_ornitholestes_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pachycephalosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pachycephalosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pachycephalosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pachyrhinosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pachyrhinosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pachyrhinosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_parasaurolophus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_parasaurolophus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_parasaurolophus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_phorusrhacos.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_phorusrhacos_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_phorusrhacos_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_platybelodon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_platybelodon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_platybelodon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_plesiosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_plesiosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_plesiosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_postosuchus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_postosuchus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_postosuchus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_protoceratops.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_protoceratops_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_protoceratops_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_psittacosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_psittacosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_psittacosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pteranodon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pteranodon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_pteranodon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_quagga.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_quagga_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_quagga_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_quetzalcoatlus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_quetzalcoatlus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_quetzalcoatlus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_sarcosuchus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_sarcosuchus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_sarcosuchus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_scotoharpes.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_scotoharpes_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_scotoharpes_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_smilodon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_smilodon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_smilodon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_spinosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_spinosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_spinosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_stegosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_stegosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_stegosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_sturgeon.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_sturgeon_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_sturgeon_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_therizinosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_therizinosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_therizinosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_tiktaalik.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_tiktaalik_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_tiktaalik_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_titanis.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_titanis_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_titanis_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_triceratops.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_triceratops_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_triceratops_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_tyrannosaurus.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_tyrannosaurus_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_tyrannosaurus_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_velociraptor.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_velociraptor_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_velociraptor_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_walliserops.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_walliserops_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/cooked_walliserops_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/fa_cookable_eggs_to_cooked_egg.json"
+hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/fa_cookable_eggs_to_cooked_egg_from_campfire_cooking.json"
+hash = "80e6c56608e315b770f9f5659cec26ca2f27e3de88100500a1c7d3118dab91b9"
+
+[[files]]
+file = "kubejs/data/fossil/recipes/fa_cookable_eggs_to_cooked_egg_from_smoking.json"
+hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/chicken_soup_cooked.json"
+hash = "be5350c26abcfed8daeb16cdeed7741a32fe425275b482e61b37f4df8ada621c"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_alligator_gar.json"
+hash = "ea39fefbcd51eb088beeaf4ebc6813c434b6ca5586fee634be67801f3157d725"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_allosaurus.json"
+hash = "a46e29f18e4129e6e0e31a474b79a7a167f78fb0311f92629719cc6f9eaebef9"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_ankylosaurus.json"
+hash = "ca4b5a603b4a1fd89383627121a33db7edfc0ff472d87a01a73fbaf757f584e7"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_aquilolamna.json"
+hash = "326aaa1710eedb97c218bc77d0797050657fa3f5db40f5d2164c0addbc672a8e"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_arthropleura.json"
+hash = "4231c5c17d2cfc2404c4c97368351f347665a442dda3d1c8534d309ba45aede5"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_brachiosaurus.json"
+hash = "027ba25b3f2243da5d244690e2d8d686087b50ae2727b017b50e66a8ac0dded1"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_ceratosaurus.json"
+hash = "61cd96daddcd61966eb74213bf386b8ab98c414a28ba7ac85bd3c46618e62adf"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_citipati.json"
+hash = "4b0a1b91954c0529cf91cd137e0287a136a7b1426ef254f4a49e195572207f48"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_coelacanth.json"
+hash = "2f1d76f9cf54e22d91d2093673b324fd566c74abd346f4eb83bbad2f0f3d2a47"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_compsognathus.json"
+hash = "14f861afd05ea0346da9012498bc9eb1815dc649d6087f150c9154031c9ae34a"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_confuciusornis.json"
+hash = "09c3bd3fdbe7e1b3b489acd6d1c746fc4f17ab6b673b505110393cc0dea48e13"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_crassigyrinus.json"
+hash = "45b2a12172b506b31801e2ae1428b7de8c10ea1cf7eb53d7ad71e1d4133eb5c3"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_deinonychus.json"
+hash = "f2a6a6a395af16e66f8d0b18f1682290c7d727fc5f53f18508b8b5a8adf90138"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_dicranurus.json"
+hash = "cd9f7f705585a19a33167480ce319cd13e89ec84bdbd5c45d750b93eb95822fe"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_dilophosaurus.json"
+hash = "2d5c662dd696a6c0f36192e834b210e386421487f056ef5991102348b6edd58d"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_dimetrodon.json"
+hash = "7622286f4bb76cab5389a9d0cb1f7ecf5c87820ac1c2399ede4d599b40baa8d1"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_dimorphodon.json"
+hash = "cf95ddadd24a6d80b33c613249fc3a270a4f98e37dce759921363076725643f4"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_diplocaulus.json"
+hash = "c78f10baa1a529c4e98298bdd27bc01644fbf006827ffd935eafcab3fe3d2b6f"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_diplodocus.json"
+hash = "d9a8ca84a8e10d963e28e492b4259a45134be44d805f9bdaea79786203ae9d16"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_dodo.json"
+hash = "619bba76e84ab8454e89c8c3f774aaa5a1aea2f6786e1310d5241c7fec9f47fc"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_dryosaurus.json"
+hash = "e0210e604dde28da5b6b7e0693e51ba66ed368a6363c7cc74940c254d0dfdc69"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_edaphosaurus.json"
+hash = "21c1df2c0e390f2a3c8b5a784f73c56e9a18c6127fd05406fd34011a0fee5360"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_egg.json"
+hash = "d1d9c0b7ea5aaf4746fe9f5bcf9cd9a797215dc2cd2d139b71b08e20352e3ec3"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_elasmotherium.json"
+hash = "96023cbcc793425027267ed2b978a6d06729c548cd10fdf590784366837a6726"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_gallimimus.json"
+hash = "d80154f5bb14119b764bae7b421bf84c67089a556f69a70ae3af9d9e2deca2d1"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_gastornis.json"
+hash = "65870984eee9ff1527139de50b0616ef2192ba5234784e8267f17a4bacb82572"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_henodus.json"
+hash = "037e39a424f1b11e4563f937ae1d907bdf903ee9271dfec27de0f7778133b459"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_ichthyosaurus.json"
+hash = "399f0c5204a4674eec2d6cc742563a4b1e5755d2b73605300afab6b46f18314a"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_kelenken.json"
+hash = "111f2c4c7898e36508f43d096cbf9ab81869ba0af32b2a36545a5729ab705205"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_liopleurodon.json"
+hash = "f9138dc2bbe154eff45fa197af59226d0c7492f49d0441e581bb610f610055d3"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_lonchodomas.json"
+hash = "c9d13f18b318665671a73cdfc8a10a5e0ac057994ff7a3e14b30746993b4cd51"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_mammoth.json"
+hash = "12e44130da1d051a7dd8e30ae02c4898a34775f4d40635c35419904bf0bc6916"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_megalania.json"
+hash = "e7a965ae0749017a1ad9f85bef7a6e306629c9958e2bb3cf0a850e96356f189c"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_megaloceros.json"
+hash = "6d0b1953bbbae0fed188632442d08d9a58684470500935d729a57514a6ef79e3"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_megalodon.json"
+hash = "7e486d06aebef3b54bf47c5dbb0281385ffb7fd780d8a0c49ff5ec0d17f051f8"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_megalograptus.json"
+hash = "e7ff15e45d5969f7dae8f91c6b7890201ef4c2b5a257a7b5bcdf387f674fce69"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_meganeura.json"
+hash = "44596eeea8307fe29cddce3faad11794e9125e8ca9ea21d24ab45195dc64bb38"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_mosasaurus.json"
+hash = "f7be00b024edcf171db69c1607b588a29e63e8258c5394632bb892a0346a29b8"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_nautilus.json"
+hash = "a954c5425de77d10ba8958e18f85b7a2ccf0769aaa71fc32a428c17d6631136d"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_ornitholestes.json"
+hash = "23414d730299529aefd2ce1eb85f9ebb8753df2a41e8aaf5d9e14792871d27d4"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_pachycephalosaurus.json"
+hash = "3a49f16ab901bd3240b00e0134efeb60f75161fbfb88f14fee3984d15c772dca"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_pachyrhinosaurus.json"
+hash = "60877d6716db9e7eb98808b0702e9ca50ee1ea0b2db8c4086c3627d64aa48827"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_parasaurolophus.json"
+hash = "e706978733efc0758257befd41c4dc172bd2aed4d62da8635d5d1b4f4ab397ed"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_phorusrhacos.json"
+hash = "b602c01a445f8fe38d89b05f8272fa11e8f55b96f1c24c2136e061b68e2fc8df"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_platybelodon.json"
+hash = "fd28cb29edb498d577eb9dd273d4f8c7657b4de6b2ef51b3fc207077a5d51cb1"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_plesiosaurus.json"
+hash = "2b60dec6cc9dd40df0e798301beb20b7b0a07afc6bd723435f7bfb596ce09c06"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_postosuchus.json"
+hash = "88f9be29b76addea3b811a6c253264e5eba2e9b249091c5b3fa1e5cef9713a74"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_protoceratops.json"
+hash = "7d31203267fb6ac1afdc5328bdf3fa1d092e01237f91fe4c3f9142bfcf4bd0df"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_psittacosaurus.json"
+hash = "34682616086f020d4e122decd9f29d17e4b4cf29ff724015b6f9c4396f1f3c24"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_pteranodon.json"
+hash = "c7de95d38a5fe46846be2e5c3197e879ab2ec604a20631e736118b55419dca4e"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_quagga.json"
+hash = "18d510eeb25d8523ff3026f516fb780088dbc8503e6bfdff953fa065db7b50d5"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_quetzalcoatlus.json"
+hash = "5729b599f4c328db57a6d4d068d832a2461a4d7a29ea9f8b25000a6672a156bd"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_sarcosuchus.json"
+hash = "170d77dc8103039a9998bef9540412a695c40fd0b814c7ff32a8501a2b2af1c0"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_scotoharpes.json"
+hash = "23aea45c00ba6cd77c4f785606374b8f3ce1bf012c734eec572143b446bc7ed4"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_smilodon.json"
+hash = "996f8825ae011b8053cffd53cafa5c897e05e7f5ea11d3c0085c82e11ad468cb"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_spinosaurus.json"
+hash = "6de7a77609631b92a59f458599ee1db99908dddc40401623106dc58f31cade99"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_stegosaurus.json"
+hash = "601185566ea057c3b1783b886a5e88f241f0ca203bacd05b9604656efb7df364"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_sturgeon.json"
+hash = "199da338d71e1218d9201e84db1bc14647290fa500a620d886de80832479ea46"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_therizinosaurus.json"
+hash = "367b8947678fda4cba7dff3007baaa5cf4eb055d48cb9fc7c82b17c903e3d7ab"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_tiktaalik.json"
+hash = "ff94edf7199c4a31cd99fbfdf8a2e2f3226602f69018f9a646318c2fbec26778"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_titanis.json"
+hash = "86f8c4fe68cb1652f273600597c8947422fe323eba1ac1d56d7615401d2b1087"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_triceratops.json"
+hash = "fbb553b0315a4d890251775d6131384af4fdbdc990746f986207761d0afbe2b6"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_tyrannosaurus.json"
+hash = "bd50cc17b134836cc8f171d6382063f3d8209d1795c0d842086e5066c174580c"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_velociraptor.json"
+hash = "74ed9c298080a77f47f136021eb60ffcd92f1b0a74d11d7e9f0e6901660432c9"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/fossil_heat/cooked_walliserops.json"
+hash = "e46f0c0376288c5bb467eead654951f9bb460c872fc7d6ff93202697bca191b5"
+
+[[files]]
 file = "kubejs/data/quanpack/recipes/reagenica_bridge/bauxite_from_raw_aluminum.json"
 hash = "24b847b57862271455598578e35e59277304fbc1d7b8e632dd5c98fd96bcb8d4"
 
@@ -1117,6 +2549,142 @@ file = "kubejs/data/quanpack/worldgen/placed_feature/venus_ore_oilsand.json"
 hash = "24a62eac2cee585139220badf99a10e4436e1849010cf6b60a1af4e0a48d5eb9"
 
 [[files]]
+file = "kubejs/data/rats/recipes/block_of_cheese.json"
+hash = "72506e087af06677ce50e7b04a7e7ed308a5a6cd46250753a365a5811fc5eca4"
+
+[[files]]
+file = "kubejs/data/rats/recipes/cheese_stick.json"
+hash = "a6bb42eb6fce527d340b1821a2cad88b34e1154dddbd0bdebbf72ecffe44e8f2"
+
+[[files]]
+file = "kubejs/data/rats/recipes/chef/confit_byaldi.json"
+hash = "f5e111f3ebe3c9e7cc5fa9efb559898a779378a75c0fb33651e444081afe8e37"
+
+[[files]]
+file = "kubejs/data/rats/recipes/chef/potato_knishes.json"
+hash = "906312607de77c55773183bddba87bf1ec6c196af3cc5af930dd5b4048fda3ff"
+
+[[files]]
+file = "kubejs/data/rats/recipes/chef/string_cheese.json"
+hash = "d22f872910c146e2e465ebae8c64db02d5a07ed984627bd8ea6d0619d696ab65"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_black.json"
+hash = "a1b1fd2b41d57118d85d1a58104b9a0647a0ee70ccc92327b1994b9841c28539"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_blue.json"
+hash = "90afe1317cb0743bf911882c4412fffb14803355e4d4811c4d8179e49d26c68d"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_brown.json"
+hash = "9229b1ca2cfc9e06876a33009a525661fed75e859ce35e86d120f7afcc510709"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_cyan.json"
+hash = "74909769f8260054278ae20f66fc4c7be971ee025da3e6b035141b107fd67dc1"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_gray.json"
+hash = "38b8797feff17f8b77b33e923815247a9a5deb9b99ac8bf7b2748e1258f487f7"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_green.json"
+hash = "31f037e6ea241c2119cfe0d035da602f2479f6ecc26bb672c7ab942fc3066e1c"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_light_blue.json"
+hash = "5efb862464f64ae52fb5498806a3fabcd8bf8b963c4bc836db712f6bb95b0a6a"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_light_gray.json"
+hash = "0955e030e56bf6b5a1a034b8bf1eed41086d3e48cf048048ce241223b2cb9a05"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_lime.json"
+hash = "9e6e15b9b9f69c205f338bfd83647d3f3ae4a155a95827e57734221c7fed7b3b"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_magenta.json"
+hash = "506fdf6b7269b9a9134e5c1732b82b93b9ffe13a6cb11860fab601696d0b0166"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_orange.json"
+hash = "cccb5356cccd35a3fc2d36cc61241bbc2d68367adf7afd50145170fdc430482d"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_pink.json"
+hash = "652c1074f66b528c305d7efdd7554ed514c624fb34ae391a6b963590b5cf07e4"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_purple.json"
+hash = "3cbcb738c6a512612aac5d954c9d1dc88b487b1c3b576ed38b89ff8363dbae2a"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_red.json"
+hash = "187e7213581289288bf70b3e6b7993e116a46d1a83040a658aa7b27ab610b5e0"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_white.json"
+hash = "0529f91e3875c48244a72db13a1ccec73d7cc59a0c2d6d92868506052c1ab434"
+
+[[files]]
+file = "kubejs/data/rats/recipes/hammocks/rat_hammock_yellow.json"
+hash = "f6ac38f704a5011200cf4527c0d26b4ef32e7f9afda9285419774d2337ccea0d"
+
+[[files]]
+file = "kubejs/data/rats/recipes/marbled_cheese_raw.json"
+hash = "d6089a7b1e4017cc7203746979e325d5258c3cd0f7b8daefd8c8331d17e7f378"
+
+[[files]]
+file = "kubejs/data/rats/recipes/marbled_cheese_raw_alt.json"
+hash = "ba51a5cccb42db55092ecf504e083f3f872a021980ab5284cc42bcebe7cc494a"
+
+[[files]]
+file = "kubejs/data/rats/recipes/rat_burger.json"
+hash = "cdf3c007d96efe9243b98420fc0d5381228f20a68fff0feed0b684d5b3e61139"
+
+[[files]]
+file = "kubejs/data/rats/recipes/rat_sack.json"
+hash = "ea9a26a08ec8d17be63047bd87faed91e73f9c5130a02a8929195042881dc7b6"
+
+[[files]]
+file = "kubejs/data/rats/recipes/rat_wheel.json"
+hash = "9c5e14887a4dbbadd49b255984e0dddebca83f148b910543e0e7cd8c52dfefc6"
+
+[[files]]
+file = "kubejs/data/rats/recipes/rat_whistle.json"
+hash = "474389adddce955ca5ea10b7422f65221ebb9efba6f95b875d014d5615f7cf0d"
+
+[[files]]
+file = "kubejs/data/rats/recipes/upgrades/basic_mount_upgrade.json"
+hash = "bbcbe7ca67d5cf4c3de4d59ae9c6bb744c052cb2bb44c787f343c4eae1a46e97"
+
+[[files]]
+file = "kubejs/data/rats/recipes/upgrades/basic_upgrade.json"
+hash = "7fb4ac5f89a36a7993a5cfc4fd1adad4daea1eb6b235df08f124d2b134fd3488"
+
+[[files]]
+file = "kubejs/data/rats/recipes/upgrades/crafting_upgrade.json"
+hash = "7624973376037ada463122052413b3cc3cd58efa33e14aa55ff6252c1ce6f8b0"
+
+[[files]]
+file = "kubejs/data/rats/recipes/upgrades/flight_upgrade.json"
+hash = "889b93644de732b8a5873a9363918380636b20a296e4eda5a7109c660c13980c"
+
+[[files]]
+file = "kubejs/data/rats/recipes/upgrades/health_upgrade.json"
+hash = "286809edc9e56d85fc52bfe9a4380f260264519e86dab433072bca4614eb0fd2"
+
+[[files]]
+file = "kubejs/data/rats/recipes/upgrades/milker_upgrade.json"
+hash = "071a1da7ed2d9ceb322f54a6d7cee0c1cf0adb86664dea4bc37701db80fe30ca"
+
+[[files]]
+file = "kubejs/data/rats/recipes/upgrades/platter_upgrade.json"
+hash = "65a9326df467d1e1ce7ee307c31cf371fcff160bfa0ddfc280b0b6ea28a192c6"
+
+[[files]]
 file = "kubejs/data/reagenica/forge/biome_modifier/add_lake_oil_surface.json"
 hash = "72fb1801cf36a62b06ec3a4e043036770586b16e46d583f65ae0c455bad55288"
 
@@ -1137,76 +2705,168 @@ file = "kubejs/data/reagenica/forge/biome_modifier/add_ore_oilsand.json"
 hash = "ae891baa5c2fab4551bc051d9b3b197bcc05b81e73d856baee8f2f2836997469"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/computer/salt.json"
+hash = "7afa9345c613536d5031b12d04d33a7f461741bab3b89c4525a2ad189c9cd88f"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/cooking/beans_soup.json"
-hash = "5f147b207ed342ce3fa69a0af67e000885bb6b33d8759c4c896fc6f13c46069b"
+hash = "77d5a86c688fd8c4386ff33b7639d704c5970eb436359a21c8911a3f5ec0744e"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/candied_fig.json"
+hash = "05ef6bdf4ebdeae74c764bd2ce90dcbbcde6a319e6a50bb63f1824612baff59d"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/chicken_saute.json"
+hash = "81dffe59696f4f3cc7be7a37c40cfc61db8952fd76686b003e781d92df14a951"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/chicken_saute_with_potato.json"
+hash = "bc13e4601fb5ece626c6e134c40ed7d6f5b51a18bf8a3d0c83a340476966a185"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/corn_soup.json"
-hash = "2db5793b658f5d5cd91eb241333a77a20a73c12274c61cf7f3376e3961622970"
+hash = "518d481be79c02f339179ee5ca64e34a8dc216f553825121296f043578e0261e"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/cream_stew.json"
+hash = "09b09b68dc91203d24c30e5702d8476addaaad13e8ee28e22ca334ea40d20928"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/dango_kinako.json"
+hash = "6b465422b3872cc95d3a53c3eca5a0cac9cde47f8788f747a33deb0b1a42ffba"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/dango_mitarashi.json"
+hash = "cc38e4cfef684e33a6ac6a0c100ca581a5a336451922a8ce93b0f8aefbc1dfc2"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/dango_sanshoku.json"
+hash = "8bcb7324a02f833d5ba1a8659ec8178d3180206c39eab0357e766bc4a66888c1"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/fig_and_meat_saute.json"
+hash = "ef4cdfbf0c9b38fd60ee3f582200c94f692e53f57468e4eaf1f3e2d06b7244f5"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/ginkgo_gohan.json"
-hash = "64d35e87dbe729f6f5d192abe9a626a9b7dd6ab473dc587f80ce59248fd5a992"
+hash = "1c3591b176ad64fb61a2ae1116aa9ee14b2fdf0bb5bdb5dcbbc93f688c25a496"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/gohan.json"
-hash = "7c062fb46f0317665e55b98448b44a0af7e301ef5d3f8e8c2c656c971208c473"
+hash = "3008d892855882933910e6d18430df66622532ec8a99446359f508a5c2668437"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/maitake_salmon_gohan.json"
-hash = "f0b7cc3f53357e2dc59ff21975bb597e2d71137c394a224ff1b4b33ea3f41909"
+hash = "82c432b4b73d957d702adcd5825f1e5bf5cf5936de301e60edf542e82008c6c6"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/matsutake_gohan.json"
-hash = "d296dfb63e670b56c565960875abf4f35b5653b8e85cdd4edf7321a43bd1e77b"
+hash = "a3107e36d91c7914e946c4ba0ee866d6d7c45da0ff125c5e942cfd38cf752867"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/meat_wine.json"
+hash = "ba7ec249c87540ead36cf44a23683636bdc9a60b95f64a63c8d3b5fe3bd9d95b"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/meatsauce_pasta.json"
-hash = "509dea8156ffebde9c3c7b8e8ecba46d80998125515403317853e0d16a449785"
+hash = "7ac9fde2661411cac11547e15456895d038507f92743848e0fb4be96ca7890b1"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/minestrone.json"
-hash = "c373f4e2f0f0f2e954890cf899fc7f7e6790824533f8757a4fa86fe95581cc90"
+hash = "5ccc87a4a6bc30c4fbf042cbfbc7fb93d754b06e51df341fe9f1c70ce6226691"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/miso_soup.json"
+hash = "cc38e4cfef684e33a6ac6a0c100ca581a5a336451922a8ce93b0f8aefbc1dfc2"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/mushroom_stew.json"
+hash = "d0576c506303ef1d5f8db46b2725a64bb453bbb0978f2807032a5e10e30b1a88"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/onion_soup.json"
-hash = "9353e7424547319b1ae365b191f12d2dddd9da0decdca0da99f9a4f971e93e19"
+hash = "4bcacb3f81988b1325e63875b8afb188587f53b4fc12c5587c8b14c036bcbf07"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/oyakodon.json"
+hash = "d98feb0607fa6414b1aa433fa1eabe01ab0dbda2d72e55195f22179db7a7195d"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/pizza_corn.json"
-hash = "609b5e3d43cd1d6a0b87443e797088eb4ff4ba6a4a730461a75639be0262c914"
+hash = "9ec05098494c84e2337934ffc260c4109147b8d9294075fee9334358436f44d0"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/pizza_margherita.json"
-hash = "1f9027ce333a888bf7b2e62f794f078be1d8d92f51b0c105553be0fe9ad9af4d"
+hash = "c1ca56b83280d5ab4d70884028e3a1fd4284bfa12b70b3f34fe7a0e0b86b7765"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/pork_miso_grill.json"
+hash = "274f799131eec692578605cbce1fab8ed4212fac5b696dc115f34eebf4813c07"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/pork_onion.json"
+hash = "c68b17027f2f46d64ce1643d1fef45e88f72ede8bd77818455cf195241c7a05b"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/pot_au_feu.json"
-hash = "e683411c4d8e1be16c8808cd13acb7ebca9659d624c6fa729d9369edb545b4ec"
+hash = "504ce40e3b2656a97fb899cd6e5bed2ba37e1cd076bf3a7d5048e5342b0bbee5"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/sausage.json"
+hash = "0831f31016b065c379da35d9ca9439f6c3e81565933f35100b1cc137ad49fbbb"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/seasoned_gohan.json"
-hash = "6ec03b067323c1d0494a1d12a9f66b4df38fce230318b9f722883d64dd0efab4"
+hash = "c7a2e75c995ed32925b24006a0d8c6f324e075d1d000458ba43fb875c7016f68"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/cooking/simmered_mizuna_and_mushroom.json"
+hash = "a1d210c3220a3306f11ca4bf45a899d68886295dca5ce40c6aef0a0556c26347"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/cooking/tomato_soup.json"
-hash = "f94ab459492c872de87b8f4819920da049d38d9a5e8952ccc24fdc8ad148eca0"
+hash = "081cfd74b13aa959878f7155e8acdff05621e8495054382ecd8ea338637b3e0d"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/auto_recycler.json"
 hash = "9dbb52901f1d99fa9d0c1b25cb2f49117d835057b4e6d2674024e1d723cbabac"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/crafting/carrot_stick_with_misomayo.json"
+hash = "cfe0b7fe2691e460b7da8783711ebd320d9aa0d64afe44be5f89f7b5eeb56ee7"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/crafting/compass_lead.json"
 hash = "397148c70eced57941a91294a3963a06dafbe651757f3aa9250307f8e2bd5711"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/crafting/copper_catalyst.json"
+hash = "f51c1c52d174242ac3275ba520942a814836e92f2e83f06a9453b30bc03545be"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/crafting/corn_bread.json"
-hash = "c959efd95f756d0dbf070b986ea4191c3aca508283482e5bcf22ef8999151f1b"
+hash = "21e2f822adca2ee7239fc4e6982d18c6fb9bf529ca1e6338624e898bc70382f9"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/fruit_salad.json"
+hash = "474524f7826d8735d8b1be166ea88fd5e87f121c7f024240d68fc22c44fec7ad"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/fugusashi.json"
+hash = "2e86dae4f41bbbda959b3c9fe1639245e83af4f0c2f36995a88a1191acbb7f6f"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/garden_salad.json"
-hash = "38fbb8cf14e51b4c8bd7df4be3f3186e409393aec9503e39c4dc37bfc2fb0fed"
+hash = "de13fd1a024aa30f21e5585cf39d2fcbd0655a229c134694922ebaf825976ba7"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/ikura.json"
+hash = "dda40c3cdd00f2de1d82cf16535127fbaab378e7f1c25b00c885b3f26ab14242"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/ikura_gunkan.json"
+hash = "5c3ecefc75977816d99a7b6b3839933cc37c1c6b4b0d9f35152a1c2d21d63ffd"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/lead_battery.json"
@@ -1218,11 +2878,43 @@ hash = "88232e6f560ab0f005de100a72aa3081c93ed1e3824c2200ce56ea43805c240f"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/mayocorn_gunkan.json"
-hash = "f7477257f12fb0075b7133fb551ed33e033d8e83f652a1f51a7d5e33e633fe04"
+hash = "f97efb33eee7efb47d9db11514c427e7462810af33bd9832c08d27c98c74f569"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/milk.json"
+hash = "57a172e4bc72a89742de3a38e34e81cd1861a09d7ef2cdd519da591408d4e332"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/onigiri_mentai.json"
+hash = "e3c4e96cf47ce198f2dde05bd36812b5150d479008e5dabee1d316389c4df5aa"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/onigiri_miso.json"
+hash = "7b07b5fa55410e9e080caa8b2fe5e04120fc02208e79802801ca231fdc9253e0"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/onigiri_salmon.json"
+hash = "b803c583b72f26f3550d41a7e31872a93c0d94f0436b39d2e4bfbd191e984066"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/onigiri_salt.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/onigiri_soysauce.json"
+hash = "fd12ac6a07caefbe62f28619b4ea4bc9eacc828ee1758ec49458ad364377ebda"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/onigiri_tunamayo.json"
+hash = "6df1de7084a4f6af1891c2bd34fc7998a2bfd078986dfed5083027e4c6f03d2b"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/pem_device.json"
 hash = "f09d48b5bdb52e848863c3ac228d0509c0dc91796bc2cb047b7f79b0955f6810"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/platinum_catalyst.json"
+hash = "c704bdeafdf4360fb944d958654d6c1f7b221b46891ddb7355b38d77201fd8fc"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/plutonium_pellet.json"
@@ -1233,6 +2925,10 @@ file = "kubejs/data/reagenica/recipes/crafting/radioisotope_generator.json"
 hash = "75a89dcb8fd9b849884b685bfcf397cd5e2874a3fa29def5ac65d3bd7291128a"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/crafting/raisin_bread.json"
+hash = "9a67884290c88c322d6f0915b6149f2e873f3bd72343d553155580bc175b456d"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/crafting/reinforced_ingot.json"
 hash = "412417b3f011cbda789900cdfde440ed912a5942ebfa1b5f012682ccceb765d2"
 
@@ -1241,12 +2937,52 @@ file = "kubejs/data/reagenica/recipes/crafting/rice_dough.json"
 hash = "f372844231733f072c5c89ce45b0fde484e0f6970c6833ab83a2352d87834796"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/crafting/salmon_flake.json"
+hash = "e9b2d45bb4800bf182bb5463717c30cd3f4540b1ac74a9d32265ba89831acea2"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/salmon_marinade.json"
+hash = "d04e33ff094dcb56f9d41fca1543e94907316c91124a90dbe219868a040870d6"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/sumeshi.json"
+hash = "f1814cd950dff74f9b1b286bdcd575da7266a7ab6ca60e76fd62f77eb25247b6"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/sushi.json"
+hash = "0314abe11dbb6114fa5dec0bcc33fd5b1f307aeda326e2f7c7e00e06ca0b4b43"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/sushi_fugu.json"
+hash = "5c7b0d1711ad9932f9a2e9727cd7dd187ee79e60f445f7094f1b6eb5a42bc725"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/sushi_salmon.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/sushi_seabream.json"
+hash = "466a2e0989745daf1bb54953fe4488fa6dff0cf4998dd716f3142823e9fc07be"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/tarako.json"
+hash = "f2c80d0db7ea4b54c11f4f7d6e9d04ac9f5bd485f26e2db83e415b040f979254"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/crafting/uv_lamp.json"
 hash = "be30e8300eaec05ed50611004ac5b3ba209a2931d5c1e93f6ee6a2990f637c03"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crusher/lead_crush.json"
 hash = "a3826d27b4491d3f8c5be643a0e5c56c2f572eeba967bb14ea966480046a2a81"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/dissolving/salt_dissolving.json"
+hash = "44da1af7bcb16147e1b8b05f32eb184fb55cca8d0643a8d4d93917926f5471e2"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/distilling/salt.json"
+hash = "6db69d9a4f04cb2ab39d177436a1f290b38d207ac10fc7a6c9fa7b27becb9100"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/fermenting/cooking_sake.json"
@@ -1261,16 +2997,28 @@ file = "kubejs/data/reagenica/recipes/fermenting/koji.json"
 hash = "270b8e77a5a4317ce841ba17ac57405b570059ceb814b4f81e6de3796fbe4d2e"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/fermenting/mentaiko.json"
+hash = "c0c0d964395b11fead799d9aa613bf681d3f1b6fd40e8ae6c0d8afc3ce03de8b"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/fermenting/mirin.json"
 hash = "6178e9c4d050ea5427e8312900e9867f3b09d9ce1c0ec65c32ab99dd944e3b03"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/fermenting/miso.json"
-hash = "010c8d8928fd58d3e43008a76e41e68ff95c9c3858436a8a5417d229b4de7187"
+hash = "7d31f17e60c6b01e181a685376f093a304c7617e2d8d3cf05e22f61d3fe2d2ea"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/frier/batter_and_bread_crumbs.json"
+hash = "cfaeb023827c53ee88c8174cd561420dce39d34f53206b4b355e752952edf0db"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/frier/cooking_oil.json"
 hash = "6a6db9ecedb87a47472c0c2b03d9d61bbcc1ed8a65972e646868828bc0f02656"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/heat_furnace/nacl_melt.json"
+hash = "24255a36a8510775c70ecd885adfc6d79c1f102d7f841a9318a069749bf82db6"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/lead_block.json"
@@ -1287,6 +3035,14 @@ hash = "c8ebf721cd327f619e446edea3323ebcc86165031c054057cd630e7fc4d65534"
 [[files]]
 file = "kubejs/data/reagenica/recipes/raw_lead_block.json"
 hash = "daa33e9198af5239ae6a1dbd5defffba545f2a4f40646f998a96c5bc0cbbe451"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/reaction_table/hydrogen_chloride_another.json"
+hash = "92833b91d3886589a3e0a65f4d9e53af420f78843355851d56190ad381c10d17"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/reaction_table/salt_water.json"
+hash = "33b750dbfef85d33aa3296c2775c1264d97acecfc32367fe19616009bb426328"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/smelting/cooked_onion.json"
@@ -1325,6 +3081,22 @@ file = "kubejs/data/reagenica/recipes/smelting/roasted_soybeans_smoking.json"
 hash = "7bc669fdc5cf01fdc947ba97fc5855fba5dd1b8542bdd2e5e79178e82c4b2186"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/stall_trading/miso.json"
+hash = "b0c742e5937a653d763c2dc2d93f3cec7bbd1e657ce995639e9f07644d4e3b94"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/stall_trading/onion.json"
+hash = "978e053aa7a9d49617d0995e7a2b09edd3036cb091cfad29e12e3c035b41870d"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/stall_trading/purple_onion.json"
+hash = "e7907e2619995365bc458f2bcf54039f4e99cba96bb0a478fba1a4ec0a2ba48d"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/stall_trading/soybeans.json"
+hash = "d7e08d398b0099897b39235c8aacc1d39f6f4cc2366f00f8ac9ad4365c3107eb"
+
+[[files]]
 file = "kubejs/data/reagenica/tags/items/onions.json"
 hash = "29a59d45570ff55d00ed13468461360a4d562aa6559b735ee726fa38bebba0c3"
 
@@ -1337,12 +3109,1044 @@ file = "kubejs/data/sweetmagic/loot_modifiers/hemp_from_tall_grass.json"
 hash = "d967adba0acdcef1e5d7f8e5543148e22a8ac3c694b52b98ef29769fa2063c8d"
 
 [[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/beer.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/cheese.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/mayonnaise.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/miso.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/natto.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/sake.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/soy_sauce.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/vinegar.json"
+hash = "9d554a5aa62e539f0f5a0811eb66845a9ed7186272e113b076d140fbe98b77a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/bottle/yogurt.json"
+hash = "a4942c07a598053b74d69306c9a44a160f4b4035d5627dfca310433a38ba7d4a"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/butter.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/cabbage_seed.json"
+hash = "0d5a68b906be26d0e253d46e787a4817100552b3129d938925b888dce22b92ec"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/cake.json"
+hash = "88d4a9588feb6dcfbe8ff9461837e73f75593cba34805a3fc7e49e36a6ac1b89"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/corn_seed.json"
+hash = "7698f801dcebd2d51ec8f3e54915132afcf72fd5dfbfe9dcc5ee95bd34edb96b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/caramel_popcorn.json"
+hash = "ece0aafa912e8d0472aa3276f814edfeaf5b201c6f3e5e6a23edbb8585497abf"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/custard.json"
+hash = "d8eb770b4c1620c3b47700bd6ffaa1dd8a4adae8427906b9a30a1ea8da625de2"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/dumpling.json"
+hash = "b32f4fff8cc9159faa1a50ae40877d9a3cf97f566a5a1e6e5c03c2b2f3101dcd"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/french_toast.json"
+hash = "5e1ddc7b1f37acf27ce0d68447d2ad2c0513f9cd54b230c4484d970ab0502478"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/fried_rice.json"
+hash = "2ac675b8bafea847550581b34140f63f5914bfaa1876bdc0e8bcd6b9d12df34d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/fruit_crepe.json"
+hash = "fa96aafb6b0aab6495d6f9780510f6834243d9478d311598f9f5fc0a7d2b4770"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/hamburger.json"
+hash = "56735286885a528c6019deec6cb2d0c50639cb36b2c144bc4c37be783865e920"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/hotcake.json"
+hash = "35ad3ac5371c3d5e03b20746af4bd7f439effdd60881a16e686558149572479d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/katsudon.json"
+hash = "ff46ab9b2b6f2cbe2555b9320d902e1c99eca49feb5f1c5f4989ec7253511b60"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/omelet_rice.json"
+hash = "3fbbffb15c34786ed6046ad3758654ab396637f6a9fe6518fbf585269496bde9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/oyakodon.json"
+hash = "19addde2571bd4363c0ca245c6f5b3305ba9fb1a71a0d35e5b326931e0598fce"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/peppers_stuffed_with_meat.json"
+hash = "679458b0242f7ce23e72975b822c73aca733dcc2430cb80d85e1f422f2b43712"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/salad_mixoil.json"
+hash = "92c6aaa0a26bd7b5c62d34b95c50d0deee222b9d0b42796a64b758c7fe089679"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/sauteed_mushrooms.json"
+hash = "64425489c2e586e020f55939edff974af2e619839c9e0b9d973dfc4de3d3199c"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/spinach_egg.json"
+hash = "7125ff1ecd19d9e4bef7c7085e38a4188d0db5bee64e321ae2dc206e0252133c"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/steak_hamburg.json"
+hash = "52a051a49cd9740ee81cfe08f63013158917dbea1828c9031e2a84a0576cfff5"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/flypan/sweet_and_sour_pork.json"
+hash = "0124fe551bf5e9d24fd0f8a7dd1d75729bf97cdabcb6c89b187773f270c6c790"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/cake_roll.json"
+hash = "d86952d16bd3ca0a6ce39ac4af27aea8374530fa7c294149d342eca997da5325"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/chocolate.json"
+hash = "0380d2419196e6b6324f110e99ad93c00b74095697b525e91b0029946184cc8a"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/condensed_milk_shaved_ice.json"
+hash = "238ebbc225de97e211c59253e8b8d9d3b5eea66f6bf0a88919e355b036f88943"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/donut_strawberrychoco.json"
+hash = "270c77120aa217f7cac9e0711aabd52a2d365a967ee35b4057491f0a285d8a1c"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/ice_choco.json"
+hash = "a79a402ee6992f042298e5b5dec8940acf1790585e98afc478e7939fa350d32c"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/ice_strawberrie.json"
+hash = "728a270095eb455b910f7ab42876f356bbf052a59704eb9b627702cf5d622c63"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/panna_cotta.json"
+hash = "2ea1f65cb59d4c5e65f8d5aaccf234cc1726350a1df84d4e7f8500c5a1019632"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/pudding.json"
+hash = "95e6b27dae4fb6d85b3cbc544075d55cf1b8cdc1d7794efb52fd5f129d611a9d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/salad_caesar.json"
+hash = "c0570271f61c7cd150dca52923e40d873c77e79755b4fd8cd0690e893ed48728"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/salad_caprese.json"
+hash = "d02efe0495d5888020b062e4e0faf001bd0fd1b97c29fdefff968fdc7aa9d81f"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/salad_fruit.json"
+hash = "e1a4e8dec2782cbbb3aaab6c65a44e74b3a731656dbba935e60bc8deb60d8b3b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/salad_green.json"
+hash = "13296af6bf404043ec72e0fb16dffaba0c24f901b194c70fad312da1c474cb88"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/salmon_carpaccio.json"
+hash = "73fa9ee6dddca0ab3429f795257f64edb644cd7959eb3821719db2b7f044406e"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/salmondon.json"
+hash = "fc8462db5e2e3b6b27285e8f3c36c401f7eb6c25215640d492e3678adc6d7650"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/sandwich.json"
+hash = "3eef242424276e3133232f243a8cd366016b743ad39f08f52d2cac59f24ac691"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/sandwitch_egg.json"
+hash = "e7e0c773433b4300176d9167173e37a08f5167e74dcc00265b028366304789a9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/short_cake.json"
+hash = "57e3c4dbf566b46117f21016826d58b756d569aa0563cfaf7da02b17fca7a9dc"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/softcream_chocolate.json"
+hash = "afc273a8d2cba3d61b8c23c910c551885dcbf2e1ffb908e7e8351c181bc8dcd7"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/softcream_strawberry.json"
+hash = "4809a07654a4f2d51483d2423d16b4362ba51d0d9ffc20a54da85bbd1631c348"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/softcream_vannila.json"
+hash = "85a2ece9465342d7332d2c22793a036cb550099425267aeeca2bf42b12344133"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/tiramisu.json"
+hash = "4bfd81346ffd9143d1c198f9b615971b570eb4f8176abc37587eff9f737a7410"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/white_chocolate.json"
+hash = "65683ffd3673e6e9f2d43a22554db87fce736010c3fce02a1b0debec6da738b1"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/freezer/youkan.json"
+hash = "838b93219336dd5175d41bc24f8f199cd988c477342075932f996b3a587c7b2f"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/apple_juice.json"
+hash = "de617d1b61d89d1e387db0aaa67f4b99f5351f3d1489bcc8b1b9debad7447beb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/banana_smoothy.json"
+hash = "753f37369a076410ca1f05fc496f067209aa306d01d28e2bd9a4e7a34b604612"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/cafe_latte.json"
+hash = "21275636d87783b6db4127918877a59865748f5d5103b6f5e9cbfe8d35120da0"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/cocoa.json"
+hash = "ffe8de4633bffaca24c50069a38b50f2f13a6e5bfa8c78350f7fef52656ed987"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/cocoa_liqueur.json"
+hash = "9da2f6c59aea0b5848bd2ef47d3be116f5b43dba092e847fdca3849996b74e6c"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/coconut_milk_liqueur.json"
+hash = "4d88ddb4f21ca6ffadba28a03a06dcce12a5260c1c2c55b34eb27f6bf748c5fd"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/coffee.json"
+hash = "de617d1b61d89d1e387db0aaa67f4b99f5351f3d1489bcc8b1b9debad7447beb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/corn_soup.json"
+hash = "de617d1b61d89d1e387db0aaa67f4b99f5351f3d1489bcc8b1b9debad7447beb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/lemonade.json"
+hash = "de617d1b61d89d1e387db0aaa67f4b99f5351f3d1489bcc8b1b9debad7447beb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/milkshake.json"
+hash = "ed9c5bf39988395999e92c64fe8cd5dc459350dbf6e22817f7d647c019cfc453"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/mixed_juice.json"
+hash = "cbe278c5ecb5bad0a9b4baa86645402dbb07bff1d3ce6d5147f50a9381661c13"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/orange_juice.json"
+hash = "de617d1b61d89d1e387db0aaa67f4b99f5351f3d1489bcc8b1b9debad7447beb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/pine_smoothy.json"
+hash = "03358d248823733ebb130d52e65bb1e0800903a92ecf30a2de1f45a701091a3d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/pumpkin_soup.json"
+hash = "a4139b1a2f6f76affe3e2dcdff7c49f7ea677361df3bcb3020c4521ce1a3ece0"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/soy_milk.json"
+hash = "de617d1b61d89d1e387db0aaa67f4b99f5351f3d1489bcc8b1b9debad7447beb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/strawberry_milk.json"
+hash = "06266749ddaee33e39916a40875c09e9d66c4942a81ed9a03a0dd43e5086151b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/juicemaker/vienna_coffee.json"
+hash = "8e83d203e37ded7b95e3f5fc374f6f5ffdaa74ef2f1ec87a82e966052ddc9c79"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/lettuce_seed.json"
+hash = "5555a03c7878479ef963cee6293cc7570a5a5ea16e7e5bff0b95e177360600be"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/milk_pack.json"
+hash = "0e6a16a336aa4ba3deff5dcb6587b8a7aff366920e45e2b1b425462b9139477e"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/milk_pack_recipe.json"
+hash = "c612223400ac995ebb570b3fd18723c5cdd27a1fa9692f1586801428cdd71815"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/natto_rice.json"
+hash = "a6ab7847616b4088bfffbb928ff6d4243b92044bbed3d0cc8e161dab8439dde6"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/apple_muffin.json"
+hash = "d895251789e578b91abd944584eadddee885f335086dc93182904d1c85297dd2"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/applepie.json"
+hash = "ef66ac673cbf1b280abc5722060daaf44d5aeab3a66901776ce65a2ff13c7ae8"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/blueberry_muffin.json"
+hash = "45cbb4a5d1aded55801a9e4cefd597b0c36c1e9af70702e011d8a9538d496699"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/cake_chiffon.json"
+hash = "390da528fe5ec8c25baab8a2aa92dde93dab52b3b1ec2acc294a1dda946c0228"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/canele.json"
+hash = "94bd669b86e6f520ab6a71dd3f0e4eb02dc8de54ec6cd0d3092b8a14a057d651"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/castella.json"
+hash = "1ab7019a8a6c3e009cb96d6dc9af2526ce405613d32050dfcac55f18af9ad528"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/cheese_cake.json"
+hash = "17e09186adee79011342a87e0c0a2c130ae61fc4b26308803df69a1f0f53dbbd"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/chocolate_cake.json"
+hash = "e7edc49cd72e1b84bc9f9ed1ea2d15b0c77d869bdf868853e6ec70d5806add3b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/chocolate_muffin.json"
+hash = "6da40edd8432e10151009fbf893537a053bffefc6f3a8003376dd3842dc6ec80"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/choko_cornet.json"
+hash = "bfc335718641fb72977edba52cfee05774bc0f5fd1f014216e25572f795454ba"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/cookie_jam.json"
+hash = "90b12bcf04b9fce2723c2068cb10f27f11ac276b221c6fccd4cfe3d517d1a454"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/cream_puff.json"
+hash = "bbab2277c49eb03a71cbda33e745bfc908a385a8d1f6e737b007e3142e6d3fbb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/croissant.json"
+hash = "2e350980eb3e5322b2b781bdf829a6b79f2c0fd462ebc6210cfe0b4e764808aa"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/cup_cake.json"
+hash = "4af1116f95342b239f966a6dd0b8ec5442e6de96644181864608bff260729eb7"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/gateau_chocolat.json"
+hash = "8bde097638042584a3675163e9712347e4f5349459e9495faeb1b380a7330df2"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/german_tree_cake.json"
+hash = "259773d75dc033cae1547ea6d27d204d7a8f46ffcbfec1cdfecc12586612334d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/gratin.json"
+hash = "905d71880f347a87f3aea8d450309dfdf315bd2c1a1bd233aa2f7f86407fdf58"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/jam_toast.json"
+hash = "a05387ed8b0789b865d9e21bc4383c6481124653367c21b0b79a63493c1e039c"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/kinakomochi.json"
+hash = "3d946f3ca0df90945fb7aa31fc909849ff5bd9aedf72e01516f508f8ccfdd4aa"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/maritozzo.json"
+hash = "7da92e709a395c92223a3c24e29bf27e77306830a1fbbedb4dadc397dbbe6ff8"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/mont_blanc.json"
+hash = "6508573f0c08b561afb131db6facfd82c7ad1ab5b23fa06087e48314abd04120"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/ogura_toast.json"
+hash = "247a57348a7434bcca0619e7cb59283ed7d1840131b5786937579b8ba6185056"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/orange_tart.json"
+hash = "d412c452ba1966bf76f99ce7172d61efc42d994e709305864cf2630e5d1dd333"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/peach_tart.json"
+hash = "e7edc49cd72e1b84bc9f9ed1ea2d15b0c77d869bdf868853e6ec70d5806add3b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/pizza.json"
+hash = "bf0ae45d4d46291a3dc15004ac22b126cd2d0e969c947f870f00873a4cba59ad"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/pretzel.json"
+hash = "9a26673ed3ce2e13285971ec4b011d27467540bf2c23dc6027afdd736e5e8f76"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/scone.json"
+hash = "186059c9f50cedee0a9ef5e2d027161d1355b5309992e3773e57adfb243d7550"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/sponge_cake.json"
+hash = "18e741fcb4c52d885d31397e5b8d5eedff36534e0415dc0a2199db4749d55f8c"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/strawberry_tart.json"
+hash = "68ba308718165d7d56c2ed051188cd21d58436192080149487968e0eb2c65bf9"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/sweet_potato.json"
+hash = "70b57cfa54ca457ac2d7eb652a71f201e551c1f31dc2f021882664479d78215b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/talttatan.json"
+hash = "4153d094f85c915a20eb461402a1d6a5c7f58fef07f9d5f169f2434d342318cc"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/toast.json"
+hash = "b52c42dab46a9351cd246ba98c7b9b06345a39ee0573e0f45f3f96c8631b904b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/witch_cake.json"
+hash = "a972ad8b42c7273d7e88659ff8149de06ca03678276a9a480c2f24e90bc6bbbd"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/oven/yule_log.json"
+hash = "676d36247402e416772791ca33c7a90a40f5c435ff07dbac0dc5fa5f8e51bcad"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/beefstew.json"
+hash = "a2de6169f186d79927a5f8e45335155c9a16bcf7e07f68bd1c2b733e83a0447d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/butadon.json"
+hash = "70160b2f35d676f3264d8f34096c6bf1f1b4b35d79dd8cd50983dc6e4523ac4b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/cheese_gyudon.json"
+hash = "af60f0c6dbabc14c61987d75d8c43fe629a70fb90a2e6f744361068748537a9b"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/cooked_rice.json"
+hash = "9e7a8da37d7c3b19a6b5ae6537b2e6528ec3dde5558ce1138e60b5e4a6465b6e"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/croquette.json"
+hash = "590f92f269e665f756e5391cfcd177ac8d49ffefd603faa4c708ca9e786c489d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/donut_plane.json"
+hash = "5e6f595d64997f09020ef53a12025f45e7bd992a56f98883ba896dbeb80eb4af"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/fish_and_chips.json"
+hash = "4544bc0e2b26f044531373b6d689fc853eeb36dcd5d12f2b9c353d70dacde128"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/fried_shrimp.json"
+hash = "a2de6169f186d79927a5f8e45335155c9a16bcf7e07f68bd1c2b733e83a0447d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/gyuudon.json"
+hash = "c198057811fd8e0eb5bba7380089b7e1342ae5ad18f9ad070436b421dab71b96"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/japanese_fried_chicken.json"
+hash = "ac177a0d19a2c42e44ff84e01ead8b76ca9f3a1eb9689841ca53526e6d6112fc"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/japanese_mixed_rice.json"
+hash = "3c49dd4224665408017b5ae4b36a82ceefe985defad23f109136ced9c6381f9a"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/ketchup.json"
+hash = "a2de6169f186d79927a5f8e45335155c9a16bcf7e07f68bd1c2b733e83a0447d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/kurigohan.json"
+hash = "ad55e8dcf5bc70704f0ef3db34a2388a691df1eeb41525b36a068c0e474474b6"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/mochi.json"
+hash = "a2de6169f186d79927a5f8e45335155c9a16bcf7e07f68bd1c2b733e83a0447d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/nikujaga.json"
+hash = "64be407bc4034eee60af52cac787654a9241a2074804c26e61735add6159e68e"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/pork_cutlet.json"
+hash = "503b6ce75d1399333af2f6921577d09c24ad224e8f8b6b980a4556f70da3e242"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/pork_soup.json"
+hash = "a70c20e27d5e561ec05bf1be71816bef585ea8caa6089b30b5602825766635c4"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/pumpkin_nituke.json"
+hash = "21a282ced412cd8ee76d3f7a0904e1f547767a40f156a84a8b3763044fb547b5"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/red_bean_dango.json"
+hash = "8c5568ee25e71a068cfbad057f39e7ae7ccfa64d40adb132bdf493b889bdd7f2"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/roll_cabbage.json"
+hash = "ea8086c958f5acb80996f972a8d81589cb0aa863107ac9998df07f442df6b0d0"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/saba_miso.json"
+hash = "afc8e89eb6807c33f6f95ec2872aa5f7a73dc8f87cab4751d6f868b8ffd9c2ba"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/salt.json"
+hash = "a2de6169f186d79927a5f8e45335155c9a16bcf7e07f68bd1c2b733e83a0447d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/steamed_bun.json"
+hash = "a6fcc4175586a6fd0b226f32a6d849b4a53b2c8c30ab8be9dc497f1d6f006f53"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/stew.json"
+hash = "c8b1d0fb3c63075665559488d5f108ad95caa741c15add4b8b76d7c4fac0f566"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/sukiyaki.json"
+hash = "2c12ded74f9a60104236a7ed43298456743b6f17c5aa8d5da0d683c37ba17d03"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/sweet_azuki_bean_soup.json"
+hash = "6700605941097dda399b15f577f869d3c1b0f85f3060c6767672a29689efd4e1"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/tri_color_dango.json"
+hash = "1d41649483b62cb513d930dece3274da2baf15d89284c6cbca46b3ac513c6a37"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/pot/zunda.json"
+hash = "a2de6169f186d79927a5f8e45335155c9a16bcf7e07f68bd1c2b733e83a0447d"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/raw_egg_rice.json"
+hash = "b8379645661128680d5045b69b2ee650699b04a298e2b57af1771edf616b707e"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/spinach_seed.json"
+hash = "b8071dac61d0968aef7ba1c9e579ed7645cfda36cb9cc2b147a14c896af82f7e"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/whipping_cream.json"
+hash = "c961f23bbf768dc7ec59decb4f9017f002c7937701ac370c7e37c70669937c48"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/agedashi_tofu.json"
+hash = "e20cf7d53b3c494d5c5642dac04243003e905dd15a16870eaea4196dc2348fd2"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/apricotjerry_bread.json"
+hash = "7eed58b2a41d989bfeaf00f391745e42c75c6aa5b0ec6820d44477a1b20be158"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/barrel_misotofu.json"
+hash = "93484d1d6c33171ef683802a6d966e2e38294e959a83b1558b995546937b7d60"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/blocktofumomen.json"
+hash = "56c2f674f12f3dd36b0ebdd8fa01f7865e7d29c7ce9b2ba7feeb5694d58fa824"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/campfire_cooking_grilled_from_kinu.json"
+hash = "0274ad44408cabdecb12050458cc5d1cfe000df66fc010c0cfeedc273c28cdf1"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/campfire_cooking_grilled_from_momen.json"
+hash = "0274ad44408cabdecb12050458cc5d1cfe000df66fc010c0cfeedc273c28cdf1"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/chikuwa.json"
+hash = "d2858424402e68e96059fcef8b8ed837aecd7e1c74af2615de74197eb05c15e0"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/crimson_soup.json"
+hash = "99f6704101e830b79ab65c1244c16fc766d5228561eb6370cb6ae2506682aa3d"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/doubanjiang.json"
+hash = "bf5cea649843bda06f8a915cc860a31215786b860444ea92bb51c3c6169166b2"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/edamame_templa.json"
+hash = "8f1f80ec34bdc0158cef510fad3860eea08ba51b738ce2031e1a21694890671c"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/fukumeni.json"
+hash = "29782b1cd5e39e50ddf11dc42320c7c30459420ba17b5c4801e3858f8f39ccf1"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/goheimochi.json"
+hash = "83c2f4ab2cf22874a47a5c6244671a061765cf107df1d279f18a0345083cdc23"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/hell_mabou.json"
+hash = "3ebc6a85bb9bacf89cfbeb75d94d8fc9e22fe2e4053f5709013a8ac490d237c4"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/hiyayakko.json"
+hash = "afe9ad38e7fd1a684f1deb6df76a7a8af9c3bccacabfa040ee6ccc3f3fcd39c1"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/inari.json"
+hash = "bfa80c4c0ad07f39e1acb5c0390a6e35b1c44f63821d14fa4a7ad0d211fa89c4"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/kinako_bread.json"
+hash = "68102a66d4904fd7d4c0cfef3d55563dd0bd85347d29932bf1f99688869a9056"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/koyadofustew.json"
+hash = "31cad68eeb608e5e102bf0db77488b0efcf07a7c0508250d8fc13b60c67b1c03"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/mabodofu.json"
+hash = "5e632603eb56328732d77a311f05e68ecdc270d0532cc025af23320f8402078b"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/meatwrapped_yuba.json"
+hash = "46ef2f03b9041471fd5c8960f58f9dbc86d1f48c43205341018d54a01c1f00c8"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/miso_cheese_dengaku.json"
+hash = "fd02f3fd63cc7c46332ad0d71654a2a1afb304adac06efa36c17b521b6e21734"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/misodengaku.json"
+hash = "e09d45226aa1784e844f9aab38be48c9bb1bc7bb6deae2e1536bd7973e44d2ae"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/misosoup.json"
+hash = "30c6b417d654d3e651e37bd90f16c86ecea2579f837834b2da6ab51d8009301e"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/monster_jerky.json"
+hash = "03f4adfe8d5e9d1d2c4ceb0af3f7a75b0d7ecd5cd9333fbbb786997a3b9cc573"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/moyashiitame.json"
+hash = "48a7c3a9e14a7f6c028ede47fd10e9069a4e51d0337970ca309e329fb40f850a"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/moyashiohitashi.json"
+hash = "7f5cc483ed698b324bcff7f5f9cfd5d367f88a805717bffa2317e241dcf74aac"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/nanban.json"
+hash = "e04e623a15c25a572b4623f639cc314639eb5b2268c7a450b931010f55727f38"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/nanbantofu.json"
+hash = "11a77910324805d3f316bf6722e317280f34dd5fc0a3d68dafcff876cd0bcced"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/nattohiyayakko.json"
+hash = "f60deab7fa4a039286870020bf7c3cc6ac624251b220a53e8e3c0b8f05a68fab"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/negima.json"
+hash = "7680f48364197671d7dcd335d9bab66faa64b08b84424180c2344887787ddf35"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/nikujaga.json"
+hash = "6cf44e6170ff1ec9d9ec2c2932b436aaf04885d6f72a96a366f7693c1626b67b"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/onigiri.json"
+hash = "9420d9c528ecf9c243aa05994b2f6e2c5c1695fa77d16bf3edc01eec27e119ca"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/onigiri_salt.json"
+hash = "dfd60dab3c526ae830c8ee2ed6fb828a0636af7b9d1957374544578ae70bf16f"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/pudding.json"
+hash = "993a37507272e10e1114fc001a1afbb894ca9ba5b9fbc53a4ca490ee902be821"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/pudding_soymilk.json"
+hash = "d5e45611dd8015bb4c59b5d6d4682e49c4172654dc1a78f706569e5b16be7b0d"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/red_soup.json"
+hash = "4daf43dbc678ff887dedc2745e9fcbe75f583f2d0e5a0593cd1276ca5afb9a2c"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/riceburger.json"
+hash = "1f0b6b8febf5bae8ceeaee410d9a12d76ab4be4f54c39560502bc18898434027"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/ricenatto.json"
+hash = "8bdcc15d993fb3e200a5ac973fe5c609e3e3a83d424ea785f7dcee2293dbc69c"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/ricenattoleek.json"
+hash = "0b0b4d1b362bfcc6a7489d70008e31852a05b8a43deefdc9087a6c23ae04e5b9"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/ricesoborotofu.json"
+hash = "ee4bea347022c60184132716a6745066fd8102dcd1148f13145ea64b95fe8bfd"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/ricetofu.json"
+hash = "47e56bec05528ab95e3a10b28ce3f443359a2096b060a312e886707517bb0df3"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/salt_block.json"
+hash = "21963ac3ae15df6eca5eabeb32881c8c4c21a77f0d9f18822eaf2894f1162617"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/smelting_grilled_from_kinu.json"
+hash = "41deff7fb17251900e5f772c30a2c63e73b676f04d056ec88a65ef233011ea43"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/smelting_grilled_from_momen.json"
+hash = "41deff7fb17251900e5f772c30a2c63e73b676f04d056ec88a65ef233011ea43"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/smoking_grilled_from_kinu.json"
+hash = "b62aa77437120437031fa93e5bbcb4303687f08a54742d970be96868dadf4ae2"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/smoking_grilled_from_momen.json"
+hash = "b62aa77437120437031fa93e5bbcb4303687f08a54742d970be96868dadf4ae2"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/soborotofusaute.json"
+hash = "8eff746ee1f670efac619f8d1b45b0fa9fb76b7de939868549db606057e2c7a5"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/soy_chocolate.json"
+hash = "81d1b421a267150a42a9ddd41a395e39df6a6bb78608aa2fa3bd7d55644c4cae"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/soy_karaage.json"
+hash = "6558bd98659562bb463e77de831599a4301e5e40e9384b21023bf3e7400e5dcf"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/soymeatdon.json"
+hash = "1a113b8b6c12e042af53c6716c9898cfbb211720283dd7c62de08afba2f74eed"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/sukiyaki.json"
+hash = "b6aae8463a4f3dde14ed5efe4b5f8d0f3a0cd5fda6d07d728fb391026e08b290"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tastybeefstew.json"
+hash = "82d48b3fac4186a67785dc2aecf8a43aa504b79dc245ecf9c88ecfd20073b8e0"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tastystew.json"
+hash = "534d35d649864b75c438d59b69c5e152319f6fc272218dc6f66a6e868d06f47b"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tf_oscillator.json"
+hash = "5ca96bd1fff315af379016742e4544b6785770f8eee165b3380d8cd5a687404e"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofu_buns_burger.json"
+hash = "182f28fc7794df7c1a78afc576aa641aff0febad1c4fcb085b484cb653816d16"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofu_chikuwa.json"
+hash = "e17fb6f82c6ba4fadebbe69e95488eaa5a24322a5e52464af6628b17d1249861"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofuannin.json"
+hash = "50a58dc70857073e764b5cf8a3d44f276d72e62e68d8d2603cbf4d5ecace9b56"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofucake.json"
+hash = "4d2a3c2272dc5a0274df7cbfc418da3d6e3c7423cd9ca279c5e284ad78936233"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofucookie_kinu.json"
+hash = "cd241ac5eaff79714f35e6a8414ffde23af80614682001eb9bfadacdddca973f"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofucookie_momen.json"
+hash = "cd241ac5eaff79714f35e6a8414ffde23af80614682001eb9bfadacdddca973f"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofufried.json"
+hash = "cc02ee9c89d1588479c3fcdedec408d142b084c6852d9ac670ef9b8ab2206530"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofufried_pouch.json"
+hash = "a4132cc3bd1537e7668d18f3b7d374e3d5f92d8ab3fa9db69c76d493cb98f9a5"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofuladder_kinu.json"
+hash = "ef65dfd1d4446c3cbe2eeaa97eac1787233828a00d9b3eca1e570528ba73cd10"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofuladder_momen.json"
+hash = "23534d73ab2c38ef022b946f5ce33013453646f3ac0a2c99b7208b6c752d589b"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofuminced.json"
+hash = "2300b4252d145cbc1efaeebca9e9e2aeb363d65742817ad2a1b0cbcf2c003ada"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofumomen_from_kinu.json"
+hash = "56c2f674f12f3dd36b0ebdd8fa01f7865e7d29c7ce9b2ba7feeb5694d58fa824"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofunian_soy_chocolate.json"
+hash = "c26e9126e59a9af97a5f69145ad6ca0a81f6c7edc5d5f0fff58ce7d4ebe2872f"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofusomen.json"
+hash = "18e413ed50908faf103907e4f398ff7c73bdeba040660dbca9c2a484c9a406c5"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofusomenbowl_glass.json"
+hash = "e738caf53be5f5998052600d047d425d5996089b9e7c95516030659e37bcb4fc"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofutorch_kinu.json"
+hash = "856b59faf85fb85b386805386a5d3c1e7f2e1665f0354b68700552a43a7b7acd"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofutorch_momen.json"
+hash = "a6cf3af10d37102b155d3af92b589e242dc4b8a9a771299a15bbe93680b2bf9f"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofutrapdoor_kinu.json"
+hash = "e1eae47671d6fce5851cf226078224c7b5480f9ee7461e42f7e1b784060502cb"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tofutrapdoor_momen.json"
+hash = "5bfe2190943373f18253125b961537b4792cfca2ae1d21c0ee00f4ef534d0e8e"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/tttburger.json"
+hash = "41e5bac46a99593df37847053af6257cb241ddf7e724374f00a631df119c6a5a"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/yakionigiri_miso.json"
+hash = "502219ef0b3c02222e3bab02227dfadda8d66f752226e0128589764cbf1ea57e"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/yakionigiri_shoyu.json"
+hash = "370f9bbb38d13cd4ef4fd85b876d34969fd1dde39cb18e9d2d40dd4bb9306312"
+
+[[files]]
+file = "kubejs/data/tofucraft/recipes/yudofu.json"
+hash = "8ff5db42666d8e955738236a280d97cc57ab64cf39f110ec0c5cca29fb0a0d9f"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/baked_mochocho.json"
+hash = "0993241b15a26c75e8c107fdde8ee1e68a604f7249b5a740e60d23bbf5b87c19"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/butadon.json"
+hash = "33c6d89db77e3078f053e23fca450c4bd7a6fdfb08677aa8c7be61d9fbfac05e"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/cheese_gyudon.json"
+hash = "dcbb397d74a76c8ce004fceb465f83d8ad621f01b442777fad5bcbba8d6867f8"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/cheese_gyudon_with_onsen_egg.json"
+hash = "c43035a2028a40a0ccc0d159ad2732ed7538461b6f2d2d3e39fb10ded2888832"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/color_dango.json"
+hash = "2571b87f8568a5b7552fbda1d659c17e3e8a1c07787a04015d3ca9463daa9ece"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/egg_sushi.json"
+hash = "1bcd93efbbf8174352d3843dd6b628fab9d8612f332ff17b54364193bfd5ad45"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/gravel_sushi.json"
+hash = "1269831f79fa702649f8542a3f6534b3c7565c966d8a4a497033b160a6a55177"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/green_onion_and_raw_egg_gyudon.json"
+hash = "86c5d84249347b648f0c2fd29b2f7bb72fe98a621c22d153d1d19d112d35e7c7"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/green_tea.json"
+hash = "1333fbcd13c571b973951225bdd9b825c660e3545c6d2f6c40af130f2350cd88"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/gyudon.json"
+hash = "08be822380689506559edb324b5d370c13fea32438fc936e765ee8a500843a9a"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/inari.json"
+hash = "d5321014630838c77c2548fc87fb69f8e2540722c4ee4f35889b402739f80307"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/kitune_udon.json"
+hash = "c5af027c6e84060170b94cf025f1ce3a23fdfe6c8047875dfe055a9d908cf86a"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/kusa_dango.json"
+hash = "c5551a32d4c2aedc9797f220ec66ffce914033eb2f8dbe34174540befb5665c3"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/kusa_mochi.json"
+hash = "0498e419bc6dba79f687df07a778fcd1fe1c5ccca1ccaba12478678495b42b9a"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/matcha_yokan.json"
+hash = "a4c751e6b3dc7183536a18fbd4a83bee6ca2f82ff0e82a45fd1032887deaf05c"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/minced_tsuna_bowl.json"
+hash = "505ae7a08e732bf91b335217bd4470ca5f42736e8f9cc314e85076ad01e7b28d"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/miso_ramen.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/miso_soup.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/mitarashi_dango.json"
+hash = "18a258ba1d68f70c13ac995b994900f3e9359f1e38b15b54f461368faa138d26"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/mustard_leaf_and_cod_caviar__gyudon.json"
+hash = "165fa0fbb09f8bfcd1849bc0791fb155556a70cb2d584ad83632738f0a37f3ac"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/ohagi.json"
+hash = "88da434eeccc38a22201cac8fcae3a6c6968f5020938791a8edc68d70272a8c5"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/rice.json"
+hash = "bc89c6d7bf08489d55f3e3df180d2252b3f75a19f9bf54eb0ed5cb2d37b78b82"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/rice_from_campfire_cooking.json"
+hash = "d7096cbd2ec60ef444d72fcd0bbbb23def4c886b5330976ba08004a34b5613d0"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/rice_from_smoking.json"
+hash = "00e46b1aba0a23b503250e54e6e297155bfeefe70ff121867cd1d4a8078bab34"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/sakura_mochi.json"
+hash = "89709f6ded7189f836581f7007a2479125805ab026cdcf6710efd2090f3d0212"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/sakura_mochi_g.json"
+hash = "ee0fb5d4fda034963c27341bdcb0d8a1f6bb2e75a2c12860d337a2e527c9642a"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/sakura_yokan.json"
+hash = "5d0a2f94ebb2301bb3d2dc2e538e8a5832a82aed0528cb68ec15c923207508d1"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/sakura_yokan_g.json"
+hash = "2a6dde4f618218ba9c0db1d5e93934b2c448aed61075e2624c2e04b9b6d8f228"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/salmon_roe_sushi.json"
+hash = "9500442524718eff6cbd035ba5f54e845e96a49d903007be06c2ffb0df15c9ed"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/salmon_sushi.json"
+hash = "427447c0349530b0784d6d7592683e5ff428e6c5af3cebfa260f19e04bb5a537"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/salt_ramen.json"
+hash = "92731206ba0cc8826f1adf9a3cb58913027074f8b73989e539c64557aa8d9a55"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/sekihan.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/shrimp_sushi.json"
+hash = "0c0282a81db5cb4bc70912e3b6db59ab8a06648d684e8b477dc9caba7777a6a1"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/soy_source_ramen.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/squid_sushi.json"
+hash = "7a0d3a513dc3b02a1ad7625f708084fb8f79506d9ce2a2f084069118e70f6fe0"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/tkg.json"
+hash = "0441268318967bdae08750fc3d7eb93e8e68149aeac3ed5191229551fa7eb08d"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/tokkuri.json"
+hash = "9c2c59d882c8b640fb72bbffedbdbfc50748f62166545b32d4fe8439de2f3f0b"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/tonkotsu_ramen.json"
+hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/tsuna_sushi.json"
+hash = "53d15635c57f9c5336aaef1c7092b43525efac76f39a8da42c234cddcb84face"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/yakitori.json"
+hash = "1e493789195ccd5f7eff3e6977cbcdb3b8dd29a0f42a45ec3dcbb4d994836dc4"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/yakitori2.json"
+hash = "2bf0f2d3da926b97d09194f183fde96a42d771f32360a5c9523d0bcc7ec6e78d"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/yokan.json"
+hash = "6bda6cea30edc04cc535a4819b661ee32b3d86e05c0f44c20fdce2cc048599c4"
+
+[[files]]
 file = "kubejs/server_scripts/chain_anchor.js"
 hash = "8357efd2ae281166c81fad204cd3078fc6b7729799a194284d46dc0db8c8dc12"
 
 [[files]]
 file = "kubejs/server_scripts/example.js"
 hash = "a19b7c81a150bd965b153ded9c45ee7649eaad9e10d0a5ec1d662e7b15ceadb2"
+
+[[files]]
+file = "kubejs/server_scripts/food_tags.js"
+hash = "d488700d52152e0f48d9c195747a6e81d347757aec4e7f176df009142ea659a4"
 
 [[files]]
 file = "kubejs/server_scripts/nether_mobs_list.js"
@@ -1363,6 +4167,10 @@ hash = "1411a6c49eb72b12d9eff3da59b87b5eacc3498bdd2e8d68c665290f82e7cb53"
 [[files]]
 file = "kubejs/startup_scripts/example.js"
 hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
+
+[[files]]
+file = "kubejs/startup_scripts/food_values.js"
+hash = "662dada853a72595ed278c6d4b5a8b09d571365c081c32aa70343d4a06deaa19"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"

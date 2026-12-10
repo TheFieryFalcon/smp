@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "dcs_climate:food/sashimi_salmon",
+  "urushi:salmon_sashimi",
+  "sweetmagic:salmon_sashimi"
+ ]
+}

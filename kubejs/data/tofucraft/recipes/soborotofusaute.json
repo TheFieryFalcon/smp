@@ -6,7 +6,7 @@
    "item": "tofucraft:tofuminced"
   },
   {
-   "item": "minecraft:cooked_porkchop"
+   "tag": "forge:foods/cooked_pork"
   },
   {
    "item": "minecraft:carrot"

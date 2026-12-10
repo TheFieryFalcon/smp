@@ -2,15 +2,24 @@
  "type": "dcs_climate:device_recipe",
  "group": "cooking",
  "result": {
-  "item": "reagenica:ikura",
+  "item": "minecraft:rabbit_stew",
   "count": 1
  },
  "ingredients": [
   {
-   "item": "reagenica:fillet_knife"
+   "item": "minecraft:rabbit"
   },
   {
-   "item": "minecraft:salmon"
+   "tag": "forge:crops/potato"
+  },
+  {
+   "tag": "forge:crops/carrot"
+  },
+  {
+   "item": "minecraft:red_mushroom"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
   }
  ],
  "heat": [

@@ -1,34 +1,20 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "urushi:yakitori",
-  "count": 1
- },
+ "type": "sweetmagic:frypan_craft",
  "ingredients": [
   {
    "tag": "forge:crops/greenonion"
   },
   {
-   "item": "minecraft:cooked_chicken"
+   "item": "minecraft:chicken"
   },
   {
    "tag": "forge:rods/wooden"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "result": [
+  {
+   "item": "urushi:yakitori",
+   "count": 1
+  }
  ]
 }

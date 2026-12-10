@@ -1,10 +1,5 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/muesli",
-  "count": 1
- },
+ "type": "create:mixing",
  "ingredients": [
   {
    "tag": "forge:ingredients/milks"
@@ -19,19 +14,10 @@
    "tag": "forge:crops/fruits"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "dcs_climate:food/muesli",
+   "count": 1
+  }
  ]
 }

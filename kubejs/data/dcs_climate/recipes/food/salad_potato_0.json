@@ -1,10 +1,5 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/salad_potato",
-  "count": 1
- },
+ "type": "create:mixing",
  "ingredients": [
   {
    "tag": "forge:crops/green_leafs"
@@ -16,19 +11,10 @@
    "tag": "forge:foods/cooked_potato"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "dcs_climate:food/salad_potato",
+   "count": 1
+  }
  ]
 }

@@ -1,43 +1,19 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:raisin_bread",
-  "count": 2
- },
+ "type": "sweetmagic:oven_craft",
  "ingredients": [
   {
-   "item": "reagenica:grape"
+   "item": "reagenica:grape",
+   "count": 3
   },
   {
-   "item": "reagenica:grape"
-  },
-  {
-   "item": "reagenica:grape"
-  },
-  {
-   "item": "minecraft:wheat"
-  },
-  {
-   "item": "minecraft:wheat"
-  },
-  {
-   "item": "minecraft:wheat"
+   "item": "minecraft:wheat",
+   "count": 3
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "result": [
+  {
+   "item": "reagenica:raisin_bread",
+   "count": 2
+  }
  ]
 }

@@ -23,8 +23,8 @@
   }
  ],
  "heat": [
-  "COOL",
-  "NORMAL"
+  "BOIL",
+  "OVEN"
  ],
  "hum": [
   "DRY",

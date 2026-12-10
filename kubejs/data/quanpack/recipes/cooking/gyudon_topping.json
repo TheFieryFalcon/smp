@@ -1,0 +1,43 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "quanpack:gyudon_topping",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/raw_beef"
+  },
+  {
+   "tag": "forge:crops/onions"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "tag": "forge:sake"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

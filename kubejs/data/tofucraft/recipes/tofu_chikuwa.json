@@ -6,7 +6,7 @@
    "tag": "forge:tofu"
   },
   {
-   "item": "minecraft:cooked_cod"
+   "tag": "forge:foods/cooked_fishes"
   }
  ],
  "result": {

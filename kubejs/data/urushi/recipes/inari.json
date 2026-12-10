@@ -1,10 +1,6 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "urushi:inari",
-  "count": 1
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "item": "urushi:abura_age"
@@ -13,19 +9,8 @@
    "item": "urushi:syari"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "urushi:inari",
+  "count": 1
+ }
 }

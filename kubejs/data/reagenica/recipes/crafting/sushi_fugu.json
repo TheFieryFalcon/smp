@@ -1,31 +1,16 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:sushi_fugu",
-  "count": 4
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "item": "reagenica:sumeshi"
   },
   {
-   "item": "reagenica:fugusashi"
+   "tag": "quanpack:sashimi/fugu"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "reagenica:sushi_fugu",
+  "count": 4
+ }
 }

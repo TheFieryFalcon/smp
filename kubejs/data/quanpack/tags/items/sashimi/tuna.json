@@ -1,0 +1,7 @@
+{
+ "replace": false,
+ "values": [
+  "dcs_climate:food/sashimi_tuna",
+  "urushi:tsuna_sashimi"
+ ]
+}

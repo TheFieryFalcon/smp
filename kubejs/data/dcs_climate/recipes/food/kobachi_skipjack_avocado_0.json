@@ -1,13 +1,8 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/kobachi_skipjack_avocado",
-  "count": 3
- },
+ "type": "create:mixing",
  "ingredients": [
   {
-   "tag": "forge:ingredients/skipjack"
+   "tag": "quanpack:sashimi/blue"
   },
   {
    "tag": "forge:crops/avocado"
@@ -25,19 +20,10 @@
    "tag": "forge:crops/lemon"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "dcs_climate:food/kobachi_skipjack_avocado",
+   "count": 3
+  }
  ]
 }

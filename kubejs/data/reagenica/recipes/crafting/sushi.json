@@ -1,31 +1,16 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:sushi",
-  "count": 4
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "item": "reagenica:sumeshi"
   },
   {
-   "item": "minecraft:cod"
+   "tag": "quanpack:sashimi/white"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "reagenica:sushi",
+  "count": 4
+ }
 }

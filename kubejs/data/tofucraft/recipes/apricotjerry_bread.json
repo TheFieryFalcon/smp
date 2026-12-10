@@ -1,10 +1,5 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "tofucraft:apricotjerry_bread",
-  "count": 1
- },
+ "type": "sweetmagic:oven_craft",
  "ingredients": [
   {
    "item": "tofucraft:apricotjerry_bottle"
@@ -13,19 +8,10 @@
    "tag": "forge:foods/bread"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "result": [
+  {
+   "item": "tofucraft:apricotjerry_bread",
+   "count": 1
+  }
  ]
 }

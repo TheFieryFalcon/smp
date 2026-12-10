@@ -1,6 +1,10 @@
 {
- "type": "minecraft:crafting_shapeless",
- "category": "misc",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:nikujaga",
+  "count": 1
+ },
  "ingredients": [
   {
    "tag": "forge:soysauce"
@@ -9,22 +13,31 @@
    "item": "tofucraft:bottle_dashi"
   },
   {
-   "item": "minecraft:sugar"
+   "tag": "forge:ingredients/sugars"
   },
   {
-   "item": "minecraft:potato"
+   "tag": "forge:crops/potato"
   },
   {
-   "item": "minecraft:carrot"
+   "tag": "forge:crops/carrot"
   },
   {
-   "item": "minecraft:cooked_beef"
-  },
-  {
-   "item": "minecraft:bowl"
+   "tag": "forge:ingredients/raw_beef"
   }
  ],
- "result": {
-  "item": "tofucraft:nikujaga"
- }
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

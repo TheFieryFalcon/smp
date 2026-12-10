@@ -1,10 +1,5 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/soup_tarator",
-  "count": 3
- },
+ "type": "create:mixing",
  "ingredients": [
   {
    "tag": "forge:ingredients/yogult"
@@ -25,19 +20,10 @@
    "tag": "forge:ingredients/plant_oil"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "dcs_climate:food/soup_tarator",
+   "count": 3
+  }
  ]
 }

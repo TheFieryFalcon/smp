@@ -1,31 +1,16 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "urushi:tsuna_sushi",
-  "count": 1
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
-   "item": "urushi:tsuna_sashimi"
+   "tag": "quanpack:sashimi/tuna"
   },
   {
    "item": "urushi:syari"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "urushi:tsuna_sushi",
+  "count": 1
+ }
 }

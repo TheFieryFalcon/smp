@@ -1,0 +1,40 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "minecraft:rabbit_stew",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:rabbit"
+  },
+  {
+   "tag": "forge:crops/potato"
+  },
+  {
+   "tag": "forge:crops/carrot"
+  },
+  {
+   "item": "minecraft:brown_mushroom"
+  },
+  {
+   "tag": "forge:ingredients/basesoup"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

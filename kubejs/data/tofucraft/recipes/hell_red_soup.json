@@ -1,0 +1,36 @@
+{
+ "type": "tofucraft:tofu_pot_shapeless",
+ "category": "meal",
+ "cook_time": 400,
+ "exp": 0.6,
+ "fluid": [],
+ "ingredients": [
+  {
+   "item": "tofucraft:tofuhell"
+  },
+  {
+   "item": "minecraft:cod"
+  },
+  {
+   "item": "minecraft:carrot"
+  },
+  {
+   "item": "minecraft:beetroot"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "item": "tofucraft:doubanjiang"
+  },
+  {
+   "item": "tofucraft:chili"
+  },
+  {
+   "item": "tofucraft:chili"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:hell_red_soup"
+ }
+}

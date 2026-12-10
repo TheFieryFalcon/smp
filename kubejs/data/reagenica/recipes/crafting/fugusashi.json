@@ -1,31 +1,8 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:fugusashi",
-  "count": 1
- },
- "ingredients": [
+ "type": "minecraft:crafting_shapeless",
+ "conditions": [
   {
-   "item": "reagenica:fillet_knife"
-  },
-  {
-   "item": "minecraft:pufferfish"
+   "type": "forge:false"
   }
- ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
  ]
 }

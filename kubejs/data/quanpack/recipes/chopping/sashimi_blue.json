@@ -1,0 +1,11 @@
+{
+ "type": "horsepowered:chopping",
+ "ingredient": {
+  "tag": "forge:ingredients/blue_fishes"
+ },
+ "result": {
+  "item": "dcs_climate:food/sashimi_blue",
+  "count": 2
+ },
+ "time": 4
+}

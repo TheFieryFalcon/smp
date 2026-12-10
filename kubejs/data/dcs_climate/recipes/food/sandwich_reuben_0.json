@@ -1,10 +1,6 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/sandwich_reuben",
-  "count": 3
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "tag": "forge:foods/bread"
@@ -19,19 +15,8 @@
    "tag": "forge:foods/cooked_beef"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "dcs_climate:food/sandwich_reuben",
+  "count": 3
+ }
 }

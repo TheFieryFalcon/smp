@@ -1,0 +1,11 @@
+{
+ "type": "horsepowered:chopping",
+ "ingredient": {
+  "tag": "forge:ingredients/squid"
+ },
+ "result": {
+  "item": "dcs_climate:food/sashimi_squid",
+  "count": 2
+ },
+ "time": 4
+}

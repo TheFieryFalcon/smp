@@ -1,10 +1,5 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "urushi:yokan",
-  "count": 1
- },
+ "type": "sweetmagic:freezer_craft",
  "ingredients": [
   {
    "item": "urushi:kanten_powder"
@@ -13,25 +8,14 @@
    "item": "minecraft:sugar"
   },
   {
-   "tag": "forge:crops/adzuki"
-  },
-  {
-   "tag": "forge:crops/adzuki"
+   "tag": "forge:crops/adzuki",
+   "count": 2
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "result": [
+  {
+   "item": "urushi:yokan",
+   "count": 1
+  }
  ]
 }

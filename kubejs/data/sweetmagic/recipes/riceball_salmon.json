@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:cook/rice"
+  },
+  {
+   "tag": "forge:cook/rice"
+  },
+  {
+   "tag": "forge:dry_seaweed"
+  },
+  {
+   "item": "reagenica:salmon_flake"
+  }
+ ],
+ "result": {
+  "item": "sweetmagic:riceball_salmon",
+  "count": 4
+ }
+}

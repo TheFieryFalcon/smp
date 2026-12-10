@@ -1,16 +1,11 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:salmon_marinade",
-  "count": 2
- },
+ "type": "create:mixing",
  "ingredients": [
   {
    "item": "reagenica:fruit_vinegar"
   },
   {
-   "item": "minecraft:salmon"
+   "tag": "quanpack:sashimi/salmon"
   },
   {
    "tag": "reagenica:onions"
@@ -22,19 +17,10 @@
    "item": "minecraft:bowl"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "reagenica:salmon_marinade",
+   "count": 2
+  }
  ]
 }

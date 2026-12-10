@@ -1,0 +1,11 @@
+{
+ "type": "horsepowered:chopping",
+ "ingredient": {
+  "item": "urushi:tsuna"
+ },
+ "result": {
+  "item": "urushi:tsuna_sashimi",
+  "count": 8
+ },
+ "time": 4
+}

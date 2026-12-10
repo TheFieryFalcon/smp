@@ -2,15 +2,24 @@
  "type": "dcs_climate:device_recipe",
  "group": "cooking",
  "result": {
-  "item": "reagenica:tarako",
+  "item": "quanpack:butadon_topping",
   "count": 1
  },
  "ingredients": [
   {
-   "item": "reagenica:fillet_knife"
+   "tag": "forge:ingredients/raw_pork"
   },
   {
-   "item": "minecraft:cod"
+   "tag": "forge:soysauce"
+  },
+  {
+   "tag": "forge:sake"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "tag": "forge:crops/ginger"
   }
  ],
  "heat": [

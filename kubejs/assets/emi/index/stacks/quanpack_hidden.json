@@ -23,6 +23,7 @@
     "item:sweetmagic:coffee",
     "item:sweetmagic:corn_soup",
     "item:sweetmagic:fried_shrimp",
+    "item:sweetmagic:fugu_sashimi",
     "item:sweetmagic:ketchup",
     "item:sweetmagic:lemonade",
     "item:sweetmagic:mayonnaise",
@@ -33,6 +34,7 @@
     "item:sweetmagic:peach_tart",
     "item:sweetmagic:sake",
     "item:sweetmagic:salad_green",
+    "item:sweetmagic:salmon_sashimi",
     "item:sweetmagic:salt",
     "item:sweetmagic:soy_milk",
     "item:sweetmagic:soy_sauce",
@@ -42,8 +44,10 @@
     "item:urushi:green_tea",
     "item:urushi:miso_ramen",
     "item:urushi:miso_soup",
+    "item:urushi:salmon_sashimi",
     "item:urushi:sekihan",
     "item:urushi:soy_source_ramen",
+    "item:urushi:squid_sashimi",
     "item:urushi:tonkotsu_ramen"
   ]
 }

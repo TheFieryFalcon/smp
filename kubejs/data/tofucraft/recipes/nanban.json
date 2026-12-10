@@ -6,7 +6,7 @@
  "fluid": [],
  "ingredients": [
   {
-   "item": "minecraft:cooked_chicken"
+   "item": "minecraft:chicken"
   },
   {
    "tag": "forge:eggs"

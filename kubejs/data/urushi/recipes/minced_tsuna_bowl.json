@@ -1,13 +1,9 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "urushi:minced_tuna_bowl",
-  "count": 1
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
-   "item": "urushi:tsuna_sashimi"
+   "tag": "quanpack:sashimi/tuna"
   },
   {
    "item": "urushi:green_onion_crop"
@@ -16,19 +12,8 @@
    "item": "urushi:rice"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "urushi:minced_tuna_bowl",
+  "count": 1
+ }
 }

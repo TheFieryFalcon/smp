@@ -7,7 +7,7 @@
  },
  "ingredients": [
   {
-   "item": "minecraft:cooked_porkchop"
+   "tag": "forge:ingredients/raw_pork"
   },
   {
    "item": "minecraft:egg"

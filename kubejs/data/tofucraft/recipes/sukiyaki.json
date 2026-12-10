@@ -13,7 +13,7 @@
    "item": "tofucraft:tofugrilled"
   },
   {
-   "item": "minecraft:cooked_beef"
+   "tag": "forge:ingredients/raw_beef"
   },
   {
    "item": "minecraft:bowl"

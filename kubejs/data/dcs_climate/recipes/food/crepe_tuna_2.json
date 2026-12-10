@@ -1,10 +1,5 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/crepe_tuna",
-  "count": 1
- },
+ "type": "sweetmagic:frypan_craft",
  "ingredients": [
   {
    "item": "dcs_climate:food/crepe_baked"
@@ -22,19 +17,10 @@
    "tag": "forge:ingredients/mayonnaise"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "result": [
+  {
+   "item": "dcs_climate:food/crepe_tuna",
+   "count": 1
+  }
  ]
 }

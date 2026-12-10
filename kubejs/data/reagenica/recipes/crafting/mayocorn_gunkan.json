@@ -1,10 +1,6 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:mayocorn_gunkan",
-  "count": 4
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "item": "reagenica:sumeshi"
@@ -19,19 +15,8 @@
    "item": "reagenica:nori"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "reagenica:mayocorn_gunkan",
+  "count": 4
+ }
 }

@@ -1,10 +1,6 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/taco_fish",
-  "count": 1
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "item": "dcs_climate:food/bread_tortilla_baked"
@@ -22,19 +18,8 @@
    "tag": "forge:ingredients/mayonnaise"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "dcs_climate:food/taco_fish",
+  "count": 1
+ }
 }

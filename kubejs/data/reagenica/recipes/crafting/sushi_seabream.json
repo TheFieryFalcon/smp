@@ -1,31 +1,16 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:sushi_seabream",
-  "count": 4
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "item": "reagenica:sumeshi"
   },
   {
-   "item": "minecraft:tropical_fish"
+   "tag": "forge:ingredients/seabream"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "reagenica:sushi_seabream",
+  "count": 4
+ }
 }

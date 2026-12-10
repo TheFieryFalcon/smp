@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "item": "reagenica:salmon_flake"
+  },
+  {
+   "tag": "forge:crops/avocado"
+  }
+ ],
+ "result": {
+  "count": 3,
+  "item": "dcs_climate:food/sandwich_salmon"
+ }
+}

@@ -1,16 +1,12 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:onigiri_tunamayo",
-  "count": 2
- },
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
  "ingredients": [
   {
    "item": "reagenica:gohan"
   },
   {
-   "item": "minecraft:cooked_cod"
+   "tag": "forge:foods/cooked_fishes"
   },
   {
    "tag": "forge:mayonnaise"
@@ -19,19 +15,8 @@
    "item": "reagenica:nori"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
- ]
+ "result": {
+  "item": "reagenica:onigiri_tunamayo",
+  "count": 2
+ }
 }

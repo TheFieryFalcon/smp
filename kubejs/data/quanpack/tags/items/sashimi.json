@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "values": [
+  "#quanpack:sashimi/white",
+  "#quanpack:sashimi/blue",
+  "#quanpack:sashimi/salmon",
+  "#quanpack:sashimi/tuna",
+  "#quanpack:sashimi/squid",
+  "#quanpack:sashimi/fugu"
+ ]
+}

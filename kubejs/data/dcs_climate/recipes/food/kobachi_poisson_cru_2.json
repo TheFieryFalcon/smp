@@ -1,13 +1,8 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/kobachi_poisson_cru",
-  "count": 3
- },
+ "type": "create:mixing",
  "ingredients": [
   {
-   "tag": "forge:ingredients/raw_fishes_edible"
+   "tag": "quanpack:sashimi"
   },
   {
    "tag": "forge:crops/coconut"
@@ -22,19 +17,10 @@
    "tag": "forge:crops/lemon"
   }
  ],
- "heat": [
-  "COOL",
-  "NORMAL"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "dcs_climate:food/kobachi_poisson_cru",
+   "count": 3
+  }
  ]
 }

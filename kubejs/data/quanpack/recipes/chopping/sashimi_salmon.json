@@ -1,0 +1,11 @@
+{
+ "type": "horsepowered:chopping",
+ "ingredient": {
+  "tag": "forge:ingredients/raw_salmon"
+ },
+ "result": {
+  "item": "dcs_climate:food/sashimi_salmon",
+  "count": 2
+ },
+ "time": 4
+}

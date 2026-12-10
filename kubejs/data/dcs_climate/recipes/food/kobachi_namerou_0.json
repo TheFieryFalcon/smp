@@ -1,13 +1,8 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "dcs_climate:food/kobachi_namerou",
-  "count": 3
- },
+ "type": "create:mixing",
  "ingredients": [
   {
-   "tag": "forge:ingredients/blue_fishes"
+   "tag": "quanpack:sashimi/blue"
   },
   {
    "tag": "forge:crops/leeks"
@@ -19,19 +14,10 @@
    "tag": "forge:ingredients/miso"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "dcs_climate:food/kobachi_namerou",
+   "count": 3
+  }
  ]
 }

@@ -1,15 +1,31 @@
 {
- "type": "minecraft:crafting_shapeless",
- "ingredients": [
-  {
-   "tag": "forge:salt"
-  },
-  {
-   "item": "minecraft:cooked_salmon"
-  }
- ],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
  "result": {
   "item": "reagenica:salmon_flake",
   "count": 4
- }
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/raw_salmon"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

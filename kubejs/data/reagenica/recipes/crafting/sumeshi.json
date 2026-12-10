@@ -1,10 +1,5 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:sumeshi",
-  "count": 1
- },
+ "type": "create:mixing",
  "ingredients": [
   {
    "item": "reagenica:rice_vinegar"
@@ -16,19 +11,10 @@
    "item": "reagenica:gohan"
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "results": [
+  {
+   "item": "reagenica:sumeshi",
+   "count": 1
+  }
  ]
 }

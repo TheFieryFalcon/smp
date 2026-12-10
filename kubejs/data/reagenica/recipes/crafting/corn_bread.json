@@ -1,43 +1,19 @@
 {
- "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "reagenica:corn_bread",
-  "count": 2
- },
+ "type": "sweetmagic:oven_craft",
  "ingredients": [
   {
-   "tag": "forge:crops/corn"
+   "tag": "forge:crops/corn",
+   "count": 3
   },
   {
-   "tag": "forge:crops/corn"
-  },
-  {
-   "tag": "forge:crops/corn"
-  },
-  {
-   "item": "minecraft:wheat"
-  },
-  {
-   "item": "minecraft:wheat"
-  },
-  {
-   "item": "minecraft:wheat"
+   "item": "minecraft:wheat",
+   "count": 3
   }
  ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
+ "result": [
+  {
+   "item": "reagenica:corn_bread",
+   "count": 2
+  }
  ]
 }

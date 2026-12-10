@@ -4302,7 +4302,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "662dada853a72595ed278c6d4b5a8b09d571365c081c32aa70343d4a06deaa19"
+hash = "69f13c5c66db35601bbc2838945955ce2ff80f98efd116b626312e4afd3bda4b"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"
@@ -4311,6 +4311,10 @@ hash = "64b2c616ba98fdbef426da2621863c5bb4826b9c60d0826233927e33f4cae6e4"
 [[files]]
 file = "kubejs/startup_scripts/quanpack_items.js"
 hash = "8627b7b33beca54c54a587070f8077e80433dddc144211682f896bc3e4022f79"
+
+[[files]]
+file = "kubejs/startup_scripts/rabbit_stew.js"
+hash = "8aa88c5c0d223d84221b9f0e4a203a4375a1b93467b289eca243396348ff795c"
 
 [[files]]
 file = "mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar"

@@ -4,10 +4,6 @@
 // Fossils cooked meats: strength grows with the creature's adult health (13 smallest .. 39 giants), saturation 0.8.
 // Effects (e.g. golden apple) are kept: the builder starts from the item's existing food properties.
 const FOOD_VALUES = {
- "minecraft:rabbit_stew": [
-  7,
-  0.55
- ],
  "minecraft:cooked_beef": [
   5,
   0.9

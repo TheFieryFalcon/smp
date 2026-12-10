@@ -1,0 +1,46 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "frying",
+ "result": {
+  "item": "urushi:karaage",
+  "count": 1
+ },
+ "result_fluid": {
+  "fluid": "dcs_climate:used_plant_oil",
+  "amount": 200
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/raw_chicken"
+  },
+  {
+   "tag": "forge:ingredients/soysauce"
+  },
+  {
+   "tag": "forge:crops/ginger"
+  },
+  {
+   "tag": "forge:ingredients/starch"
+  }
+ ],
+ "input_fluids": [
+  "forge:plant_oil"
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN",
+  "KILN"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

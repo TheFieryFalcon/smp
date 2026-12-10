@@ -1006,7 +1006,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/emi/index/stacks/quanpack_hidden.json"
-hash = "9445c584f6ec091175bd3a5f229db390b0feba50c0397c12005767a56b51228c"
+hash = "ff3de7c1b54319836ee739fd605d3c49fed92d5ef6f05e7a480c04acd2d88676"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/filters/quanpack_hidden_categories.json"
@@ -1491,6 +1491,10 @@ hash = "8c84a6e9abf7b8f4d08defff44335ef56ef9ac3eccf28abbeb7b65b2ea56ebd8"
 [[files]]
 file = "kubejs/data/forge/tags/items/raw_materials/lead.json"
 hash = "249e80547ba3b58997220153e643a75144235bfa6bcfbce83fd468ea0b4c8c27"
+
+[[files]]
+file = "kubejs/data/forge/tags/items/raw_shrimp.json"
+hash = "3f1b8561b2359c74403e95ccf4304614153fbe46f86ebc1605648d2b320e3ce7"
 
 [[files]]
 file = "kubejs/data/forge/tags/items/storage_blocks/lead.json"
@@ -4165,6 +4169,10 @@ file = "kubejs/data/tofucraft/recipes/yudofu.json"
 hash = "8ff5db42666d8e955738236a280d97cc57ab64cf39f110ec0c5cca29fb0a0d9f"
 
 [[files]]
+file = "kubejs/data/urushi/recipes/abura_age_from_frying.json"
+hash = "a922bcc0b577b168078008318e6a25aff4d02e3878519a2a2e3ccb6d27baed2a"
+
+[[files]]
 file = "kubejs/data/urushi/recipes/baked_mochocho.json"
 hash = "24c51289f3e3d7a02ca0edd46c86288ae24978f9d8eaef3d1df4e25b0c3a9389"
 
@@ -4189,6 +4197,10 @@ file = "kubejs/data/urushi/recipes/egg_sushi.json"
 hash = "80af9a1d89728eb069db225296407acb6ec02dab6ae2b9b1c8fa3d32503b4cfa"
 
 [[files]]
+file = "kubejs/data/urushi/recipes/fried_shrimp_from_frying.json"
+hash = "85bedaee6098ec2bf51dd5a986a8141c828f0609f7a6b94601c2070d2fafb66e"
+
+[[files]]
 file = "kubejs/data/urushi/recipes/gravel_sushi.json"
 hash = "8436cc8780a9c2f2a9b5b3d6a110140ae9c03e062f2afd0254ce6484fa255846"
 
@@ -4207,6 +4219,10 @@ hash = "eb350d57d991d5edc1a55ced680b1809ca93ffdff96af4e4bc48cc857c9a3b8e"
 [[files]]
 file = "kubejs/data/urushi/recipes/inari.json"
 hash = "b0010cada691c66bcb229b56995ab200f3eda7ec77f38b47da3203424daee5f0"
+
+[[files]]
+file = "kubejs/data/urushi/recipes/karaage_from_frying.json"
+hash = "5e13e2a37b6163fb2bb491b0b0cf3a9dd0be01c9b8f0bb4337188947d12e2ed2"
 
 [[files]]
 file = "kubejs/data/urushi/recipes/kitune_udon.json"
@@ -4358,7 +4374,7 @@ hash = "4c5eb48f12d4304af26ee5eba83972400ef26e4d5f7df8d2eb0e278a622f7418"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "e9163905ab31d79ef5349be18ef140d6a539ab94ea0a4b6b6f9dda86b6bdd52d"
+hash = "847d8415526674daa806663b22cd8ddbe4153ec3304f75741dcad6163f9cd130"
 
 [[files]]
 file = "kubejs/server_scripts/rice_tags.js"

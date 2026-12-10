@@ -48,6 +48,9 @@
     "item:urushi:sekihan",
     "item:urushi:soy_source_ramen",
     "item:urushi:squid_sashimi",
-    "item:urushi:tonkotsu_ramen"
+    "item:urushi:tonkotsu_ramen",
+    "item:urushi:vegetable_oil",
+    "item:urushi:oil_extractor",
+    "item:urushi:fryer"
   ]
 }

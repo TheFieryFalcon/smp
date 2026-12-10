@@ -4800,11 +4800,6 @@ hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
 metafile = true
 
 [[files]]
-file = "mods/shimmer.pw.toml"
-hash = "b7c40362da7523ea01f38a15d0974c19ad6332142ffe39196b84c5512a9e6484"
-metafile = true
-
-[[files]]
 file = "mods/skyplaceholder-1.1.1.jar"
 hash = "ff23ef75f7629fa25813ae884d35b1d4ae62a34b79f96d783f6d9ff9564728f7"
 

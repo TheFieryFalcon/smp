@@ -26,12 +26,13 @@ ItemEvents.modification(event => {
 
 ForgeEvents.onEvent('net.minecraftforge.event.TagsUpdatedEvent', event => {
   try {
-    const def = Item.of(MRE).item.getWrappedItem().definition
-    def.food.hungerAmount = MRE_FOOD[0]
-    def.food.saturationAmount = MRE_FOOD[1]
-    const list = def.general.materialLists.get(0)
-    list.clear()
-    MRE_MATERIALS.forEach(m => list.add(m))
+    let mreDef = Item.of(MRE).item.getWrappedItem().definition
+    mreDef.food.hungerAmount = MRE_FOOD[0]
+    mreDef.food.saturationAmount = MRE_FOOD[1]
+    let mreMaterials = mreDef.general.materialLists.get(0)
+    mreMaterials.clear()
+    MRE_MATERIALS.forEach(m => mreMaterials.add(m))
+    console.info('iv_food.js: MRE set to ' + mreDef.food.hungerAmount + '/' + mreDef.food.saturationAmount + ', materials ' + mreMaterials)
   } catch (e) {
     console.warn('iv_food.js definition: ' + e)
   }

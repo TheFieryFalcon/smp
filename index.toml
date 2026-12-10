@@ -4350,7 +4350,7 @@ hash = "69f13c5c66db35601bbc2838945955ce2ff80f98efd116b626312e4afd3bda4b"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"
-hash = "3de7d8416c5862030ecbd9cc0999367172ea7d4ef08b224002383f0da835e85c"
+hash = "5f191cf384f46cb12eb1a406d9fc32ce174b0dc6e8a7e3d0d2948a3a74f8b50e"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"

@@ -2617,6 +2617,18 @@ file = "kubejs/data/quanpack/recipes/reagenica_bridge/synthetic_cryolite.json"
 hash = "12e88c33339e480d43e9903f62e9740bae14509aa2ddf6b6cea2379fe035500c"
 
 [[files]]
+file = "kubejs/data/quanpack/recipes/reagenimart/cannabis_seeds.json"
+hash = "f74081c22ac0b828edffaf3bc9c2bd7d2f8a40e83b3a33a6993fa5bbca3e4a73"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/reagenimart/coca_seeds.json"
+hash = "29634a8c95a9f947cc50ce78f24983d27e5074e84398181abd4da91d00abba25"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/reagenimart/tobacco_seeds.json"
+hash = "81aa86119be95468b4d77db2e15fd7ebca1e6876868a229d4cde3e5ccc7b662f"
+
+[[files]]
 file = "kubejs/data/quanpack/tags/items/mre/breakfast.json"
 hash = "ec96a4ee1c9e0d368ff62684d71f4f99b3d46914a5c4ab4f592fc0b5aa18f9b6"
 
@@ -4355,6 +4367,10 @@ hash = "5f191cf384f46cb12eb1a406d9fc32ce174b0dc6e8a7e3d0d2948a3a74f8b50e"
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"
 hash = "64b2c616ba98fdbef426da2621863c5bb4826b9c60d0826233927e33f4cae6e4"
+
+[[files]]
+file = "kubejs/startup_scripts/opium_seeds.js"
+hash = "b5e34ba8e2907f574992e3964aaf4e7a4587afe07b66f2500c2d4c8fcd0a434b"
 
 [[files]]
 file = "kubejs/startup_scripts/quanpack_items.js"

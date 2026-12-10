@@ -1,0 +1,25 @@
+{
+ "type": "dcs_climate:climate_smelting",
+ "group": "climate_smelting",
+ "result": {
+  "item": "fossil:cooked_tiktaalik"
+ },
+ "ingredient": {
+  "item": "fossil:meat_tiktaalik"
+ },
+ "frequency": 120,
+ "heat": [
+  "KILN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "type": "dcs_climate:climate_smelting",
+ "group": "climate_smelting",
+ "result": {
+  "item": "fossil:cooked_ornitholestes"
+ },
+ "ingredient": {
+  "item": "fossil:meat_ornitholestes"
+ },
+ "frequency": 120,
+ "heat": [
+  "OVEN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

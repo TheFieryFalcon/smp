@@ -1,0 +1,25 @@
+{
+ "type": "dcs_climate:climate_smelting",
+ "group": "climate_smelting",
+ "result": {
+  "item": "fossil:cooked_mammoth"
+ },
+ "ingredient": {
+  "item": "fossil:meat_mammoth"
+ },
+ "frequency": 120,
+ "heat": [
+  "UHT"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

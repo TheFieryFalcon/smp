@@ -5722,6 +5722,10 @@ hash = "ebe19b10a0dc5fcee5d5987ee57363fa3c013ea87c8dea21f8fc223021bb3a96"
 metafile = true
 
 [[files]]
+file = "mods/dishquality-1.0.0.jar"
+hash = "32978fc821cdaf43d69991003a8cc4edb7562c188bd05b473f0d521a106630d9"
+
+[[files]]
 file = "mods/dungeon-and-taverns.pw.toml"
 hash = "a1a8bc2e5625917e45cdf2360dfaeff24447b261579e8220d1e4748852c30e48"
 metafile = true

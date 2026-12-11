@@ -371,6 +371,7 @@ ServerEvents.tags('item', event => {
     FOOD_UNIFY_HIDDEN.forEach(id => event.removeAllTagsFrom(id))
     // Fossils dinosaur eggs are not cooking eggs (and Sweet Magic's Egg Bag draws from forge:eggs); Fossils' own
     // egg cooking uses fossil:cookable_eggs, which keeps them.
+    event.remove('forge:eggs', '#fossil:dino_eggs')   // Fossils adds them as a nested tag, so remove the tag reference
     event.remove('forge:eggs', /^fossil:egg_item_/)
     // HaC's Plant Oil Pack is industrial oil (cotton, kukui, soap); food uses Reagenica Cooking Oil
     event.remove('forge:oil', 'dcs_climate:food/pack_plant_oil')

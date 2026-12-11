@@ -6606,7 +6606,7 @@ hash = "07bfb090b55a0bf0bfa85b070f2675557c8b45c6c2e209b474d881dac994829c"
 
 [[files]]
 file = "kubejs/server_scripts/food_unify.js"
-hash = "3d055d9a81ffb424af4b81dc221e24369b230c526b1888fd962f8ddd78a34671"
+hash = "7f6675cf563e6cc6579242efec278bd82bb12759347bc71c4842bda9e9077c72"
 
 [[files]]
 file = "kubejs/server_scripts/nether_mobs_list.js"

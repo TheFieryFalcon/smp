@@ -126,6 +126,10 @@
    "required": false
   },
   {
+   "id": "dcs_climate:food/udon_kitsune",
+   "required": false
+  },
+  {
    "id": "dcs_climate:food/udon_tenpura",
    "required": false
   },

@@ -146,7 +146,7 @@ hash = "dfff3ff00997fd6a60a32e3d83344c9ff6a8b2e8454bb58ac6c644ec8e813efe"
 
 [[files]]
 file = "config/dishquality-levels.json"
-hash = "5e84dd7133760c5cccc279f8111dd5c0b90de12e2d67f0ca80e6174ba6c93a67"
+hash = "71c3c555ae98d7e15824656d6a1385b5689942c74eb38d796b03da02e5553a84"
 
 [[files]]
 file = "config/dummmmmmy-client.toml"
@@ -4102,7 +4102,7 @@ hash = "cdfc6a9ad8c77cfb39ce66a8bd69ee50437626659243128b99888473603cc6af"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/lunch.json"
-hash = "8d64a07a9d3dfb88e4c0518514643414ac0c733e5de28a1fa1f29c741a2728c8"
+hash = "a5f74060efd3c9077cdfd944b68160c34e06425c5d2e85da2a83e3b5d00cfbd5"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/snack.json"
@@ -6494,7 +6494,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "a81278e3ba11fc3ada1a9c855e811220775d830d7450271d0457036dc8a3ce8f"
+hash = "41a7d846752b4aafd30581c1a266789286bd64e484241e48f040b0e453ced483"
 
 [[files]]
 file = "kubejs/startup_scripts/hac_no_inferno.js"
@@ -6502,7 +6502,7 @@ hash = "f38f7ae5ee811919b962309e574fc1688225aedd3f6000526215124d9277e484"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"
-hash = "63d6f4af552f7af2117ba92ec6e729301c156c449fb896ce4c36310c9fe03610"
+hash = "61aea63cff7fdfa79c99273f9fc4481c437dbd830dfd8bf471e5efb08178bc83"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"

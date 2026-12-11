@@ -1,0 +1,33 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:dyes/red"
+  },
+  {
+   "tag": "forge:flour",
+   "count": 4
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 3
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 4
+  },
+  {
+   "tag": "forge:dyes/light_blue",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:icing_cookies",
+   "count": 2
+  }
+ ]
+}

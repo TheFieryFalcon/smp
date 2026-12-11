@@ -1,0 +1,22 @@
+{
+ "type": "sweetmagic:freezer_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/apple",
+   "count": 2
+  },
+  {
+   "tag": "forge:gelatin"
+  },
+  {
+   "tag": "forge:sugar",
+   "count": 3
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:apple_jelly",
+   "count": 2
+  }
+ ]
+}

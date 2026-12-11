@@ -1,0 +1,22 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/potato",
+   "count": 3
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:butter",
+   "count": 2
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:potatobutter",
+   "count": 2
+  }
+ ]
+}

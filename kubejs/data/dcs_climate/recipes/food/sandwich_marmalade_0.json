@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:foods/bread"
+  },
+  {
+   "tag": "forge:ingredients/marmalade"
+  }
+ ],
+ "result": {
+  "count": 2,
+  "item": "dcs_climate:food/sandwich_marmalade"
+ }
+}

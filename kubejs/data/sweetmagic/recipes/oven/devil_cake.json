@@ -1,0 +1,41 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "minecraft:stick"
+  },
+  {
+   "tag": "forge:cocoa_powder",
+   "count": 8
+  },
+  {
+   "tag": "forge:chocolate",
+   "count": 2
+  },
+  {
+   "tag": "forge:flour",
+   "count": 6
+  },
+  {
+   "tag": "forge:cream",
+   "count": 2
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 2
+  },
+  {
+   "tag": "forge:butter",
+   "count": 2
+  },
+  {
+   "tag": "forge:sugar"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:devil_cake",
+   "count": 2
+  }
+ ]
+}

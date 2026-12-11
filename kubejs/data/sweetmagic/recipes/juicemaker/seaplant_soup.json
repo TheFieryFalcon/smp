@@ -1,0 +1,22 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:seaweed",
+   "count": 4
+  },
+  {
+   "tag": "forge:bonito_flakes",
+   "count": 2
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:seaplant_soup",
+   "count": 2
+  }
+ ]
+}

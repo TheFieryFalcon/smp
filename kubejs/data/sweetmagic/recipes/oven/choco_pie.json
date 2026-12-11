@@ -1,0 +1,29 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:chocolate",
+   "count": 2
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:flour",
+   "count": 4
+  },
+  {
+   "tag": "forge:eggs",
+   "count": 2
+  },
+  {
+   "tag": "forge:water"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:choco_pie",
+   "count": 2
+  }
+ ]
+}

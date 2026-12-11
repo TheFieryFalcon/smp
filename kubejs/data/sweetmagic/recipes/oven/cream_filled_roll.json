@@ -1,0 +1,22 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:custard",
+   "count": 4
+  },
+  {
+   "tag": "forge:toast",
+   "count": 2
+  },
+  {
+   "tag": "forge:eggs"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:cream_filled_roll",
+   "count": 2
+  }
+ ]
+}

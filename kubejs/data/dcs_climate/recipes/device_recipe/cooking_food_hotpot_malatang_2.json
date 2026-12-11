@@ -1,0 +1,45 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/hotpot_malatang",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/animal_fat"
+  },
+  {
+   "tag": "forge:crops/chili"
+  },
+  {
+   "tag": "forge:crops/sichuan_pepper"
+  },
+  {
+   "tag": "forge:crops/spices"
+  },
+  {
+   "tag": "forge:ingredients/all_raw_meats"
+  },
+  {
+   "tag": "forge:crops/vegetables"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

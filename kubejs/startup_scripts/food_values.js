@@ -504,7 +504,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:corn_soup": [
   10,
-  1.061
+  1.0
  ],
  "dcs_climate:food/ramen_tantan": [
   14,
@@ -532,7 +532,7 @@ const FOOD_VALUES = {
  ],
  "biomancy:nutrient_bar": [
   1,
-  1.685
+  1.0
  ],
  "dcs_climate:food/soup_chinese_crab": [
   14,
@@ -636,7 +636,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:simmered_mizuna_and_mushroom": [
   14,
-  1.052
+  1.0
  ],
  "dcs_climate:food/crepe_cream": [
   16,
@@ -720,7 +720,7 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/plate_big_chicken_cooked": [
   10,
-  1.037
+  1.0
  ],
  "sweetmagic:fruit_crepe": [
   18,
@@ -792,7 +792,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:fig_and_meat_saute": [
   11,
-  1.047
+  1.0
  ],
  "dcs_climate:food/deepfry_croquette_corn": [
   18,
@@ -808,7 +808,7 @@ const FOOD_VALUES = {
  ],
  "urushi:butadon": [
   13,
-  1.014
+  1.0
  ],
  "tofucraft:oage": [
   6,
@@ -856,7 +856,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:dango_kinako": [
   11,
-  1.054
+  1.0
  ],
  "dcs_climate:food/stew_erwten": [
   12,
@@ -868,7 +868,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:salmon_marinade": [
   10,
-  1.021
+  1.0
  ],
  "sweetmagic:panna_cotta": [
   13,
@@ -892,7 +892,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:strawberry_tart": [
   11,
-  1.002
+  1.0
  ],
  "dcs_climate:food/muesli": [
   11,
@@ -904,11 +904,11 @@ const FOOD_VALUES = {
  ],
  "reagenica:garden_salad": [
   5,
-  1.021
+  1.0
  ],
  "reagenica:mayocorn_gunkan": [
   13,
-  1.051
+  1.0
  ],
  "dcs_climate:food/pasta_krill": [
   13,
@@ -936,7 +936,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:pork_onion": [
   14,
-  1.023
+  1.0
  ],
  "dcs_climate:food/bottle_wine": [
   5,
@@ -968,11 +968,11 @@ const FOOD_VALUES = {
  ],
  "reagenica:ikura_gunkan": [
   13,
-  1.007
+  1.0
  ],
  "reagenica:popcorn": [
   3,
-  1.09
+  1.0
  ],
  "urushi:salmon_sushi": [
   9,
@@ -988,7 +988,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:white_chocolate": [
   7,
-  1.058
+  1.0
  ],
  "urushi:fried_shrimp": [
   10,
@@ -1052,7 +1052,7 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/plate_beef_cooked": [
   7,
-  1.011
+  1.0
  ],
  "dcs_climate:food/bread_cream_baked": [
   15,
@@ -1248,7 +1248,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:sumeshi": [
   12,
-  1.057
+  1.0
  ],
  "sweetmagic:milkshake": [
   7,
@@ -1372,7 +1372,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:tomato_soup": [
   10,
-  1.011
+  1.0
  ],
  "dcs_climate:food/rice_pilav": [
   12,
@@ -1424,7 +1424,7 @@ const FOOD_VALUES = {
  ],
  "urushi:cheese_gyudon_with_onsen_egg": [
   14,
-  1.015
+  1.0
  ],
  "dcs_climate:food/drink_lemon": [
   5,
@@ -1440,7 +1440,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:dango_sanshoku": [
   11,
-  1.061
+  1.0
  ],
  "dcs_climate:food/wagashi_sakura": [
   14,
@@ -1564,7 +1564,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:chicken_saute": [
   15,
-  1.009
+  1.0
  ],
  "dcs_climate:food/curry_vindaloo": [
   18,
@@ -1584,7 +1584,7 @@ const FOOD_VALUES = {
  ],
  "tofucraft:zunda_ingot": [
   8,
-  1.049
+  1.0
  ],
  "sweetmagic:kurikinton": [
   11,
@@ -1704,7 +1704,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:seasoned_gohan": [
   14,
-  1.004
+  1.0
  ],
  "sweetmagic:sponge_cake": [
   16,
@@ -1716,7 +1716,7 @@ const FOOD_VALUES = {
  ],
  "urushi:salt_ramen": [
   8,
-  1.023
+  1.0
  ],
  "dcs_climate:food/cup_cappuccino": [
   3,
@@ -1736,11 +1736,11 @@ const FOOD_VALUES = {
  ],
  "reagenica:cooked_matsutake": [
   3,
-  1.09
+  1.0
  ],
  "reagenica:fruit_salad": [
   6,
-  1.007
+  1.0
  ],
  "dcs_climate:food/soba_tenpura": [
   18,
@@ -2076,11 +2076,11 @@ const FOOD_VALUES = {
  ],
  "reagenica:mentaiko": [
   14,
-  1.026
+  1.0
  ],
  "reagenica:raisin_bread": [
   5,
-  1.07
+  1.0
  ],
  "tofucraft:steamed_bread": [
   8,
@@ -2168,7 +2168,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:maitake_salmon_gohan": [
   14,
-  1.004
+  1.0
  ],
  "dcs_climate:food/stick_lettuce_cooked": [
   12,
@@ -2272,7 +2272,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:youkan": [
   7,
-  1.101
+  1.0
  ],
  "dcs_climate:food/drink_apple": [
   3,
@@ -2472,7 +2472,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:beans_soup": [
   10,
-  1.051
+  1.0
  ],
  "dcs_climate:food/wabowl_miso_tofu": [
   16,
@@ -2536,7 +2536,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:chicken_saute_with_potato": [
   15,
-  1.009
+  1.0
  ],
  "dcs_climate:food/soba_simple": [
   15,
@@ -2572,7 +2572,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:corn_bread": [
   5,
-  1.07
+  1.0
  ],
  "tofucraft:rice_nether_natto_leek": [
   8,
@@ -2608,7 +2608,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:roasted_ginkgo": [
   3,
-  1.09
+  1.0
  ],
  "tofucraft:ricenattoleek": [
   8,
@@ -2660,7 +2660,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:cooked_onion": [
   3,
-  1.09
+  1.0
  ],
  "dcs_climate:food/tart_quiche_cod_baked": [
   17,
@@ -2716,7 +2716,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:short_cake": [
   8,
-  1.045
+  1.0
  ],
  "tofucraft:onigiri": [
   5,
@@ -2728,7 +2728,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:nori": [
   3,
-  1.09
+  1.0
  ],
  "dcs_climate:food/cup_tea_chai": [
   8,
@@ -2780,7 +2780,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:onion_soup": [
   10,
-  1.051
+  1.0
  ],
  "dcs_climate:food/saute_yuxiang_rousi": [
   16,
@@ -2796,7 +2796,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:chocolate": [
   7,
-  1.058
+  1.0
  ],
  "dcs_climate:food/kobachi_radish_squid": [
   18,
@@ -2928,7 +2928,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:pumpkin_tempura": [
   6,
-  1.048
+  1.0
  ],
  "dcs_climate:food/pizza_romana_baked": [
   17,
@@ -2948,7 +2948,7 @@ const FOOD_VALUES = {
  ],
  "rats:potato_knishes": [
   11,
-  1.012
+  1.0
  ],
  "sweetmagic:croissant": [
   13,
@@ -2968,7 +2968,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:matsutake_gohan": [
   11,
-  1.065
+  1.0
  ],
  "dcs_climate:food/drink_grape": [
   3,
@@ -3016,7 +3016,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:gohan": [
   10,
-  1.07
+  1.0
  ],
  "dcs_climate:food/cup_cappuccino_syrup": [
   7,
@@ -3156,7 +3156,7 @@ const FOOD_VALUES = {
  ],
  "reagenica:chawanmushi": [
   12,
-  1.021
+  1.0
  ],
  "dcs_climate:food/pizza_tonno_baked": [
   15,

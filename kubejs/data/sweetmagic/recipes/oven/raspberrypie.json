@@ -1,0 +1,36 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/raspberry",
+   "count": 8
+  },
+  {
+   "tag": "forge:crops/lemon"
+  },
+  {
+   "tag": "forge:flour",
+   "count": 4
+  },
+  {
+   "tag": "forge:custard",
+   "count": 2
+  },
+  {
+   "tag": "forge:butter",
+   "count": 2
+  },
+  {
+   "tag": "forge:water"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:raspberrypie",
+   "count": 2
+  }
+ ]
+}

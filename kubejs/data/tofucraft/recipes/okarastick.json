@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "item": "tofucraft:okara"
+  },
+  "E": {
+   "tag": "forge:eggs"
+  },
+  "W": {
+   "tag": "forge:crops/wheat"
+  }
+ },
+ "pattern": [
+  " # ",
+  " E ",
+  " W "
+ ],
+ "result": {
+  "count": 2,
+  "item": "tofucraft:okarastick"
+ },
+ "show_notification": true
+}

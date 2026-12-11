@@ -1,0 +1,18 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/corn",
+   "count": 3
+  },
+  {
+   "tag": "forge:butter"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:baked_corn",
+   "count": 2
+  }
+ ]
+}

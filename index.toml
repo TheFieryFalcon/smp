@@ -270,7 +270,7 @@ hash = "3f40422a98b59594d8e66e11a0777815c96ef89897a52690cc4d58683acf5616"
 
 [[files]]
 file = "config/fossil-common.toml"
-hash = "230eecc36c73698cf4b0b8c2afd405244fb382beef76ddd03f6b73738d8b2ba6"
+hash = "5ee1bb517ece19225d8927507e4df9667b2d997f71ac7583d99dbf9c6235131c"
 
 [[files]]
 file = "config/heat_and_climate/armor_resistance/sample.json"
@@ -3342,23 +3342,23 @@ hash = "55b768920bef0e5cbcb48e91d0e902b6300abe9ee7720ce08a9ce4fc82ca0143"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/breakfast.json"
-hash = "ec96a4ee1c9e0d368ff62684d71f4f99b3d46914a5c4ab4f592fc0b5aa18f9b6"
+hash = "92db904bfa766ea03d65db1adaa09602147bcde87df556bbab1bfaa733dcdfaa"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/dinner.json"
-hash = "23551a59b2d79d731e90531612efccf38f31140827f3e1c6a603a2c4bd2ed40c"
+hash = "4dd8e0472b5e507f8290b0549bcbbb4ac6733c8a3d93df6cbb6009859ff80c12"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/drink.json"
-hash = "bdccb3404b5ba7e107f1023164d23f8286b91d7f8d57aeb583e8548eeaff4174"
+hash = "cdfc6a9ad8c77cfb39ce66a8bd69ee50437626659243128b99888473603cc6af"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/lunch.json"
-hash = "67d0db24eb8c59417ae346c9aa176be8914bed392161227040891b9f7fc6380e"
+hash = "7b6ab5578ae422aac959bba9e7eb845e554cae952511e734a4a9d3f42526a4d7"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/mre/snack.json"
-hash = "216039a3667c8f0cd26c3475a738ba289a02b575095e2b533d6e27924194cd7c"
+hash = "34d4ba07d1af83c4331756e557298c233af187ad8210c6d9a88d935f1c3c3a08"
 
 [[files]]
 file = "kubejs/data/quanpack/tags/items/sashimi.json"
@@ -5534,7 +5534,7 @@ hash = "b5daf590bf1a5133932357586b27864e2517eb3a3d0fa0d75ceda5392a3cc830"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"
-hash = "b116bd75047919befea15c97d961842fc97988cd6926360ae7b01847bedcb7ae"
+hash = "da81e9b9ce777709fff9062bfb5a09ed987e2091898b5ce446b0a5ac68519eaf"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"

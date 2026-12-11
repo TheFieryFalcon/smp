@@ -22,19 +22,11 @@
    "required": false
   },
   {
-   "id": "dcs_climate:food/plate_beef_cooked",
+   "id": "dcs_climate:food/kobachi_tikuzen",
    "required": false
   },
   {
    "id": "dcs_climate:food/plate_big_chicken_cooked",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/plate_big_garlic_cooked",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/plate_meat_cooked",
    "required": false
   },
   {
@@ -47,10 +39,6 @@
   },
   {
    "id": "dcs_climate:food/plate_stuffed_paprika_cooked",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/saute_baiqieji",
    "required": false
   },
   {
@@ -67,10 +55,6 @@
   },
   {
    "id": "dcs_climate:food/saute_gan_shao_yu",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/saute_green_squid",
    "required": false
   },
   {
@@ -114,23 +98,11 @@
    "required": false
   },
   {
-   "id": "dcs_climate:food/kobachi_tikuzen",
-   "required": false
-  },
-  {
    "id": "reagenica:cream_stew",
    "required": false
   },
   {
    "id": "reagenica:fig_and_meat_saute",
-   "required": false
-  },
-  {
-   "id": "reagenica:fried_cod",
-   "required": false
-  },
-  {
-   "id": "reagenica:fried_salmon",
    "required": false
   },
   {
@@ -150,19 +122,11 @@
    "required": false
   },
   {
-   "id": "sweetmagic:nikujaga",
-   "required": false
-  },
-  {
    "id": "reagenica:oyakodon",
    "required": false
   },
   {
    "id": "reagenica:pot_au_feu",
-   "required": false
-  },
-  {
-   "id": "reagenica:tonkatsu",
    "required": false
   },
   {
@@ -174,7 +138,7 @@
    "required": false
   },
   {
-   "id": "sweetmagic:stew",
+   "id": "sweetmagic:nikujaga",
    "required": false
   },
   {
@@ -207,10 +171,6 @@
   },
   {
    "id": "urushi:gyudon",
-   "required": false
-  },
-  {
-   "id": "urushi:kitsune_udon",
    "required": false
   },
   {

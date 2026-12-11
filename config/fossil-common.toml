@@ -43,7 +43,7 @@ version = 1
 	#True if Dinosaurs have hunger
 	enableHunger = true
 	#True if Dinosaurs can die of hunger
-	enableStarvation = false
+	enableStarvation = true
 	#True if Dinosaurs should breed
 	breedingDinos = true
 	#True if Dinosaurs should create item eggs instead of entities

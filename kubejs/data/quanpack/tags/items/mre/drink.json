@@ -2,83 +2,11 @@
  "replace": false,
  "values": [
   {
-   "id": "create:builders_tea",
-   "required": false
-  },
-  {
    "id": "dcs_climate:food/creamsoda_mallow",
    "required": false
   },
   {
    "id": "dcs_climate:food/creamsoda_melon",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_caffe_latte",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_cappuccino",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_cappuccino_cocoa",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_cappuccino_nuts",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_cappuccino_syrup",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_cocoa",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_cocoa_milk",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_coffee",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_coffee_cardamom",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_coffee_milk",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_hibiscus",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_hot_milk",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_mallow",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_mallow_lemon",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_mint",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_rosehip",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_saffron",
    "required": false
   },
   {
@@ -106,31 +34,7 @@
    "required": false
   },
   {
-   "id": "dcs_climate:food/cup_tea_blue",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_tea_blue_jasmine",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_tea_blue_milk",
-   "required": false
-  },
-  {
    "id": "dcs_climate:food/cup_tea_chai",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_tea_green",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_tea_green_milk",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/cup_tea_green_sakura",
    "required": false
   },
   {
@@ -138,123 +42,11 @@
    "required": false
   },
   {
-   "id": "dcs_climate:food/drink_apple",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_berry",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_grape",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_grape_white",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_guava",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_lassi_citrus",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_lassi_mango",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_lassi_plane",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_lemon",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_mandarin",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_mango",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_melon",
-   "required": false
-  },
-  {
    "id": "dcs_climate:food/drink_milkshake",
    "required": false
   },
   {
-   "id": "dcs_climate:food/drink_peach",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_plum",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_pomelo",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_apple",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_berry",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_blue",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_citrus",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_grape",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_grape_white",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_guava",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_mango",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_melon",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_peach",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_soda_plum",
-   "required": false
-  },
-  {
    "id": "dcs_climate:food/drink_soda_tea",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_tea_barley",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/drink_vegetable",
    "required": false
   },
   {
@@ -267,34 +59,6 @@
   },
   {
    "id": "reagenica:fig_vinegar_drink",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:berryorange_juice",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:cafe_latte",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:cocoa",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:coconut_juice",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:milkshake",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:mixed_juice",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:vienna_coffee",
    "required": false
   }
  ]

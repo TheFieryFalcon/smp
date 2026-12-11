@@ -31,4 +31,4 @@ mods/*.jar
 mods/.connector/
 mods/.index/
 config/QuantifiedAPI/cache/
-!mods/radiantsortfix-1.0.2.jar
+!mods/radiantsortfix-1.0.3.jar

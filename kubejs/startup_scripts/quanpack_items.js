@@ -1,19 +1,17 @@
 // Intermediate food items (don toppings simmered in the HaC cooking pot, then crafted onto Urushi rice).
+// Textures: Sweet Magic's don art (topping in a bowl, no rice visible).
 // Note: never console.error in startup scripts - it aborts mod loading. Use console.warn.
 StartupEvents.registry('item', event => {
   try {
     event.create('quanpack:gyudon_topping')
       .displayName('Simmered Gyudon Beef')
-      .texture('minecraft:item/cooked_beef')
-      .color(0, 0xC8A070)
+      .texture('sweetmagic:item/gyuudon')
     event.create('quanpack:butadon_topping')
       .displayName('Glazed Butadon Pork')
-      .texture('minecraft:item/cooked_porkchop')
-      .color(0, 0xC89060)
+      .texture('sweetmagic:item/butadon')
     event.create('quanpack:oyako_topping')
       .displayName('Simmered Oyako Chicken and Egg')
-      .texture('minecraft:item/cooked_chicken')
-      .color(0, 0xF0D080)
+      .texture('sweetmagic:item/oyakodon')
   } catch (e) {
     console.warn('quanpack_items.js: ' + e)
   }

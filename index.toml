@@ -6566,7 +6566,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "41a7d846752b4aafd30581c1a266789286bd64e484241e48f040b0e453ced483"
+hash = "499bda20314a024fdaee695ee7bf99a6d4ae673a3f09eac075982a1afeaf9b21"
 
 [[files]]
 file = "kubejs/startup_scripts/hac_no_inferno.js"

@@ -1030,7 +1030,7 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
 file = "kubejs/assets/reagenica/lang/en_us.json"
-hash = "24265a6e0194f1ca1287b78734eeffb2a58ecde3652e57fa47302025d624a989"
+hash = "96a2f9c6b0ec1d8dd5b5e1b5cfef0f968ba86226fc297e8536951f2a7defd1c1"
 
 [[files]]
 file = "kubejs/client_scripts/example.js"

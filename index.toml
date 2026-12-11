@@ -1017,6 +1017,10 @@ file = "kubejs/assets/emi/recipe/filters/quanpack_hidden_categories.json"
 hash = "340ffe1b2f14a483abfd72a3f316657b72611e1d75a8de233859046cf95bfe04"
 
 [[files]]
+file = "kubejs/assets/emi/tag/exclusions/quanpack.json"
+hash = "b3773806f992fe1e839e9124b8e9d6156b36cc00b08cec41214598071bc83be1"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 

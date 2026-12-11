@@ -1,0 +1,39 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/food_plantbase_meat",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/defatted_soy"
+  },
+  {
+   "tag": "forge:ingredients/cereals"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN",
+  "KILN"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

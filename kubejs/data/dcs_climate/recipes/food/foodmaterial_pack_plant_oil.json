@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "dcs_climate:fluid/bucket_plant_oil"
+  },
+  {
+   "tag": "forge:ingredients/empty_pack"
+  },
+  {
+   "tag": "forge:ingredients/empty_pack"
+  },
+  {
+   "tag": "forge:ingredients/empty_pack"
+  },
+  {
+   "tag": "forge:ingredients/empty_pack"
+  }
+ ],
+ "result": {
+  "count": 4,
+  "item": "reagenica:cooking_oil"
+ }
+}

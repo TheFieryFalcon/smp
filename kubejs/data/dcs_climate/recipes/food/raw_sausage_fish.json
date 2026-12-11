@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/white_fishes"
+  },
+  {
+   "tag": "forge:crops/herbs"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_sausage_raw"
+ }
+}

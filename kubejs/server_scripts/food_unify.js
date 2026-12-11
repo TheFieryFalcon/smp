@@ -276,6 +276,7 @@ const FOOD_UNIFY_ADD = {
   "dcs_climate:food/food_custard",
   "dcs_climate:food/food_soysauce",
   "dcs_climate:food/pack_plant_oil",
+  "reagenica:cooking_oil",
   "reagenica:soy_sauce",
   "sweetmagic:custard",
   "tofucraft:bottle_soysause"
@@ -291,10 +292,11 @@ const FOOD_UNIFY_ADD = {
   "urushi:lycoris"
  ],
  "forge:oil": [
-  "dcs_climate:food/pack_plant_oil"
+  "reagenica:cooking_oil"
  ],
  "forge:olive_oil": [
-  "dcs_climate:food/pack_plant_oil"
+  "dcs_climate:food/pack_plant_oil",
+  "reagenica:cooking_oil"
  ],
  "reagenica:vinegars": [
   "dcs_climate:food/food_vinegar"
@@ -315,7 +317,6 @@ const FOOD_UNIFY_HIDDEN = [
  "opium:sake",
  "opium:wine",
  "reagenica:chikuzenni",
- "reagenica:cooking_oil",
  "reagenica:cooking_sake",
  "reagenica:dough",
  "reagenica:fruit_vinegar",
@@ -372,7 +373,18 @@ ServerEvents.tags('item', event => {
     // Fossils dinosaur eggs are not cooking eggs (and Sweet Magic's Egg Bag draws from forge:eggs); Fossils' own
     // egg cooking uses fossil:cookable_eggs, which keeps them.
     event.remove('forge:eggs', /^fossil:egg_item_/)
+    // HaC's Plant Oil Pack is industrial oil (cotton, kukui, soap); food uses Reagenica Cooking Oil
+    event.remove('forge:oil', 'dcs_climate:food/pack_plant_oil')
   } catch (e) {
     console.warn('food_unify.js failed: ' + e)
+  }
+})
+
+// Edible frying oil for HaC fryer recipes (input fluid forge:cooking_oil)
+ServerEvents.tags('fluid', event => {
+  try {
+    event.add('forge:cooking_oil', 'reagenica:cooking_oil')
+  } catch (e) {
+    console.warn('food_unify.js fluid tags failed: ' + e)
   }
 })

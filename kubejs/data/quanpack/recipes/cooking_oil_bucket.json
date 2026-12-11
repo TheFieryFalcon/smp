@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:bucket"
+  },
+  {
+   "item": "reagenica:cooking_oil"
+  },
+  {
+   "item": "reagenica:cooking_oil"
+  },
+  {
+   "item": "reagenica:cooking_oil"
+  },
+  {
+   "item": "reagenica:cooking_oil"
+  }
+ ],
+ "result": {
+  "item": "reagenica:cooking_oil_bucket",
+  "count": 1
+ }
+}

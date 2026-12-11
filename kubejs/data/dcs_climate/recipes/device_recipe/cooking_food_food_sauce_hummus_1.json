@@ -1,0 +1,42 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/food_sauce_hummus",
+  "count": 8
+ },
+ "ingredients": [
+  {
+   "tag": "forge:crops/garbanzo"
+  },
+  {
+   "tag": "forge:crops/sesami"
+  },
+  {
+   "tag": "forge:crops/garlic"
+  },
+  {
+   "tag": "forge:crops/lemon"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN",
+  "KILN"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

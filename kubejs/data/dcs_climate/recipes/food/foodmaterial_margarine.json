@@ -3,7 +3,7 @@
  "category": "misc",
  "ingredients": [
   {
-   "tag": "forge:ingredients/plant_oil"
+   "tag": "forge:oil"
   },
   {
    "tag": "forge:salt"

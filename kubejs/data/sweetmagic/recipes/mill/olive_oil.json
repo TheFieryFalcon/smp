@@ -2,11 +2,11 @@
  "type": "dcs_climate:device_recipe",
  "group": "mill",
  "result": {
-  "item": "dcs_climate:food/pack_plant_oil",
+  "item": "reagenica:cooking_oil",
   "count": 2
  },
  "secondary": {
-  "item": "dcs_climate:food/pack_plant_oil",
+  "item": "reagenica:cooking_oil",
   "count": 1
  },
  "secondary_rate": 40,

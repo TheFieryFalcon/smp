@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:crops/tubers"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:ingredients/cheese"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/plate_potato_raw"
+ }
+}

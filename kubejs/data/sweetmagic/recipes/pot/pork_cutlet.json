@@ -26,7 +26,7 @@
   }
  ],
  "input_fluids": [
-  "forge:plant_oil"
+  "forge:cooking_oil"
  ],
  "heat": [
   "OVEN",

@@ -7,20 +7,20 @@
  ],
  "result": [
   {
-   "item": "dcs_climate:food/pack_plant_oil",
+   "item": "reagenica:cooking_oil",
    "count": 3
   },
   {
-   "item": "dcs_climate:food/pack_plant_oil",
+   "item": "reagenica:cooking_oil",
    "count": 2,
    "chance": 0.6
   },
   {
-   "item": "dcs_climate:food/pack_plant_oil",
+   "item": "reagenica:cooking_oil",
    "chance": 0.4
   },
   {
-   "item": "dcs_climate:food/pack_plant_oil",
+   "item": "reagenica:cooking_oil",
    "chance": 0.2
   },
   {

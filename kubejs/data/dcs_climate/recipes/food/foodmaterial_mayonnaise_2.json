@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:crops/lemon"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:eggs"
+  }
+ ],
+ "result": {
+  "count": 8,
+  "item": "dcs_climate:food/food_mayonnaise"
+ }
+}

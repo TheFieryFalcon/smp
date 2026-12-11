@@ -18,23 +18,11 @@
    "required": false
   },
   {
-   "id": "dcs_climate:food/pasta_prawn",
-   "required": false
-  },
-  {
    "id": "dcs_climate:food/pasta_puttanesca",
    "required": false
   },
   {
    "id": "dcs_climate:food/pasta_roe",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/pasta_squid",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/pizza_margherita_baked",
    "required": false
   },
   {
@@ -135,10 +123,6 @@
   },
   {
    "id": "dcs_climate:food/tart_quiche_salmon_baked",
-   "required": false
-  },
-  {
-   "id": "dcs_climate:food/udon_kitsune",
    "required": false
   },
   {

@@ -2,21 +2,18 @@
  "type": "dcs_climate:device_recipe",
  "group": "cooking",
  "result": {
-  "item": "dcs_climate:food/soup_leek",
-  "count": 2
+  "item": "dcs_climate:food/pack_cream",
+  "count": 1
  },
  "ingredients": [
   {
-   "tag": "forge:ingredients/basesoup"
-  },
-  {
-   "tag": "forge:crops/leeks"
+   "tag": "forge:ingredients/cow_milk"
   }
  ],
  "heat": [
-  "OVEN",
-  "KILN",
-  "SMELTING"
+  "FROSTBITE",
+  "COLD",
+  "COOL"
  ],
  "hum": [
   "UNDERWATER",

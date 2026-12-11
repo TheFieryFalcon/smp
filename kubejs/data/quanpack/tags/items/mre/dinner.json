@@ -142,6 +142,10 @@
    "required": false
   },
   {
+   "id": "sweetmagic:stew",
+   "required": false
+  },
+  {
    "id": "sweetmagic:sukiyaki",
    "required": false
   },

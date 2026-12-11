@@ -26,10 +26,6 @@
    "required": false
   },
   {
-   "id": "dcs_climate:food/cake_cream_sesami",
-   "required": false
-  },
-  {
    "id": "dcs_climate:food/cake_cream_vanilla",
    "required": false
   },
@@ -139,10 +135,6 @@
   },
   {
    "id": "sweetmagic:blueberry_muffin",
-   "required": false
-  },
-  {
-   "id": "sweetmagic:cake_chiffon",
    "required": false
   },
   {

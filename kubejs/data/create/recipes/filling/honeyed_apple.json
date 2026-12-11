@@ -1,8 +1,33 @@
 {
- "type": "create:filling",
- "conditions": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "create:honeyed_apple",
+  "count": 1
+ },
+ "ingredients": [
   {
-   "type": "forge:false"
+   "item": "minecraft:apple"
+  },
+  {
+   "item": "minecraft:honey_bottle"
   }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

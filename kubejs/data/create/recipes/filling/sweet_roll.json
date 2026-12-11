@@ -1,8 +1,36 @@
 {
- "type": "create:filling",
- "conditions": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "create:sweet_roll",
+  "count": 1
+ },
+ "ingredients": [
   {
-   "type": "forge:false"
+   "item": "minecraft:bread"
+  },
+  {
+   "item": "minecraft:sugar"
   }
+ ],
+ "input_fluids": [
+  "forge:milk"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

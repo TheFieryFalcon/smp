@@ -3,6 +3,7 @@
 //   foods at strength 4 or less and the enchanted golden apple are untouched.
 // Fossils cooked meats: strength grows with the creature's adult health (13 smallest .. 39 giants), saturation 0.8.
 // Saturation modifier is never above 1.0 for any food (2026-12-11): foods that had more get extra hunger instead, same strength.
+// Uncooked intermediates (Reagenica batter-coated items waiting for the fryer) are weak: [2, 0.2], below raw meat.
 // Effects (e.g. golden apple) are kept: the builder starts from the item's existing food properties.
 // Mod dishes (generated 2026-12-11): strength = 14 + 11 x ln(chain cost / 3), drinks half, min 2. Chain cost = station step
 //   (crafting 0.5, furnace/Create/Horse Powered 1, cooking stations 1.5, HaC climate smelting 2, fermenting 4; recomputed after the station move) plus the cost of each
@@ -482,8 +483,8 @@ const FOOD_VALUES = {
   0.808
  ],
  "reagenica:raw_fried_salmon": [
-  13,
-  0.474
+  2,
+  0.2
  ],
  "dcs_climate:food/tempura_fish": [
   13,
@@ -742,8 +743,8 @@ const FOOD_VALUES = {
   0.395
  ],
  "reagenica:raw_fried_cod": [
-  13,
-  0.474
+  2,
+  0.2
  ],
  "urushi:mandarin_slice": [
   4,
@@ -2618,8 +2619,8 @@ const FOOD_VALUES = {
   0.635
  ],
  "reagenica:raw_kakiage": [
-  11,
-  0.466
+  2,
+  0.2
  ],
  "dcs_climate:food/drink_melon": [
   3,
@@ -3138,8 +3139,8 @@ const FOOD_VALUES = {
   0.625
  ],
  "reagenica:raw_tonkatsu": [
-  13,
-  0.474
+  2,
+  0.2
  ],
  "sweetmagic:softcream_vannila": [
   16,
@@ -3186,8 +3187,8 @@ const FOOD_VALUES = {
   0.422
  ],
  "reagenica:raw_pumpkin_tempura": [
-  8,
-  0.538
+  2,
+  0.2
  ],
  "urushi:hiyayakko": [
   7,
@@ -3460,6 +3461,10 @@ const FOOD_VALUES = {
  "minecraft:enchanted_golden_apple": [
   5,
   0.86
+ ],
+ "reagenica:raw_maitake_tempura": [
+  2,
+  0.2
  ]
 }
 ItemEvents.modification(event => {

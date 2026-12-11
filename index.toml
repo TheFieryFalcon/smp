@@ -1058,11 +1058,11 @@ hash = "fdb42b1ec06caac969bba3cd1f5187dfb12e9ff9ef4854682da4365a75ffb9e2"
 
 [[files]]
 file = "kubejs/data/create/recipes/filling/builders_tea.json"
-hash = "141d5f86cbfe78a6e0c33a3ef3624e9ed6f8a712a8329843f71a84ce0a6c60cc"
+hash = "1454b7956e76b985b77dca9c7e35f51761c9e59e6a7f56153fca3b4d5f479cd2"
 
 [[files]]
 file = "kubejs/data/create/recipes/filling/chocolate_glazed_berries.json"
-hash = "141d5f86cbfe78a6e0c33a3ef3624e9ed6f8a712a8329843f71a84ce0a6c60cc"
+hash = "5f2ac8f12acce55b275bc8fc41691c433e3e25fe117a4c91917428790274f429"
 
 [[files]]
 file = "kubejs/data/create/recipes/filling/honey_bottle.json"
@@ -1070,11 +1070,11 @@ hash = "141d5f86cbfe78a6e0c33a3ef3624e9ed6f8a712a8329843f71a84ce0a6c60cc"
 
 [[files]]
 file = "kubejs/data/create/recipes/filling/honeyed_apple.json"
-hash = "141d5f86cbfe78a6e0c33a3ef3624e9ed6f8a712a8329843f71a84ce0a6c60cc"
+hash = "8856a7acf2deb3ad413b4437128fd5ca930aa68ba609fa9ebec5c62387940666"
 
 [[files]]
 file = "kubejs/data/create/recipes/filling/sweet_roll.json"
-hash = "141d5f86cbfe78a6e0c33a3ef3624e9ed6f8a712a8329843f71a84ce0a6c60cc"
+hash = "a625dbe7f286056db129103cb73725b56e46cacab447830df6a513219454d26d"
 
 [[files]]
 file = "kubejs/data/create/recipes/haunting/glow_berries.json"
@@ -5530,7 +5530,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "49f9cbda5b4ba6b5b5b1e03f668ad77b06b398dc16d8d27a14d860f0e3024f73"
+hash = "b5daf590bf1a5133932357586b27864e2517eb3a3d0fa0d75ceda5392a3cc830"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"

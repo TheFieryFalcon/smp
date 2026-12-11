@@ -1,8 +1,33 @@
 {
- "type": "create:filling",
- "conditions": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "create:chocolate_glazed_berries",
+  "count": 1
+ },
+ "ingredients": [
   {
-   "type": "forge:false"
+   "item": "minecraft:sweet_berries"
+  },
+  {
+   "item": "create:bar_of_chocolate"
   }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

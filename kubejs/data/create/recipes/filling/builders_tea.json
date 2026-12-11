@@ -1,8 +1,36 @@
 {
- "type": "create:filling",
- "conditions": [
+ "type": "dcs_climate:device_recipe",
+ "group": "tea",
+ "result": {
+  "item": "create:builders_tea",
+  "count": 3
+ },
+ "ingredients": [
   {
-   "type": "forge:false"
+   "tag": "minecraft:leaves"
+  },
+  {
+   "item": "minecraft:sugar"
   }
+ ],
+ "input_fluids": [
+  "forge:milk"
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN",
+  "KILN"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

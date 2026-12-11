@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/plate_pumpkin_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/plate_pumpkin_cooked",
+   "count": 1
+  }
+ ]
+}

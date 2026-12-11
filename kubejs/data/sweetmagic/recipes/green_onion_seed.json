@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "quanpack:crops/green_onion"
+  }
+ ],
+ "result": {
+  "item": "sweetmagic:green_onion_seed",
+  "count": 2
+ }
+}

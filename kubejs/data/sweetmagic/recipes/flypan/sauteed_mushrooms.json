@@ -1,17 +1,19 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:sauteed_mushrooms",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:mushroom",
-   "count": 3
+   "tag": "forge:mushroom"
   },
   {
-   "tag": "forge:crops/cabbage",
-   "count": 2
+   "tag": "forge:crops/cabbage"
   },
   {
-   "tag": "forge:crops/lemon",
-   "count": 2
+   "tag": "forge:crops/lemon"
   },
   {
    "tag": "forge:butter"
@@ -20,10 +22,21 @@
    "tag": "forge:oil"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:sauteed_mushrooms",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

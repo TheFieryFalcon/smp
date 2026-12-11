@@ -1,0 +1,20 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/mango"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/drink_mango",
+   "count": 3
+  }
+ ]
+}

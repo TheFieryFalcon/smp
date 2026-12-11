@@ -1,0 +1,42 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:salad_dressing",
+  "count": 4
+ },
+ "ingredients": [
+  {
+   "tag": "forge:mayonnaise"
+  },
+  {
+   "tag": "forge:vinegar"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL",
+  "WARM"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

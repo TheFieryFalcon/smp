@@ -14,8 +14,7 @@ const FOOD_TAGS = {
  "forge:soysauce": [
   "dcs_climate:food/food_soysauce",
   "tofucraft:bottle_soysause",
-  "urushi:soy_source_bamboo_cup",
-  "reagenica:soysauce_bowl"
+  "reagenica:soy_sauce"
  ],
  "forge:soysauce/soysauce": [
   "#forge:soysauce"

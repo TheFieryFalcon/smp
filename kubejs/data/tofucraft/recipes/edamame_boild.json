@@ -1,0 +1,33 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:edamame_boild",
+  "count": 6
+ },
+ "ingredients": [
+  {
+   "item": "tofucraft:edamame"
+  }
+ ],
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/food_vinegar"
+  },
+  {
+   "item": "reagenica:fig_jam"
+  }
+ ],
+ "result": {
+  "item": "reagenica:fig_vinegar_drink",
+  "count": 2
+ }
+}

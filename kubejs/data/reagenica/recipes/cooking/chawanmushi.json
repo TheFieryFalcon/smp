@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:chawanmushi",
+  "count": 2
+ },
+ "ingredients": [
   {
    "item": "minecraft:egg"
   },
@@ -14,14 +19,27 @@
    "item": "minecraft:chicken"
   },
   {
-   "item": "reagenica:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "item": "tofucraft:bottle_dashi"
   }
  ],
- "result": {
-  "item": "reagenica:chawanmushi",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:pork_onion",
+  "count": 2
+ },
+ "ingredients": [
   {
    "item": "minecraft:porkchop"
   },
@@ -8,7 +13,7 @@
    "tag": "reagenica:onions"
   },
   {
-   "item": "reagenica:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "item": "reagenica:mirin"
@@ -17,8 +22,21 @@
    "tag": "forge:butter"
   }
  ],
- "result": {
-  "item": "reagenica:pork_onion",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

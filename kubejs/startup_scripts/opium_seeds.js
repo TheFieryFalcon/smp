@@ -12,7 +12,7 @@ try {
   $OpiumMinecraftForge.EVENT_BUS.addListener($OpiumEventPriority.LOWEST, false, $OpiumLootTableLoadEvent, event => {
     try {
       if (OPIUM_GRASS_TABLES.indexOf(String(event.getName())) < 0) return
-      let opiumTable = event.getTable()
+      var opiumTable = event.getTable()
       if (opiumTable.removePool('opium_custom_seeds') == null) return
       console.info('opium_seeds.js: Lumina Flora seeds removed from ' + event.getName())
     } catch (e) {

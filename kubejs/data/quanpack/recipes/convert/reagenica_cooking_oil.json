@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:cooking_oil"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/pack_plant_oil",
+  "count": 1
+ }
+}

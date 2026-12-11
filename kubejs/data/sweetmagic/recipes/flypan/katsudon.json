@@ -1,45 +1,48 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:katsudon",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:pork_cutlet",
-   "count": 2
+   "tag": "forge:pork_cutlet"
   },
   {
-   "tag": "forge:cook/rice",
-   "count": 3
+   "tag": "forge:cook/rice"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 2
+   "tag": "forge:crops/onion"
   },
   {
-   "tag": "forge:eggs",
-   "count": 8
+   "tag": "forge:eggs"
   },
   {
    "tag": "forge:bonito_flakes"
   },
   {
-   "tag": "forge:wine",
-   "count": 2
-  },
-  {
-   "tag": "forge:soy_sauce",
-   "count": 2
-  },
-  {
-   "tag": "forge:sugar",
-   "count": 2
-  },
-  {
-   "tag": "forge:oil"
+   "tag": "forge:soysauce"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:katsudon",
-   "count": 1
-  }
+ "input_fluids": [
+  "forge:plant_oil"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

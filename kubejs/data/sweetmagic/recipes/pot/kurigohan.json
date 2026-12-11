@@ -1,30 +1,42 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:kurigohan",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:crops/chestnut",
-   "count": 8
+   "tag": "forge:crops/chestnut"
   },
   {
-   "tag": "forge:cook/rice",
-   "count": 4
+   "tag": "forge:cook/rice"
   },
   {
-   "tag": "forge:salt",
-   "count": 2
+   "tag": "forge:salt"
   },
   {
-   "tag": "forge:water",
-   "count": 4
+   "tag": "forge:water"
   },
   {
    "tag": "forge:seaweed"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:kurigohan",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

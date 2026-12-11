@@ -1,0 +1,42 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:bagel",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:honey"
+  },
+  {
+   "tag": "forge:flour"
+  },
+  {
+   "tag": "forge:water"
+  },
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

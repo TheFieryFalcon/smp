@@ -1,0 +1,36 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:bottle_dashi",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:dried_kelp"
+  },
+  {
+   "item": "minecraft:glass_bottle"
+  }
+ ],
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

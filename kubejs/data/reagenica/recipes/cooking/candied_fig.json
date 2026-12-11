@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:candied_fig",
+  "count": 2
+ },
+ "ingredients": [
   {
    "item": "minecraft:sugar"
   },
@@ -8,14 +13,27 @@
    "item": "reagenica:fig"
   },
   {
-   "item": "reagenica:fruit_vinegar"
+   "item": "dcs_climate:food/food_vinegar"
   },
   {
    "tag": "forge:butter"
   }
  ],
- "result": {
-  "item": "reagenica:candied_fig",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

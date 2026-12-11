@@ -1,9 +1,10 @@
 {
- "type": "tofucraft:tofu_pot_shapeless",
- "category": "meal",
- "cook_time": 400,
- "exp": 0.6,
- "fluid": [],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:red_soup",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "tofucraft:tofuhell"
@@ -18,16 +19,27 @@
    "item": "minecraft:beetroot"
   },
   {
-   "item": "minecraft:bowl"
-  },
-  {
    "tag": "forge:ingredients/basesoup"
   },
   {
    "tag": "forge:wine"
   }
  ],
- "result": {
-  "item": "tofucraft:red_soup"
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

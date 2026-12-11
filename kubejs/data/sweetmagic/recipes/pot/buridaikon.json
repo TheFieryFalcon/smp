@@ -1,0 +1,42 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:buridaikon",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "tag": "forge:raw_cod"
+  },
+  {
+   "tag": "forge:crops/japanese_radish"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:water"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

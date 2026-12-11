@@ -1,0 +1,39 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:sunny_side_up",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:water"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

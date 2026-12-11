@@ -1,0 +1,46 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "mill",
+ "result": {
+  "item": "minecraft:sugar",
+  "count": 2
+ },
+ "secondary": {
+  "item": "minecraft:sugar",
+  "count": 1
+ },
+ "secondary_rate": 10,
+ "ingredients": [
+  {
+   "item": "minecraft:sugar_cane"
+  }
+ ],
+ "heat": [
+  "ABSOLUTE",
+  "CRYOGENIC",
+  "FROSTBITE",
+  "COLD",
+  "COOL",
+  "NORMAL",
+  "WARM",
+  "HOT",
+  "BOIL",
+  "OVEN",
+  "KILN",
+  "SMELTING",
+  "UHT",
+  "INFERNO"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

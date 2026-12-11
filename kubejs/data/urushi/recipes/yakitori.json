@@ -1,5 +1,10 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "urushi:yakitori",
+  "count": 1
+ },
  "ingredients": [
   {
    "tag": "forge:crops/greenonion"
@@ -11,10 +16,21 @@
    "tag": "forge:rods/wooden"
   }
  ],
- "result": [
-  {
-   "item": "urushi:yakitori",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

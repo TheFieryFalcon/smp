@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "tofucraft:tofuslab_momen"
+  },
+  {
+   "item": "dcs_climate:food/pack_plant_oil"
+  }
+ ],
+ "result": {
+  "count": 4,
+  "item": "tofucraft:oage"
+ }
+}

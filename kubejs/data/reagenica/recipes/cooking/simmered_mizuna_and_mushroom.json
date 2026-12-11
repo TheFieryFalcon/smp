@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:simmered_mizuna_and_mushroom",
+  "count": 2
+ },
+ "ingredients": [
   {
    "tag": "reagenica:edible_mushrooms"
   },
@@ -8,7 +13,7 @@
    "item": "reagenica:mizuna"
   },
   {
-   "item": "reagenica:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "item": "reagenica:mirin"
@@ -20,8 +25,21 @@
    "item": "tofucraft:bottle_dashi"
   }
  ],
- "result": {
-  "item": "reagenica:simmered_mizuna_and_mushroom",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

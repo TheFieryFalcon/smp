@@ -1,0 +1,17 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/peach"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/drink_peach",
+   "count": 3
+  }
+ ]
+}

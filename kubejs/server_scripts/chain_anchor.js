@@ -39,8 +39,8 @@ function chainDiagnostics(level, player, pos) {
 
 BlockEvents.rightClicked(event => {
     if (!event.item.hasTag('connectiblechains:catenary_items')) return
-    const pos = event.block.pos
-    const chunk = new ChainChunkPos(pos.x >> 4, pos.z >> 4)
+    var pos = event.block.pos
+    var chunk = new ChainChunkPos(pos.x >> 4, pos.z >> 4)
     // Distance 1: the post's chunk and its neighbours stay loaded with their entities.
     event.level.getChunkSource().addRegionTicket(CHAIN_TICKET, chunk, 1, chunk)
     chainDiagnostics(event.level, event.player, pos)

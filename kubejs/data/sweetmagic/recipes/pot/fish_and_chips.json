@@ -1,39 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:fish_and_chips",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:raw_cod",
-   "count": 4
+   "tag": "forge:raw_cod"
   },
   {
-   "tag": "forge:fried_potato",
-   "count": 4
+   "tag": "forge:fried_potato"
   },
   {
-   "tag": "forge:mayonnaise",
-   "count": 2
+   "tag": "forge:mayonnaise"
   },
   {
-   "tag": "forge:eggs",
-   "count": 3
+   "tag": "forge:eggs"
   },
   {
-   "tag": "forge:flour",
-   "count": 3
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:oil",
-   "count": 6
-  },
-  {
-   "tag": "forge:salt",
-   "count": 2
+   "tag": "forge:salt"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:fish_and_chips",
-   "count": 2
-  }
+ "input_fluids": [
+  "forge:plant_oil"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

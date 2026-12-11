@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "quanpack:crops/chili"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:seeds_chili"
+ }
+}

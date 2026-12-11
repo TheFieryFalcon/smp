@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "horsepowered:dough"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/bread_round_raw",
+  "count": 1
+ }
+}

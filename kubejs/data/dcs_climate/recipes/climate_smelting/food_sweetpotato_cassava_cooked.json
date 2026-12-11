@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/sweetpotato_cassava_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/sweetpotato_cassava_cooked",
+   "count": 1
+  }
+ ]
+}

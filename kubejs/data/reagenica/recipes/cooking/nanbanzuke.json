@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:nanbanzuke",
+  "count": 2
+ },
+ "ingredients": [
   {
    "tag": "reagenica:vinegars"
   },
@@ -17,8 +22,21 @@
    "item": "minecraft:carrot"
   }
  ],
- "result": {
-  "item": "reagenica:nanbanzuke",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

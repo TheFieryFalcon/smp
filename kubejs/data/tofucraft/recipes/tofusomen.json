@@ -12,7 +12,7 @@
    "tag": "forge:salt"
   },
   {
-   "item": "tofucraft:starch"
+   "tag": "forge:ingredients/starch"
   }
  ],
  "result": {

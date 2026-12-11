@@ -1,0 +1,23 @@
+{
+ "type": "reagenica:analyze",
+ "input": {
+  "item": "reagenica:yunohana_spotted"
+ },
+ "results": [
+  {
+   "item": "dcs_climate:main/dust_salt",
+   "count": 1,
+   "chance": 1.0
+  },
+  {
+   "item": "minecraft:quartz",
+   "count": 1,
+   "chance": 0.2
+  },
+  {
+   "item": "reagenica:sulfur",
+   "count": 1,
+   "chance": 0.1
+  }
+ ]
+}

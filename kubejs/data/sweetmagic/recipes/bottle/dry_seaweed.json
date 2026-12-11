@@ -1,0 +1,33 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:dry_seaweed",
+  "count": 8
+ },
+ "ingredients": [
+  {
+   "tag": "forge:seaweed"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL",
+  "WARM"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

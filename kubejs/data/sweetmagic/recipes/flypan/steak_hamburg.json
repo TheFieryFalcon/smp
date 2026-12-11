@@ -1,46 +1,48 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:steak_hamburg",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:raw_beef",
-   "count": 6
+   "tag": "forge:raw_beef"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 4
+   "tag": "forge:crops/onion"
   },
   {
    "tag": "forge:crops/carrot"
   },
   {
-   "tag": "forge:bread_crumbs",
-   "count": 8
+   "tag": "forge:bread_crumbs"
   },
   {
-   "tag": "forge:eggs",
-   "count": 4
+   "tag": "forge:eggs"
   },
   {
-   "tag": "forge:ketchup",
-   "count": 2
-  },
-  {
-   "tag": "forge:ingredients/cow_milk",
-   "count": 2
-  },
-  {
-   "tag": "forge:wine",
-   "count": 2
-  },
-  {
-   "tag": "forge:oil",
-   "count": 2
+   "tag": "forge:ketchup"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:steak_hamburg",
-   "count": 3
-  }
+ "input_fluids": [
+  "forge:milk"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

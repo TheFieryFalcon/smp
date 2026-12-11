@@ -1,0 +1,33 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:baked_shrimp",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "tag": "quanpack:crops/shrimp"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

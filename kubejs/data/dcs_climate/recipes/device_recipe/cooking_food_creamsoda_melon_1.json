@@ -1,0 +1,20 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "dcs_climate:meals/ice_creams"
+  },
+  {
+   "item": "dcs_climate:food/drink_soda_melon"
+  },
+  {
+   "tag": "forge:crops/cherry"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/creamsoda_melon",
+   "count": 1
+  }
+ ]
+}

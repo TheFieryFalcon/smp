@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/casserole_stuffing_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/casserole_stuffing_baked",
+   "count": 1
+  }
+ ]
+}

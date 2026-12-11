@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:dango_kinako",
+  "count": 2
+ },
+ "ingredients": [
   {
    "item": "reagenica:rice_dough"
   },
@@ -17,9 +22,21 @@
    "tag": "forge:soysauce"
   }
  ],
- "result": {
-  "item": "reagenica:dango_kinako",
-  "count": 2
- },
- "no_bowl": true
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

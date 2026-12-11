@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:tomato_soup",
+  "count": 2
+ },
+ "ingredients": [
   {
    "tag": "forge:crops/tomato"
   },
@@ -14,8 +19,21 @@
    "tag": "forge:wine"
   }
  ],
- "result": {
-  "item": "reagenica:tomato_soup",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

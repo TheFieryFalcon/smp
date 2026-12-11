@@ -1,45 +1,48 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:peppers_stuffed_with_meat",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:crops/greenpepper",
-   "count": 2
+   "tag": "forge:crops/greenpepper"
   },
   {
-   "tag": "forge:foods/meat/raw",
-   "count": 4
+   "tag": "forge:foods/meat/raw"
   },
   {
-   "tag": "forge:eggs",
-   "count": 2
+   "tag": "forge:eggs"
   },
   {
-   "tag": "forge:bread_crumbs",
-   "count": 3
-  },
-  {
-   "tag": "forge:salt",
-   "count": 2
-  },
-  {
-   "tag": "forge:ingredients/cow_milk",
-   "count": 2
+   "tag": "forge:bread_crumbs"
   },
   {
    "tag": "forge:ketchup"
   },
   {
    "tag": "forge:wine"
-  },
-  {
-   "tag": "forge:oil",
-   "count": 3
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:peppers_stuffed_with_meat",
-   "count": 2
-  }
+ "input_fluids": [
+  "forge:milk"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

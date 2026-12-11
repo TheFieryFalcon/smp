@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:milk"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/pack_milk",
+  "count": 1
+ }
+}

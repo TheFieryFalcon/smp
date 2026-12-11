@@ -1,5 +1,5 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
    "item": "reagenica:mizuna"
@@ -20,10 +20,8 @@
    "item": "minecraft:bowl"
   }
  ],
- "results": [
-  {
-   "item": "reagenica:fruit_salad",
-   "count": 2
-  }
- ]
+ "result": {
+  "item": "reagenica:fruit_salad",
+  "count": 2
+ }
 }

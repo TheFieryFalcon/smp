@@ -1,0 +1,23 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "tag": "forge:ingredients/vanilla_cured"
+  },
+  {
+   "item": "minecraft:milk_bucket"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/drink_milkshake",
+   "count": 3
+  }
+ ]
+}

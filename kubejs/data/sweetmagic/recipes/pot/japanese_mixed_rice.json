@@ -1,48 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:japanese_mixed_rice",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:soy_sauce",
-   "count": 2
+   "tag": "forge:soysauce"
   },
   {
-   "tag": "forge:cook/rice",
-   "count": 5
+   "tag": "forge:cook/rice"
   },
   {
-   "tag": "forge:raw_chicken",
-   "count": 2
+   "tag": "forge:raw_chicken"
   },
   {
    "tag": "forge:crops/carrot"
   },
   {
-   "tag": "forge:mushroom",
-   "count": 3
+   "tag": "forge:mushroom"
   },
   {
-   "tag": "forge:bonito_flakes",
-   "count": 2
-  },
-  {
-   "tag": "forge:wine",
-   "count": 2
-  },
-  {
-   "tag": "forge:water",
-   "count": 3
-  },
-  {
-   "tag": "forge:sugar"
-  },
-  {
-   "tag": "forge:salt"
+   "tag": "forge:bonito_flakes"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:japanese_mixed_rice",
-   "count": 2
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

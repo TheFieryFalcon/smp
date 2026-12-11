@@ -1,0 +1,36 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:fruit_wine",
+  "count": 4
+ },
+ "ingredients": [
+  {
+   "tag": "forge:fruit"
+  },
+  {
+   "tag": "forge:water"
+  },
+  {
+   "tag": "forge:sugar"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL",
+  "WARM"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

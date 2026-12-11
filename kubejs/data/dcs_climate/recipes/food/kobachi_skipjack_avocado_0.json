@@ -1,5 +1,5 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
    "tag": "quanpack:sashimi/blue"
@@ -20,10 +20,8 @@
    "tag": "forge:crops/lemon"
   }
  ],
- "results": [
-  {
-   "item": "dcs_climate:food/kobachi_skipjack_avocado",
-   "count": 3
-  }
- ]
+ "result": {
+  "item": "dcs_climate:food/kobachi_skipjack_avocado",
+  "count": 3
+ }
 }

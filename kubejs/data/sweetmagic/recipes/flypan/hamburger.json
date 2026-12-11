@@ -1,35 +1,45 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:hamburger",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:hamburg",
-   "count": 2
+   "tag": "forge:hamburg"
   },
   {
-   "tag": "forge:toast",
-   "count": 4
+   "tag": "forge:toast"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 2
+   "tag": "forge:crops/onion"
   },
   {
-   "tag": "forge:crops/lettuce",
-   "count": 2
+   "tag": "forge:crops/lettuce"
   },
   {
-   "tag": "forge:ingredients/cheese",
-   "count": 4
+   "tag": "forge:ingredients/cheese"
   },
   {
-   "tag": "forge:ketchup",
-   "count": 2
+   "tag": "forge:ketchup"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:hamburger",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

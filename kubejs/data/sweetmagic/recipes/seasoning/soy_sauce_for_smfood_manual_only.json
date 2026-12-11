@@ -1,0 +1,13 @@
+{
+ "type": "sweetmagic:seasoning_craft",
+ "food": {
+  "tag": "sweetmagic:soy_sauce_for_food"
+ },
+ "seasoning": {
+  "tag": "forge:soysauce"
+ },
+ "nbt": {
+  "key": "seasoning",
+  "value": "soy_sauce"
+ }
+}

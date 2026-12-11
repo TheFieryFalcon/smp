@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/bread_corn_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/bread_corn_baked",
+   "count": 1
+  }
+ ]
+}

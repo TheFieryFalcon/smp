@@ -1,0 +1,39 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:imokenpi",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:crops/sweetpotato"
+  },
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:water"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

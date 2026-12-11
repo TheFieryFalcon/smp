@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:pork_miso_grill",
+  "count": 2
+ },
+ "ingredients": [
   {
    "item": "minecraft:porkchop"
   },
@@ -17,8 +22,21 @@
    "tag": "forge:soysauce"
   }
  ],
- "result": {
-  "item": "reagenica:pork_miso_grill",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

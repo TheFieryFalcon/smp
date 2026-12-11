@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "seeding",
+ "ingredients": [
+  {
+   "tag": "quanpack:crops/sweet_potato"
+  },
+  {
+   "item": "dcs_climate:main/seeding_pot"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/cropblock_morningglory_rare"
+ }
+}

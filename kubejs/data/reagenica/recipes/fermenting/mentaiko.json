@@ -1,21 +1,30 @@
 {
- "type": "reagenica:fermentation",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "fermentation",
+ "result": {
+  "item": "reagenica:mentaiko",
+  "count": 1
+ },
+ "ingredients": [
   {
    "item": "reagenica:tarako"
   },
   {
-   "tag": "forge:salt"
+   "item": "reagenica:sodium_nitrite_food_additive"
   },
   {
-   "item": "reagenica:sodium_nitrite_food_additive"
+   "item": "dcs_climate:food/food_soysauce"
   }
  ],
- "input_fluid": {
-  "fluid": "reagenica:soy_sauce",
-  "amount": 50
- },
- "result_item": {
-  "item": "reagenica:mentaiko"
- }
+ "heat": [
+  "WARM",
+  "HOT"
+ ],
+ "hum": [
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "NORMAL"
+ ]
 }

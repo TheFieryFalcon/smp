@@ -3,10 +3,10 @@
  "category": "misc",
  "ingredients": [
   {
-   "item": "tofucraft:starch"
+   "tag": "forge:ingredients/starch"
   },
   {
-   "item": "tofucraft:bottle_soyoil"
+   "item": "dcs_climate:food/pack_plant_oil"
   },
   [
    {

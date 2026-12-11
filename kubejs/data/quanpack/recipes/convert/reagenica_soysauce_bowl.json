@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:soysauce_bowl"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_soysauce",
+  "count": 1
+ }
+}

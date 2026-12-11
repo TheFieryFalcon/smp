@@ -1,42 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:steamed_bun",
+  "count": 1
+ },
  "ingredients": [
   {
    "tag": "forge:crops/green_onion"
   },
   {
-   "tag": "forge:raw_pork",
-   "count": 2
+   "tag": "forge:raw_pork"
   },
   {
-   "tag": "forge:flour",
-   "count": 4
+   "tag": "forge:flour"
   },
   {
    "tag": "forge:wine"
   },
   {
-   "tag": "forge:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
-   "tag": "forge:water",
-   "count": 4
-  },
-  {
-   "tag": "forge:salt"
-  },
-  {
-   "tag": "forge:sugar"
-  },
-  {
-   "tag": "forge:oil",
-   "count": 2
+   "tag": "forge:oil"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:steamed_bun",
-   "count": 2
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

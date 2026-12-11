@@ -1,8 +1,8 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
-   "item": "reagenica:rice_vinegar"
+   "item": "dcs_climate:food/food_vinegar"
   },
   {
    "item": "minecraft:sugar"
@@ -11,10 +11,8 @@
    "item": "reagenica:gohan"
   }
  ],
- "results": [
-  {
-   "item": "reagenica:sumeshi",
-   "count": 1
-  }
- ]
+ "result": {
+  "item": "reagenica:sumeshi",
+  "count": 1
+ }
 }

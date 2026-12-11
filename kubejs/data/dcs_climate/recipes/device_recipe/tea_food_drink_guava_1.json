@@ -1,0 +1,20 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/guava"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/drink_guava",
+   "count": 3
+  }
+ ]
+}

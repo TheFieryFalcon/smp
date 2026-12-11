@@ -1,0 +1,33 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "minecraft:sweet_berries",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:berries"
+  },
+  {
+   "tag": "forge:dyes/purple"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL",
+  "WARM"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

@@ -1,42 +1,48 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:hotcake",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:vannila_essence",
-   "count": 8
+   "tag": "forge:vannila_essence"
   },
   {
-   "tag": "forge:flour",
-   "count": 8
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:eggs",
-   "count": 4
+   "tag": "forge:eggs"
   },
   {
-   "tag": "forge:butter",
-   "count": 2
+   "tag": "forge:butter"
   },
   {
-   "tag": "forge:ingredients/cow_milk",
-   "count": 2
-  },
-  {
-   "tag": "forge:oil",
-   "count": 2
+   "tag": "forge:oil"
   },
   {
    "tag": "forge:honey"
-  },
-  {
-   "tag": "forge:sugar",
-   "count": 3
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:hotcake",
-   "count": 2
-  }
+ "input_fluids": [
+  "forge:milk"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

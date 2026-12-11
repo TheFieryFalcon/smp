@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "minecraft:mushroom_stew",
+  "count": 1
+ },
+ "ingredients": [
   {
    "item": "minecraft:red_mushroom"
   },
@@ -14,8 +19,21 @@
    "tag": "forge:wine"
   }
  ],
- "result": {
-  "item": "minecraft:mushroom_stew",
-  "count": 1
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

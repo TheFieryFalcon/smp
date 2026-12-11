@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/casserole_moussaka_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/casserole_moussaka_baked",
+   "count": 1
+  }
+ ]
+}

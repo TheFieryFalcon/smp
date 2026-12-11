@@ -1,5 +1,5 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
    "tag": "forge:ingredients/raw_beef"
@@ -14,10 +14,8 @@
    "tag": "forge:crops/herbs"
   }
  ],
- "results": [
-  {
-   "item": "dcs_climate:food/large_bowl_carpaccio",
-   "count": 1
-  }
- ]
+ "result": {
+  "item": "dcs_climate:food/large_bowl_carpaccio",
+  "count": 1
+ }
 }

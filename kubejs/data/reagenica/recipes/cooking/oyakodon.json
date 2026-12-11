@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "quanpack:oyako_topping",
+  "count": 2
+ },
+ "ingredients": [
   {
    "item": "minecraft:egg"
   },
@@ -8,7 +13,7 @@
    "item": "minecraft:chicken"
   },
   {
-   "item": "reagenica:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "item": "reagenica:mirin"
@@ -20,9 +25,21 @@
    "tag": "reagenica:onions"
   }
  ],
- "result": {
-  "item": "quanpack:oyako_topping",
-  "count": 2
- },
- "no_bowl": true
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

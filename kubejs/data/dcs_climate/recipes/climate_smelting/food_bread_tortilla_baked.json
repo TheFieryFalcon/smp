@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/bread_tortilla_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/bread_tortilla_baked",
+   "count": 1
+  }
+ ]
+}

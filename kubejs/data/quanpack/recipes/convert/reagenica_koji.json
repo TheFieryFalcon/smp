@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:koji"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_koji",
+  "count": 1
+ }
+}

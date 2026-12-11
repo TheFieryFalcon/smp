@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:fig_and_meat_saute",
+  "count": 2
+ },
+ "ingredients": [
   {
    "tag": "reagenica:meats"
   },
@@ -17,8 +22,21 @@
    "tag": "forge:butter"
   }
  ],
- "result": {
-  "item": "reagenica:fig_and_meat_saute",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

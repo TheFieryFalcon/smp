@@ -1,0 +1,36 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:salt_popcorn",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:crops/corn"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:salt"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

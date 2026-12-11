@@ -1,26 +1,39 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:sweet_azuki_bean_soup",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:crops/adzukibeans",
-   "count": 6
+   "tag": "forge:crops/adzukibeans"
   },
   {
-   "tag": "forge:rice_cake",
-   "count": 3
+   "tag": "forge:rice_cake"
   },
   {
    "tag": "forge:salt"
   },
   {
-   "tag": "forge:water",
-   "count": 4
+   "tag": "forge:water"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:sweet_azuki_bean_soup",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

@@ -1,14 +1,16 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:ginkgo_gohan",
+  "count": 2
+ },
+ "ingredients": [
   {
    "tag": "forge:foods/boiled_rice"
   },
   {
-   "tag": "forge:foods/boiled_rice"
-  },
-  {
-   "item": "reagenica:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "item": "reagenica:roasted_ginkgo"
@@ -17,8 +19,21 @@
    "item": "tofucraft:bottle_dashi"
   }
  ],
- "result": {
-  "item": "reagenica:ginkgo_gohan",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

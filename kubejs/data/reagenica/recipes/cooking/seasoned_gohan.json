@@ -1,11 +1,16 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:seasoned_gohan",
+  "count": 2
+ },
+ "ingredients": [
   {
    "tag": "forge:foods/boiled_rice"
   },
   {
-   "item": "reagenica:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "item": "reagenica:mirin"
@@ -15,13 +20,23 @@
   },
   {
    "item": "minecraft:chicken"
-  },
-  {
-   "tag": "forge:soysauce"
   }
  ],
- "result": {
-  "item": "reagenica:seasoned_gohan",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

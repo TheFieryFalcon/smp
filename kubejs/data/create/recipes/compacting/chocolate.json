@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "create:bar_of_chocolate"
+  }
+ ],
+ "result": {
+  "item": "create:bar_of_chocolate",
+  "count": 1
+ }
+}

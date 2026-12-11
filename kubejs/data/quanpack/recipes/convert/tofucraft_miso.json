@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "tofucraft:miso"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_miso",
+  "count": 1
+ }
+}

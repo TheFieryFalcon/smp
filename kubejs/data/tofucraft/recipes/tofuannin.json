@@ -9,7 +9,7 @@
    "item": "tofucraft:kyoninso"
   },
   {
-   "item": "tofucraft:gelatin"
+   "tag": "forge:gelatin"
   },
   {
    "tag": "forge:ingredients/cow_milk"

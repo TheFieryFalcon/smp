@@ -1,5 +1,10 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/crepe_cream",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "dcs_climate:food/crepe_baked"
@@ -8,10 +13,21 @@
    "tag": "forge:ingredients/custard"
   }
  ],
- "result": [
-  {
-   "item": "dcs_climate:food/crepe_cream",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

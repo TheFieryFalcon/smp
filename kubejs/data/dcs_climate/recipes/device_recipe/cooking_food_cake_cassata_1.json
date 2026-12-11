@@ -1,0 +1,26 @@
+{
+ "type": "sweetmagic:freezer_craft",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/cheese"
+  },
+  {
+   "tag": "forge:crops/berries"
+  },
+  {
+   "tag": "forge:crops/all_grapes"
+  },
+  {
+   "tag": "forge:crops/peach"
+  },
+  {
+   "tag": "forge:crops/nuts"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/cake_cassata",
+   "count": 1
+  }
+ ]
+}

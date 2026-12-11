@@ -1,42 +1,48 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:dumpling",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
-   "tag": "forge:crops/green_onion",
-   "count": 4
+   "tag": "forge:crops/green_onion"
   },
   {
-   "tag": "forge:crops/cabbage",
-   "count": 2
+   "tag": "forge:crops/cabbage"
   },
   {
-   "tag": "forge:raw_pork",
-   "count": 2
+   "tag": "forge:raw_pork"
   },
   {
-   "tag": "forge:flour",
-   "count": 4
+   "tag": "forge:flour"
   },
   {
    "tag": "forge:wine"
-  },
-  {
-   "tag": "forge:water"
-  },
-  {
-   "tag": "forge:salt"
-  },
-  {
-   "tag": "forge:oil"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:dumpling",
-   "count": 2
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

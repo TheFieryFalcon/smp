@@ -1,0 +1,39 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:kiritanpo",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:cook/rice"
+  },
+  {
+   "tag": "forge:water"
+  },
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "minecraft:stick"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

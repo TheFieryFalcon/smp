@@ -1,42 +1,48 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:salad_mixoil",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:crops/cabbage",
-   "count": 4
+   "tag": "forge:crops/cabbage"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 3
+   "tag": "forge:crops/onion"
   },
   {
-   "tag": "forge:crops/carrot",
-   "count": 2
+   "tag": "forge:crops/carrot"
   },
   {
    "tag": "forge:vegetables"
   },
   {
-   "tag": "forge:foods/meat/raw",
-   "count": 2
+   "tag": "forge:foods/meat/raw"
   },
   {
-   "tag": "forge:soy_sauce",
-   "count": 1
-  },
-  {
-   "tag": "forge:wine",
-   "count": 2
-  },
-  {
-   "tag": "forge:oil",
-   "count": 2
+   "tag": "forge:soysauce"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:salad_mixoil",
-   "count": 1
-  }
+ "input_fluids": [
+  "forge:plant_oil"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

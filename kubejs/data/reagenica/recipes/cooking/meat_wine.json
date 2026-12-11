@@ -1,11 +1,16 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:meat_wine",
+  "count": 2
+ },
+ "ingredients": [
   {
    "tag": "reagenica:meats"
   },
   {
-   "item": "reagenica:wine"
+   "item": "dcs_climate:food/bottle_wine"
   },
   {
    "tag": "forge:butter"
@@ -17,8 +22,21 @@
    "tag": "reagenica:onions"
   }
  ],
- "result": {
-  "item": "reagenica:meat_wine",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

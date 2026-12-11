@@ -1,5 +1,5 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
    "tag": "quanpack:sashimi"
@@ -17,10 +17,8 @@
    "tag": "forge:crops/lemon"
   }
  ],
- "results": [
-  {
-   "item": "dcs_climate:food/kobachi_poisson_cru",
-   "count": 3
-  }
- ]
+ "result": {
+  "item": "dcs_climate:food/kobachi_poisson_cru",
+  "count": 3
+ }
 }

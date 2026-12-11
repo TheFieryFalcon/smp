@@ -1,0 +1,23 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/herbs"
+  },
+  {
+   "tag": "forge:crops/citrus"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/drink_soda_blue",
+   "count": 3
+  }
+ ]
+}

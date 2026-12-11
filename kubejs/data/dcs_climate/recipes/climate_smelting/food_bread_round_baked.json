@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "tag": "forge:dough"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/bread_round_baked",
+   "count": 1
+  }
+ ]
+}

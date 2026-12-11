@@ -1,5 +1,10 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:pumpkin_nituke",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "minecraft:pumpkin"
@@ -11,10 +16,21 @@
    "item": "minecraft:sugar"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:pumpkin_nituke",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

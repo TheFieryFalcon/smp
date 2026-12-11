@@ -1,0 +1,8 @@
+{
+ "type": "horsepowered:drying",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

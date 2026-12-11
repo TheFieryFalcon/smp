@@ -1,0 +1,25 @@
+{
+ "type": "sweetmagic:pedal_craft",
+ "ingredients": [
+  {
+   "tag": "quanpack:crops/snowdrop",
+   "count": 16
+  },
+  {
+   "item": "sweetmagic:alternative_ingot"
+  },
+  {
+   "item": "sweetmagic:magic_meal",
+   "count": 3
+  },
+  {
+   "item": "minecraft:flower_pot"
+  }
+ ],
+ "result": [
+  {
+   "item": "sweetmagic:snowdrop_pot",
+   "mf": 15000
+  }
+ ]
+}

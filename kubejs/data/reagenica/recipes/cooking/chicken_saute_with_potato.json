@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:chicken_saute_with_potato",
+  "count": 2
+ },
+ "ingredients": [
   {
    "item": "minecraft:chicken"
   },
@@ -8,20 +13,33 @@
    "item": "minecraft:potato"
   },
   {
-   "item": "reagenica:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "item": "reagenica:mirin"
   },
   {
-   "item": "reagenica:cooking_sake"
+   "item": "dcs_climate:food/bottle_sake"
   },
   {
    "tag": "forge:butter"
   }
  ],
- "result": {
-  "item": "reagenica:chicken_saute_with_potato",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

@@ -1,16 +1,19 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:french_toast",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:toast",
-   "count": 4
+   "tag": "forge:toast"
   },
   {
    "tag": "forge:butter"
   },
   {
-   "tag": "forge:eggs",
-   "count": 2
+   "tag": "forge:eggs"
   },
   {
    "tag": "forge:ingredients/cow_milk"
@@ -19,10 +22,21 @@
    "item": "minecraft:sugar"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:french_toast",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

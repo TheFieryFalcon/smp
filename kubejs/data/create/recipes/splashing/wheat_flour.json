@@ -1,0 +1,8 @@
+{
+ "type": "create:splashing",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:soy_soup",
+  "count": 3
+ },
+ "ingredients": [
+  {
+   "tag": "forge:miso"
+  },
+  {
+   "tag": "forge:crops/onion"
+  },
+  {
+   "tag": "forge:crops/japanese_radish"
+  },
+  {
+   "tag": "forge:seaweed"
+  },
+  {
+   "tag": "forge:bonito_flakes"
+  },
+  {
+   "tag": "forge:water"
+  }
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

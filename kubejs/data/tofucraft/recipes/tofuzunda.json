@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "tofucraft:zunda"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "tag": "forge:ingredients/starch"
+  },
+  {
+   "item": "tofucraft:bottle_dashi"
+  }
+ ],
+ "result": {
+  "item": "tofucraft:tofuzunda"
+ }
+}

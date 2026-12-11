@@ -2,13 +2,13 @@
  "type": "sweetmagic:oven_craft",
  "ingredients": [
   {
-   "item": "reagenica:dough"
+   "tag": "forge:dough"
   },
   {
    "tag": "forge:crops/tomato"
   },
   {
-   "item": "reagenica:milk"
+   "item": "dcs_climate:food/pack_milk"
   },
   {
    "tag": "forge:ingredients/cheese"

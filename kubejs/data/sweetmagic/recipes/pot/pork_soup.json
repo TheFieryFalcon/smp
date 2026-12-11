@@ -1,16 +1,19 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:pork_soup",
+  "count": 1
+ },
  "ingredients": [
   {
    "tag": "forge:raw_pork"
   },
   {
-   "tag": "forge:miso",
-   "count": 3
+   "tag": "forge:miso"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 2
+   "tag": "forge:crops/onion"
   },
   {
    "tag": "forge:crops/japanese_radish"
@@ -19,18 +22,27 @@
    "tag": "forge:crops/carrot"
   },
   {
-   "tag": "forge:bonito_flakes",
-   "count": 2
-  },
-  {
-   "tag": "forge:water",
-   "count": 4
+   "tag": "forge:bonito_flakes"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:pork_soup",
-   "count": 2
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

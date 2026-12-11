@@ -1,9 +1,10 @@
 {
- "type": "tofucraft:tofu_pot_shapeless",
- "category": "meal",
- "cook_time": 400,
- "exp": 0.6,
- "fluid": [],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:nanban",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "minecraft:chicken"
@@ -15,22 +16,30 @@
    "tag": "forge:crops/wheat"
   },
   {
-   "item": "minecraft:bowl"
-  },
-  {
    "tag": "forge:soysauce"
   },
   {
    "item": "minecraft:sugar"
   },
   {
-   "item": "tofucraft:chili"
-  },
-  {
-   "tag": "forge:soysauce"
+   "tag": "quanpack:crops/chili"
   }
  ],
- "result": {
-  "item": "tofucraft:nanban"
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

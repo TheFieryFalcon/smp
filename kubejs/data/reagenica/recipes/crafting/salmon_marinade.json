@@ -1,8 +1,8 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
-   "item": "reagenica:fruit_vinegar"
+   "item": "dcs_climate:food/food_vinegar"
   },
   {
    "tag": "quanpack:sashimi/salmon"
@@ -17,10 +17,8 @@
    "item": "minecraft:bowl"
   }
  ],
- "results": [
-  {
-   "item": "reagenica:salmon_marinade",
-   "count": 2
-  }
- ]
+ "result": {
+  "item": "reagenica:salmon_marinade",
+  "count": 2
+ }
 }

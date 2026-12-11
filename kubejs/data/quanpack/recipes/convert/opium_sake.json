@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "opium:sake"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/bottle_sake",
+  "count": 1
+ }
+}

@@ -3,7 +3,7 @@
  "category": "misc",
  "ingredients": [
   {
-   "item": "urushi:shrimp"
+   "tag": "quanpack:crops/shrimp"
   },
   {
    "item": "urushi:syari"

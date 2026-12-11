@@ -1,31 +1,42 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:red_bean_dango",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:crops/adzukibeans",
-   "count": 6
+   "tag": "forge:crops/adzukibeans"
   },
   {
-   "tag": "forge:flour",
-   "count": 6
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:salt",
-   "count": 3
+   "tag": "forge:salt"
   },
   {
-   "tag": "forge:water",
-   "count": 5
+   "tag": "forge:water"
   },
   {
-   "item": "minecraft:stick",
-   "count": 2
+   "item": "minecraft:stick"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:red_bean_dango",
-   "count": 2
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

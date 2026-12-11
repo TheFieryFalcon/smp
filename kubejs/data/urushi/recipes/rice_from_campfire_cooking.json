@@ -1,9 +1,0 @@
-{
- "type": "minecraft:campfire_cooking",
- "ingredient": {
-  "tag": "forge:foods/boiled_rice"
- },
- "result": "urushi:rice",
- "experience": 0.35,
- "cookingtime": 600
-}

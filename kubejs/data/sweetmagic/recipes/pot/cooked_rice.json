@@ -1,19 +1,33 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:cooked_rice",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:foods/boiled_rice",
-   "count": 4
+   "tag": "forge:foods/boiled_rice"
   },
   {
-   "tag": "forge:water",
-   "count": 2
+   "tag": "forge:water"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:cooked_rice",
-   "count": 3
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

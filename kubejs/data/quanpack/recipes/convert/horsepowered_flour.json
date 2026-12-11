@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "horsepowered:flour"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_wheat",
+  "count": 1
+ }
+}

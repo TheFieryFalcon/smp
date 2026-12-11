@@ -1,43 +1,8 @@
 {
  "type": "dcs_climate:device_recipe",
- "group": "cooking",
- "result": {
-  "item": "tofucraft:nikujaga",
-  "count": 1
- },
- "ingredients": [
+ "conditions": [
   {
-   "tag": "forge:soysauce"
-  },
-  {
-   "item": "tofucraft:bottle_dashi"
-  },
-  {
-   "tag": "forge:ingredients/sugars"
-  },
-  {
-   "tag": "forge:crops/potato"
-  },
-  {
-   "tag": "forge:crops/carrot"
-  },
-  {
-   "tag": "forge:ingredients/raw_beef"
+   "type": "forge:false"
   }
- ],
- "heat": [
-  "BOIL",
-  "OVEN"
- ],
- "hum": [
-  "DRY",
-  "NORMAL",
-  "WET"
- ],
- "air": [
-  "TIGHT",
-  "NORMAL",
-  "FLOW",
-  "WIND"
  ]
 }

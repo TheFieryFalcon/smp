@@ -1,0 +1,51 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "mill",
+ "result": {
+  "item": "dcs_climate:food/food_wheat",
+  "count": 1
+ },
+ "secondary": {
+  "item": "dcs_climate:food/food_wheat",
+  "count": 2
+ },
+ "secondary_rate": 25,
+ "tertiary": {
+  "item": "minecraft:wheat_seeds",
+  "count": 1
+ },
+ "tertiary_rate": 25,
+ "ingredients": [
+  {
+   "item": "minecraft:wheat"
+  }
+ ],
+ "heat": [
+  "ABSOLUTE",
+  "CRYOGENIC",
+  "FROSTBITE",
+  "COLD",
+  "COOL",
+  "NORMAL",
+  "WARM",
+  "HOT",
+  "BOIL",
+  "OVEN",
+  "KILN",
+  "SMELTING",
+  "UHT",
+  "INFERNO"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

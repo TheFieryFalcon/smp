@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/tart_quiche_cod_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/tart_quiche_cod_baked",
+   "count": 1
+  }
+ ]
+}

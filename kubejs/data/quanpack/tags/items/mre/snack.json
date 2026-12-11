@@ -354,10 +354,6 @@
    "required": false
   },
   {
-   "id": "tofucraft:pudding",
-   "required": false
-  },
-  {
    "id": "tofucraft:pudding_soymilk",
    "required": false
   },

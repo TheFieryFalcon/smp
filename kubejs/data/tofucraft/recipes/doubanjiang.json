@@ -3,7 +3,7 @@
  "category": "misc",
  "ingredients": [
   {
-   "item": "tofucraft:chili"
+   "tag": "quanpack:crops/chili"
   },
   {
    "tag": "forge:crops/wheat"

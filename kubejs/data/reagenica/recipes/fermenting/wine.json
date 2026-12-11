@@ -1,0 +1,8 @@
+{
+ "type": "reagenica:fermentation",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

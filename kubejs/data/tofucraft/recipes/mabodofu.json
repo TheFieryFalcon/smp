@@ -1,26 +1,19 @@
 {
- "type": "tofucraft:tofu_pot_shapeless",
- "category": "meal",
- "cook_time": 400,
- "exp": 0.6,
- "fluid": [],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:mabodofu",
+  "count": 1
+ },
  "ingredients": [
-  [
-   {
-    "tag": "forge:tofu"
-   },
-   {
-    "tag": "forge:tofu"
-   }
-  ],
   {
-   "item": "tofucraft:starch"
+   "tag": "forge:tofu"
+  },
+  {
+   "tag": "forge:ingredients/starch"
   },
   {
    "item": "minecraft:porkchop"
-  },
-  {
-   "item": "minecraft:bowl"
   },
   {
    "tag": "forge:soysauce"
@@ -32,7 +25,21 @@
    "tag": "forge:butter"
   }
  ],
- "result": {
-  "item": "tofucraft:mabodofu"
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

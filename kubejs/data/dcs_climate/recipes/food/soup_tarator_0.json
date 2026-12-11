@@ -1,5 +1,5 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
    "tag": "forge:ingredients/yogult"
@@ -20,10 +20,8 @@
    "tag": "forge:ingredients/plant_oil"
   }
  ],
- "results": [
-  {
-   "item": "dcs_climate:food/soup_tarator",
-   "count": 3
-  }
- ]
+ "result": {
+  "item": "dcs_climate:food/soup_tarator",
+  "count": 3
+ }
 }

@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/stick_eggplant_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/stick_eggplant_cooked",
+   "count": 1
+  }
+ ]
+}

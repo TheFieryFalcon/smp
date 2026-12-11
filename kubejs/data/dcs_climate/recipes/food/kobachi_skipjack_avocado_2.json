@@ -1,5 +1,5 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
    "tag": "quanpack:sashimi/blue"
@@ -17,10 +17,8 @@
    "tag": "forge:ingredients/soysauce"
   }
  ],
- "results": [
-  {
-   "item": "dcs_climate:food/kobachi_skipjack_avocado",
-   "count": 3
-  }
- ]
+ "result": {
+  "item": "dcs_climate:food/kobachi_skipjack_avocado",
+  "count": 3
+ }
 }

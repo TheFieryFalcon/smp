@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "tofucraft:tofufried"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_oage",
+  "count": 1
+ }
+}

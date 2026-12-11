@@ -1,6 +1,11 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:sausage",
+  "count": 4
+ },
+ "ingredients": [
   {
    "tag": "reagenica:meats"
   },
@@ -9,14 +14,23 @@
   },
   {
    "tag": "forge:salt"
-  },
-  {
-   "tag": "forge:salt"
   }
  ],
- "result": {
-  "item": "reagenica:sausage",
-  "count": 4
- },
- "no_bowl": true
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

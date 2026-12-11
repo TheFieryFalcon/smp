@@ -1,50 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:sukiyaki",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:raw_beef",
-   "count": 4
+   "tag": "forge:raw_beef"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 3
+   "tag": "forge:crops/onion"
   },
   {
-   "tag": "forge:crops/lettuce",
-   "count": 2
+   "tag": "forge:crops/lettuce"
   },
   {
-   "tag": "forge:crops/green_onion",
-   "count": 3
+   "tag": "forge:crops/green_onion"
   },
   {
-   "tag": "forge:mushroom",
-   "count": 3
+   "tag": "forge:mushroom"
   },
   {
-   "tag": "forge:eggs",
-   "count": 4
-  },
-  {
-   "tag": "forge:soy_sauce",
-   "count": 4
-  },
-  {
-   "tag": "forge:wine",
-   "count": 3
-  },
-  {
-   "tag": "forge:oil"
-  },
-  {
-   "tag": "forge:sugar",
-   "count": 4
+   "tag": "forge:soysauce"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:sukiyaki",
-   "count": 3
-  }
+ "input_fluids": [
+  "forge:plant_oil"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

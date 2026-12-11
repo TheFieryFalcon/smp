@@ -1,12 +1,16 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:miso_cheese_dengaku",
+  "count": 1
+ },
  "ingredients": [
   {
    "tag": "forge:miso"
   },
   {
-   "item": "tofucraft:soy_cheese",
-   "count": 2
+   "item": "tofucraft:soy_cheese"
   },
   {
    "tag": "forge:tofu"
@@ -15,10 +19,21 @@
    "item": "minecraft:stick"
   }
  ],
- "result": [
-  {
-   "item": "tofucraft:miso_cheese_dengaku",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

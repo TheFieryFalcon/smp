@@ -1,5 +1,10 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:meatwrapped_yuba",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "minecraft:chicken"
@@ -8,10 +13,21 @@
    "item": "tofucraft:yuba"
   }
  ],
- "result": [
-  {
-   "item": "tofucraft:meatwrapped_yuba",
-   "count": 1
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

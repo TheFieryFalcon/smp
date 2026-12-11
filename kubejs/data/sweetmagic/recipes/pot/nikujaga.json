@@ -1,17 +1,19 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:nikujaga",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:crops/potato",
-   "count": 4
+   "tag": "forge:crops/potato"
   },
   {
-   "tag": "forge:crops/carrot",
-   "count": 2
+   "tag": "forge:crops/carrot"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 2
+   "tag": "forge:crops/onion"
   },
   {
    "tag": "forge:crops/greenbeans"
@@ -20,25 +22,27 @@
    "tag": "forge:raw_beef"
   },
   {
-   "tag": "forge:soy_sauce",
-   "count": 2
-  },
-  {
-   "tag": "forge:wine",
-   "count": 2
-  },
-  {
-   "tag": "forge:water",
-   "count": 3
-  },
-  {
-   "tag": "forge:salt"
+   "tag": "forge:soysauce"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:nikujaga",
-   "count": 2
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

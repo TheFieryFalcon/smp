@@ -1,21 +1,19 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:fruit_crepe",
+  "count": 3
+ },
  "ingredients": [
   {
-   "tag": "forge:flour",
-   "count": 4
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:fruit",
-   "count": 3
+   "tag": "forge:fruit"
   },
   {
-   "tag": "forge:fruit",
-   "count": 3
-  },
-  {
-   "tag": "forge:eggs",
-   "count": 2
+   "tag": "forge:eggs"
   },
   {
    "tag": "forge:cream"
@@ -25,19 +23,26 @@
   },
   {
    "tag": "forge:ingredients/cow_milk"
-  },
-  {
-   "tag": "forge:water"
-  },
-  {
-   "tag": "forge:sugar",
-   "count": 3
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:fruit_crepe",
-   "count": 9
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

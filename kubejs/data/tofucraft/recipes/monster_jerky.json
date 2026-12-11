@@ -1,27 +1,33 @@
 {
- "type": "tofucraft:tofu_pot_shapeless",
- "category": "fast_food",
- "cook_time": 340,
- "exp": 0.1,
- "fluid": [],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:monster_jerky",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "minecraft:rotten_flesh"
   },
   {
    "tag": "forge:salt"
-  },
-  {
-   "tag": "forge:salt"
-  },
-  {
-   "tag": "forge:salt"
-  },
-  {
-   "tag": "forge:salt"
   }
  ],
- "result": {
-  "item": "tofucraft:monster_jerky"
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

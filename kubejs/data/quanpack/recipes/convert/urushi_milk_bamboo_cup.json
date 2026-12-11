@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "urushi:milk_bamboo_cup"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/pack_milk",
+  "count": 1
+ }
+}

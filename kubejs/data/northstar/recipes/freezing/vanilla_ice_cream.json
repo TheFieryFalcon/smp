@@ -1,0 +1,8 @@
+{
+ "type": "northstar:freezing",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

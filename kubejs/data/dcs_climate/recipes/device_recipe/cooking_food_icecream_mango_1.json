@@ -1,0 +1,23 @@
+{
+ "type": "sweetmagic:freezer_craft",
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/creams"
+  },
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "tag": "forge:ingredients/sugars"
+  },
+  {
+   "tag": "forge:crops/mango"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/icecream_mango",
+   "count": 1
+  }
+ ]
+}

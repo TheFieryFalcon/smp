@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/stick_offal_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/stick_offal_cooked",
+   "count": 1
+  }
+ ]
+}

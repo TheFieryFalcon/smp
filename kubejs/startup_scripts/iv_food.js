@@ -26,10 +26,10 @@ ItemEvents.modification(event => {
 
 ForgeEvents.onEvent('net.minecraftforge.event.TagsUpdatedEvent', event => {
   try {
-    let mreDef = Item.of(MRE).item.getWrappedItem().definition
+    var mreDef = Item.of(MRE).item.getWrappedItem().definition
     mreDef.food.hungerAmount = MRE_FOOD[0]
     mreDef.food.saturationAmount = MRE_FOOD[1]
-    let mreMaterials = mreDef.general.materialLists.get(0)
+    var mreMaterials = mreDef.general.materialLists.get(0)
     mreMaterials.clear()
     MRE_MATERIALS.forEach(m => mreMaterials.add(m))
     console.info('iv_food.js: MRE set to ' + mreDef.food.hungerAmount + '/' + mreDef.food.saturationAmount + ', materials ' + mreMaterials)
@@ -42,18 +42,18 @@ ForgeEvents.onEvent('net.minecraftforge.event.TagsUpdatedEvent', event => {
 ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingEntityUseItemEvent$Finish', event => {
   try {
     if (String(event.getItem().id) !== MRE) return
-    const eaten = event.getItem()
-    const bag = eaten.copy()
+    var eaten = event.getItem()
+    var bag = eaten.copy()
     bag.setCount(1)
-    const used = bag.getDamageValue() + 1
-    const opened = used >= MRE_USES ? Item.empty : bag
+    var used = bag.getDamageValue() + 1
+    var opened = used >= MRE_USES ? Item.empty : bag
     if (used < MRE_USES) bag.setDamageValue(used)
     if (eaten.getCount() > 1) {
       // an old stacked pile (from before MREs had uses): the rest stays sealed, the opened bag goes to the inventory
-      const rest = eaten.copy()
+      var rest = eaten.copy()
       rest.setCount(eaten.getCount() - 1)
       event.setResultStack(rest)
-      const entity = event.getEntity()
+      var entity = event.getEntity()
       if (!opened.isEmpty() && !entity.level().isClientSide() && entity.isPlayer()) entity.give(opened)
     } else {
       event.setResultStack(opened)

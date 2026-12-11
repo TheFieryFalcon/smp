@@ -1,5 +1,5 @@
 {
- "type": "create:mixing",
+ "type": "minecraft:crafting_shapeless",
  "ingredients": [
   {
    "tag": "quanpack:sashimi/blue"
@@ -14,10 +14,8 @@
    "tag": "forge:ingredients/miso"
   }
  ],
- "results": [
-  {
-   "item": "dcs_climate:food/kobachi_namerou",
-   "count": 3
-  }
- ]
+ "result": {
+  "item": "dcs_climate:food/kobachi_namerou",
+  "count": 3
+ }
 }

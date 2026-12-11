@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:wine"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/bottle_wine",
+  "count": 1
+ }
+}

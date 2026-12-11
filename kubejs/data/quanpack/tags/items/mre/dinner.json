@@ -114,7 +114,7 @@
    "required": false
   },
   {
-   "id": "reagenica:chikuzenni",
+   "id": "dcs_climate:food/kobachi_tikuzen",
    "required": false
   },
   {
@@ -150,7 +150,7 @@
    "required": false
   },
   {
-   "id": "reagenica:nikujaga",
+   "id": "sweetmagic:nikujaga",
    "required": false
   },
   {
@@ -174,15 +174,11 @@
    "required": false
   },
   {
-   "id": "sweetmagic:nikujaga",
-   "required": false
-  },
-  {
    "id": "sweetmagic:stew",
    "required": false
   },
   {
-   "id": "tofucraft:sukiyaki",
+   "id": "sweetmagic:sukiyaki",
    "required": false
   },
   {

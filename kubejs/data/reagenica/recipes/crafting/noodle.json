@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:dough"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_noodle_wheat",
+  "count": 1
+ }
+}

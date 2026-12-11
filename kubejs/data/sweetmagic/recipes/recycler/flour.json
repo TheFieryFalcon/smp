@@ -1,0 +1,30 @@
+{
+ "type": "sweetmagic:recycler_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/wheat"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/food_wheat",
+   "count": 3
+  },
+  {
+   "item": "dcs_climate:food/food_wheat",
+   "chance": 0.8
+  },
+  {
+   "item": "dcs_climate:food/food_wheat",
+   "chance": 0.4
+  },
+  {
+   "item": "dcs_climate:food/food_wheat",
+   "chance": 0.2
+  },
+  {
+   "item": "sweetmagic:plant_chips",
+   "chance": 0.35
+  }
+ ]
+}

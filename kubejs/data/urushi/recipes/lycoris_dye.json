@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "quanpack:crops/lycori"
+  }
+ ],
+ "result": {
+  "item": "minecraft:red_dye"
+ }
+}

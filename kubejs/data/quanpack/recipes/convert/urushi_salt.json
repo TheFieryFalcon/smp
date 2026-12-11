@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "urushi:salt"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:main/dust_salt",
+  "count": 1
+ }
+}

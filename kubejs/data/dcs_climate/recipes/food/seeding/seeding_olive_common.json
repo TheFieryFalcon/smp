@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "seeding",
+ "ingredients": [
+  {
+   "tag": "quanpack:crops/olive"
+  },
+  {
+   "item": "dcs_climate:main/seeding_pot"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/sapling_olive_common"
+ }
+}

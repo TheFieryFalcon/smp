@@ -1,47 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:yule_log",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:cream",
-   "count": 6
+   "tag": "forge:cream"
   },
   {
-   "tag": "forge:crops/strawberry",
-   "count": 4
+   "tag": "forge:crops/strawberry"
   },
   {
-   "tag": "forge:flour",
-   "count": 4
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:cocoa_powder",
-   "count": 8
+   "tag": "forge:cocoa_powder"
   },
   {
-   "tag": "forge:eggs",
-   "count": 4
+   "tag": "forge:eggs"
   },
   {
-   "tag": "forge:butter",
-   "count": 3
-  },
-  {
-   "tag": "forge:oil",
-   "count": 4
-  },
-  {
-   "tag": "forge:ingredients/cow_milk",
-   "count": 2
-  },
-  {
-   "tag": "forge:sugar",
-   "count": 4
+   "tag": "forge:butter"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:yule_log",
-   "count": 8
-  }
+ "input_fluids": [
+  "forge:milk"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

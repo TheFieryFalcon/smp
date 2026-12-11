@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "reagenica:mayonnaise"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_mayonnaise",
+  "count": 1
+ }
+}

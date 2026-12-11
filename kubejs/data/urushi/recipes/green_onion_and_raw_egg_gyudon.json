@@ -6,7 +6,7 @@
    "item": "minecraft:egg"
   },
   {
-   "item": "urushi:green_onion_crop"
+   "tag": "quanpack:crops/green_onion"
   },
   {
    "item": "urushi:gyudon"

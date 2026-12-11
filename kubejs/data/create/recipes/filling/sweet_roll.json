@@ -1,17 +1,8 @@
 {
  "type": "create:filling",
- "ingredients": [
+ "conditions": [
   {
-   "tag": "forge:foods/bread"
-  },
-  {
-   "amount": 250,
-   "fluidTag": "forge:milk"
-  }
- ],
- "results": [
-  {
-   "item": "create:sweet_roll"
+   "type": "forge:false"
   }
  ]
 }

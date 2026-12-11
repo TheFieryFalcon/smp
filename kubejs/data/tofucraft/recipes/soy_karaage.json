@@ -1,9 +1,10 @@
 {
- "type": "tofucraft:tofu_pot_shapeless",
- "category": "meal",
- "cook_time": 300,
- "exp": 0.5,
- "fluid": [],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:soy_karaage",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "tofucraft:soymeat"
@@ -12,10 +13,24 @@
    "tag": "forge:soysauce"
   },
   {
-   "item": "tofucraft:bottle_soyoil"
+   "item": "dcs_climate:food/pack_plant_oil"
   }
  ],
- "result": {
-  "item": "tofucraft:soy_karaage"
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

@@ -1,49 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:croquette",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:crops/onion",
-   "count": 2
+   "tag": "forge:crops/onion"
   },
   {
-   "tag": "forge:crops/potato",
-   "count": 4
+   "tag": "forge:crops/potato"
   },
   {
-   "tag": "forge:raw_beef",
-   "count": 2
+   "tag": "forge:raw_beef"
   },
   {
-   "tag": "forge:eggs",
-   "count": 3
+   "tag": "forge:eggs"
   },
   {
    "tag": "forge:flour"
   },
   {
-   "tag": "forge:bread_crumbs",
-   "count": 6
-  },
-  {
-   "tag": "forge:butter"
-  },
-  {
-   "tag": "forge:water",
-   "count": 4
-  },
-  {
-   "tag": "forge:oil",
-   "count": 8
-  },
-  {
-   "tag": "forge:salt",
-   "count": 2
+   "tag": "forge:bread_crumbs"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:croquette",
-   "count": 4
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

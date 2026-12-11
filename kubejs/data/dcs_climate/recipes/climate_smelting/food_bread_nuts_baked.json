@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/bread_nuts_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/bread_nuts_baked",
+   "count": 1
+  }
+ ]
+}

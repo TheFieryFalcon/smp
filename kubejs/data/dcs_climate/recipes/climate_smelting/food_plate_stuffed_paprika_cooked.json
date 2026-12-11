@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/plate_stuffed_paprika_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/plate_stuffed_paprika_cooked",
+   "count": 1
+  }
+ ]
+}

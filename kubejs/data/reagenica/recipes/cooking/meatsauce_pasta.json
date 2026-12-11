@@ -1,8 +1,13 @@
 {
- "type": "reagenica:cooking",
- "inputs": [
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "reagenica:meatsauce_spaghetti",
+  "count": 2
+ },
+ "ingredients": [
   {
-   "item": "reagenica:noodle"
+   "item": "dcs_climate:food/food_noodle_wheat"
   },
   {
    "item": "dcs_climate:food/food_bolognese_sauce"
@@ -11,8 +16,21 @@
    "tag": "forge:butter"
   }
  ],
- "result": {
-  "item": "reagenica:meatsauce_spaghetti",
-  "count": 2
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

@@ -1,35 +1,45 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:donut_plane",
+  "count": 2
+ },
  "ingredients": [
   {
-   "tag": "forge:flour",
-   "count": 4
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:eggs",
-   "count": 2
+   "tag": "forge:eggs"
   },
   {
-   "tag": "forge:butter",
-   "count": 2
+   "tag": "forge:butter"
   },
   {
-   "tag": "forge:oil",
-   "count": 4
+   "tag": "forge:oil"
   },
   {
-   "tag": "forge:ingredients/cow_milk",
-   "count": 2
+   "tag": "forge:ingredients/cow_milk"
   },
   {
-   "tag": "forge:sugar",
-   "count": 3
+   "tag": "forge:sugar"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:donut_plane",
-   "count": 8
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

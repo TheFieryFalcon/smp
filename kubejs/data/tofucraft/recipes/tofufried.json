@@ -1,23 +1,8 @@
 {
  "type": "tofucraft:tofu_pot_shapeless",
- "category": "fast_food",
- "cook_time": 100,
- "exp": 0.1,
- "fluid": [],
- "ingredients": [
-  [
-   {
-    "tag": "forge:tofu"
-   },
-   {
-    "tag": "forge:tofu"
-   }
-  ],
+ "conditions": [
   {
-   "item": "tofucraft:bottle_soyoil"
+   "type": "forge:false"
   }
- ],
- "result": {
-  "item": "tofucraft:tofufried"
- }
+ ]
 }

@@ -1,31 +1,42 @@
 {
- "type": "sweetmagic:frypan_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "dcs_climate:food/food_custard",
+  "count": 3
+ },
  "ingredients": [
   {
-   "tag": "forge:ingredients/cow_milk",
-   "count": 4
+   "tag": "forge:ingredients/cow_milk"
   },
   {
-   "tag": "forge:eggs",
-   "count": 4
+   "tag": "forge:eggs"
   },
   {
-   "tag": "forge:sugar",
-   "count": 2
+   "tag": "forge:sugar"
   },
   {
-   "tag": "forge:flour",
-   "count": 3
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:vannila_essence",
-   "count": 2
+   "tag": "forge:vannila_essence"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:custard",
-   "count": 12
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

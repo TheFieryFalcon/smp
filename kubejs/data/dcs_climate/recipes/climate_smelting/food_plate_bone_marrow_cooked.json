@@ -1,0 +1,14 @@
+{
+ "type": "sweetmagic:oven_craft",
+ "ingredients": [
+  {
+   "item": "dcs_climate:food/plate_bone_marrow_raw"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/plate_bone_marrow_cooked",
+   "count": 1
+  }
+ ]
+}

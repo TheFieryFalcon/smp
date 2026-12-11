@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "tofucraft:bottle_soysause"
+  }
+ ],
+ "result": {
+  "item": "dcs_climate:food/food_soysauce",
+  "count": 1
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "sweetmagic:juicemaker_craft",
+ "ingredients": [
+  {
+   "tag": "forge:crops/green_leafs"
+  },
+  {
+   "tag": "forge:crops/edible_raw_vegetables"
+  },
+  {
+   "tag": "forge:crops/citrus"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  }
+ ],
+ "result": [
+  {
+   "item": "dcs_climate:food/drink_vegetable",
+   "count": 3
+  }
+ ]
+}

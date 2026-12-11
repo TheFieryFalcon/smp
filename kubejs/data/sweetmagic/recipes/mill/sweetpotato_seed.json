@@ -1,0 +1,46 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "mill",
+ "result": {
+  "item": "sweetmagic:sweetpotato_seed",
+  "count": 1
+ },
+ "secondary": {
+  "item": "minecraft:dirt",
+  "count": 1
+ },
+ "secondary_rate": 100,
+ "ingredients": [
+  {
+   "item": "minecraft:podzol"
+  }
+ ],
+ "heat": [
+  "ABSOLUTE",
+  "CRYOGENIC",
+  "FROSTBITE",
+  "COLD",
+  "COOL",
+  "NORMAL",
+  "WARM",
+  "HOT",
+  "BOIL",
+  "OVEN",
+  "KILN",
+  "SMELTING",
+  "UHT",
+  "INFERNO"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

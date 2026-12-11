@@ -1,37 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:butadon",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:raw_pork",
-   "count": 3
+   "tag": "forge:raw_pork"
   },
   {
-   "tag": "forge:cook/rice",
-   "count": 6
+   "tag": "forge:cook/rice"
   },
   {
-   "tag": "forge:crops/onion",
-   "count": 2
+   "tag": "forge:crops/onion"
   },
   {
-   "tag": "forge:water",
-   "count": 3
-  },
-  {
-   "tag": "forge:soy_sauce"
+   "tag": "forge:soysauce"
   },
   {
    "tag": "forge:wine"
   },
   {
-   "tag": "forge:salt",
-   "count": 2
+   "tag": "forge:salt"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:butadon",
-   "count": 1
-  }
+ "input_fluids": [
+  "minecraft:water"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

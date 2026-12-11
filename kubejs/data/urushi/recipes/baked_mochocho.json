@@ -2,7 +2,7 @@
  "type": "sweetmagic:oven_craft",
  "ingredients": [
   {
-   "item": "urushi:milk_bamboo_cup"
+   "item": "dcs_climate:food/pack_milk"
   },
   {
    "item": "minecraft:wheat"

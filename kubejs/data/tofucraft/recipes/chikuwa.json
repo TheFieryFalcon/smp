@@ -3,7 +3,7 @@
  "category": "misc",
  "key": {
   "I": {
-   "item": "tofucraft:starch"
+   "tag": "forge:ingredients/starch"
   },
   "X": {
    "tag": "minecraft:fishes"

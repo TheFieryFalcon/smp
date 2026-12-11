@@ -9,7 +9,7 @@
  },
  "frequency": 120,
  "heat": [
-  "OVEN"
+  "BOIL"
  ],
  "hum": [
   "DRY",

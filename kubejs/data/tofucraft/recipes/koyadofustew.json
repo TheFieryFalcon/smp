@@ -1,9 +1,10 @@
 {
- "type": "tofucraft:tofu_pot_shapeless",
- "category": "meal",
- "cook_time": 400,
- "exp": 0.6,
- "fluid": [],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:koyadofustew",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "tofucraft:tofudried"
@@ -21,7 +22,21 @@
    "tag": "forge:soysauce"
   }
  ],
- "result": {
-  "item": "tofucraft:koyadofustew"
- }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

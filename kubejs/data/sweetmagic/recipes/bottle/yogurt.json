@@ -1,19 +1,33 @@
 {
- "type": "sweetmagic:bottle_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:yogurt",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:ingredients/cow_milk",
-   "count": 4
+   "tag": "forge:ingredients/cow_milk"
   },
   {
    "tag": "forge:salt"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:yogurt",
-   "count": 4,
-   "time": 8
-  }
+ "heat": [
+  "COOL",
+  "NORMAL",
+  "WARM"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

@@ -1,38 +1,48 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:pork_cutlet",
+  "count": 1
+ },
  "ingredients": [
   {
-   "tag": "forge:raw_pork",
-   "count": 4
+   "tag": "forge:raw_pork"
   },
   {
-   "tag": "forge:crops/cabbage",
-   "count": 2
+   "tag": "forge:crops/cabbage"
   },
   {
-   "tag": "forge:flour",
-   "count": 4
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:bread_crumbs",
-   "count": 4
+   "tag": "forge:bread_crumbs"
   },
   {
-   "tag": "forge:oil",
-   "count": 4
-  },
-  {
-   "tag": "forge:eggs",
-   "count": 4
+   "tag": "forge:eggs"
   },
   {
    "tag": "forge:salt"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:pork_cutlet",
-   "count": 2
-  }
+ "input_fluids": [
+  "forge:plant_oil"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

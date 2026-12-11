@@ -1,9 +1,10 @@
 {
- "type": "tofucraft:tofu_pot_shapeless",
- "category": "meal",
- "cook_time": 400,
- "exp": 0.6,
- "fluid": [],
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "tofucraft:tastystew",
+  "count": 1
+ },
  "ingredients": [
   {
    "item": "minecraft:brown_mushroom"
@@ -11,37 +12,37 @@
   {
    "item": "minecraft:red_mushroom"
   },
-  [
-   {
-    "item": "minecraft:cooked_chicken"
-   },
-   {
-    "item": "minecraft:cooked_mutton"
-   },
-   {
-    "item": "minecraft:cooked_porkchop"
-   },
-   {
-    "item": "minecraft:cooked_rabbit"
-   }
-  ],
   {
-   "tag": "forge:wine"
+   "tag": "quanpack:alt/tastystew"
   },
   {
-   "tag": "forge:ingredients/cow_milk"
+   "tag": "forge:wine"
   },
   {
    "tag": "forge:crops/wheat"
   },
   {
-   "item": "minecraft:bowl"
-  },
-  {
    "tag": "forge:ingredients/basesoup"
   }
  ],
- "result": {
-  "item": "tofucraft:tastystew"
- }
+ "input_fluids": [
+  "forge:milk"
+ ],
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
 }

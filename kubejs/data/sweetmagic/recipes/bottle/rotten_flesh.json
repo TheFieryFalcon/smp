@@ -1,0 +1,33 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "minecraft:rotten_flesh",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:foods/meat/raw"
+  },
+  {
+   "item": "sweetmagic:magic_meal"
+  }
+ ],
+ "heat": [
+  "COOL",
+  "NORMAL",
+  "WARM"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

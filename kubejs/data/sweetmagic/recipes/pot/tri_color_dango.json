@@ -1,5 +1,10 @@
 {
- "type": "sweetmagic:pot_craft",
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "sweetmagic:tri_color_dango",
+  "count": 1
+ },
  "ingredients": [
   {
    "tag": "forge:dyes/pink"
@@ -8,22 +13,30 @@
    "tag": "forge:dyes/lime"
   },
   {
-   "tag": "forge:flour",
-   "count": 6
+   "tag": "forge:flour"
   },
   {
-   "tag": "forge:water",
-   "count": 5
+   "tag": "forge:water"
   },
   {
-   "item": "minecraft:stick",
-   "count": 2
+   "item": "minecraft:stick"
   }
  ],
- "result": [
-  {
-   "item": "sweetmagic:tri_color_dango",
-   "count": 2
-  }
+ "heat": [
+  "OVEN",
+  "KILN",
+  "SMELTING"
+ ],
+ "hum": [
+  "UNDERWATER",
+  "WET",
+  "NORMAL",
+  "DRY"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
  ]
 }

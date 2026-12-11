@@ -7043,8 +7043,8 @@ hash = "4eb683644ee4e38e00b06df946b71ad8fedaa860fcabbd91ec6ceb71c65b8d81"
 metafile = true
 
 [[files]]
-file = "mods/radiantsortfix-1.0.1.jar"
-hash = "bc5e61f2275972cf81615a5d5df050b01fec24c264605e81979854916e124937"
+file = "mods/radiantsortfix-1.0.2.jar"
+hash = "5d5e75dfa167a441cdc0b76d85e822665df85ffbc88d3b9d1cafdf2d2451d332"
 
 [[files]]
 file = "mods/railcraft-reborn.pw.toml"

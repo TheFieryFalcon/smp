@@ -6469,6 +6469,10 @@ file = "kubejs/server_scripts/food_unify.js"
 hash = "7f6675cf563e6cc6579242efec278bd82bb12759347bc71c4842bda9e9077c72"
 
 [[files]]
+file = "kubejs/server_scripts/hac_no_inferno.js"
+hash = "ec870b5ed92bcd5097d784ad5fbf0c5e72d9830d021f41bc7afa390c0c5e34f8"
+
+[[files]]
 file = "kubejs/server_scripts/nether_mobs_list.js"
 hash = "4c5eb48f12d4304af26ee5eba83972400ef26e4d5f7df8d2eb0e278a622f7418"
 
@@ -6491,6 +6495,10 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
 hash = "a81278e3ba11fc3ada1a9c855e811220775d830d7450271d0457036dc8a3ce8f"
+
+[[files]]
+file = "kubejs/startup_scripts/hac_no_inferno.js"
+hash = "f38f7ae5ee811919b962309e574fc1688225aedd3f6000526215124d9277e484"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"

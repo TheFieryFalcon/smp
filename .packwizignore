@@ -30,4 +30,5 @@ mods/*.jar
 !mods/dishquality-1.0.0.jar
 mods/.connector/
 mods/.index/
-config/QuantifiedAPI/cache/!mods/radiantsortfix-1.0.0.jar
+config/QuantifiedAPI/cache/
+!mods/radiantsortfix-1.0.0.jar

@@ -1,12 +1,12 @@
 // Immersive Vehicles MRE as a real ration pack: made at the IV bench from a breakfast, a lunch, a dinner,
-// two snacks and a drink (tags quanpack:mre/*), it holds 3 meals: 3 uses of 13 hunger / 0.5 saturation
-// (strength 26 each, 78 total: just under the weakest valid set of components, 84). Tag members are real dishes only (2026-12-11):
+// two snacks and a drink (tags quanpack:mre/*), it holds 3 meals: 3 uses of 15 hunger / 0.5 saturation
+// (strength 30 each, 90 total: slightly above the weakest valid set of components, 84, user 2026-12-11). Tag members are real dishes only (2026-12-11):
 // breakfast/lunch/dinner chain cost >= 12 (strength >= 16), snacks >= 8 (14), drinks >= 10 (7.5) (flattened value curve). It takes 1 damage per use instead of being consumed.
 // IV applies hunger and recipes from its pack JSON definition (not vanilla food values or datapacks),
 // so the loaded definition is edited in memory once tags are loaded (server start and client join).
 // Note: never console.error in startup scripts - it aborts mod loading. Use console.warn.
 const MRE = 'mts:mtsofficialpack.mre'
-const MRE_FOOD = [13, 0.5]
+const MRE_FOOD = [15, 0.5]
 const MRE_USES = 3
 const MRE_MATERIALS = ['tags:mre/breakfast:1', 'tags:mre/lunch:1', 'tags:mre/dinner:1', 'tags:mre/snack:2', 'tags:mre/drink:1', 'tags:dyes/gray:1']
 

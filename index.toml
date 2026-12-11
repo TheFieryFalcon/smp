@@ -146,7 +146,7 @@ hash = "dfff3ff00997fd6a60a32e3d83344c9ff6a8b2e8454bb58ac6c644ec8e813efe"
 
 [[files]]
 file = "config/dishquality-levels.json"
-hash = "412a817ac5a99318272755700159c8c9508df76eabf4971c8e0f42d885efe541"
+hash = "474354474f055e41c5cd462e64e587100733acaac1d8a58cdfd9d8810101e722"
 
 [[files]]
 file = "config/dummmmmmy-client.toml"
@@ -1010,7 +1010,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/emi/index/stacks/quanpack_hidden.json"
-hash = "ca3938a0e9710ccb896c9900b7959c75823221dd9cbac84fb08abd700a2dcfcc"
+hash = "5517685d252ba4855a4717dee56d015ca9ad38e6e10f379b1f637ea8593ae4fc"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/filters/quanpack_hidden_categories.json"
@@ -3189,18 +3189,6 @@ file = "kubejs/data/minecraft/recipes/rabbit_stew_from_red_mushroom.json"
 hash = "e7b56d4e24f3327e7bfa3cdbe3e1386f31deec30ab493d759a9f2f0aa9843211"
 
 [[files]]
-file = "kubejs/data/northstar/recipes/compacting/brine_to_salt.json"
-hash = "79e46613a96e3947559d31e0604f047df7a2d280b5cf5c5d66b97b52e8119f7f"
-
-[[files]]
-file = "kubejs/data/northstar/recipes/crushing/basalt.json"
-hash = "c7cea0c46b4d3530da327fcaa8ed08c93ec8d637e7b79573f4a6e57f1593ea10"
-
-[[files]]
-file = "kubejs/data/northstar/recipes/crushing/mars_gravel.json"
-hash = "6d1cb5a7572de54b011c690da4f4b02e247b492b43134a68d98fa9718fb2504b"
-
-[[files]]
 file = "kubejs/data/northstar/recipes/filling/vanilla_ice_cream.json"
 hash = "26b7b977ada806f15c12fdb6fdb29e10b959b7147c5b190782ab3a91b86a10af"
 
@@ -3267,10 +3255,6 @@ hash = "a591c5ec5485dc1a107eb6858ea11ab4279b799ad603d951e8738a83515cdd88"
 [[files]]
 file = "kubejs/data/quanpack/recipes/convert/horsepowered_flour.json"
 hash = "5a0d00ba013c6c67347164a4b56e1039e1e461db3d5b7ae539c6f3e739697bc5"
-
-[[files]]
-file = "kubejs/data/quanpack/recipes/convert/northstar_salt.json"
-hash = "3ae33ff9d13730e30fc7d53cd8e28037b894bff3ed3166c77ca6fe7d65a1a180"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/convert/opium_sake.json"
@@ -4298,7 +4282,7 @@ hash = "f42b9ec6dca51d4901c225d534872b9ef89bf89c899f239da6c3efef2860d63b"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/milk.json"
-hash = "d0706c9e6d25dd8057c890cb22f9cefddd88e928816f77f255219915a7786a25"
+hash = "20b1bfe088db3a86e124359b95ff1e18156b8c6cb69186428405c119c3c7d0f1"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/noodle.json"
@@ -6106,7 +6090,7 @@ hash = "07bfb090b55a0bf0bfa85b070f2675557c8b45c6c2e209b474d881dac994829c"
 
 [[files]]
 file = "kubejs/server_scripts/food_unify.js"
-hash = "e6d163198ae07460260d02ad2d09c7cf1fd37cf5a405155abb89eb4ab2a854bb"
+hash = "3d055d9a81ffb424af4b81dc221e24369b230c526b1888fd962f8ddd78a34671"
 
 [[files]]
 file = "kubejs/server_scripts/nether_mobs_list.js"
@@ -6130,7 +6114,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "b5daf590bf1a5133932357586b27864e2517eb3a3d0fa0d75ceda5392a3cc830"
+hash = "daadcd07fbdce160c33fa4f4ce93b02bfe3cc8ffd402fbfe2ac5b753ec75424e"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"
@@ -6146,7 +6130,7 @@ hash = "c94c194ba9a9a8b840a2ce7b71ebbc3743d1ca247f23d689954832473d90e6f5"
 
 [[files]]
 file = "kubejs/startup_scripts/quanpack_items.js"
-hash = "2fc1a87342b3063b5890db9c89c6c5c82691c3fecd3b176aa2848c0332297d2a"
+hash = "1d51099ac5a7c6da939bb265d49c830b422d820b72265740205fbfbbacc0f3b1"
 
 [[files]]
 file = "kubejs/startup_scripts/quanpack_prep.js"

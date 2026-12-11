@@ -311,7 +311,6 @@ const FOOD_UNIFY_HIDDEN = [
  "dcs_climate:food/large_bowl_caprese",
  "horsepowered:dough",
  "horsepowered:flour",
- "northstar:salt",
  "northstar:vanilla_ice_cream",
  "northstar:vanilla_ice_cream_bucket",
  "opium:sake",

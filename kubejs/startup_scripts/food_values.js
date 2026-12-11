@@ -6,7 +6,7 @@
 // Uncooked intermediates (Reagenica batter-coated items waiting for the fryer) are weak: [2, 0.2], below raw meat.
 // Effects (e.g. golden apple) are kept: the builder starts from the item's existing food properties.
 // Mod dishes (generated 2026-12-11): strength = 14 + 11 x ln(chain cost / 3), drinks half, min 2. Chain cost = station step
-//   (crafting 0.5, furnace/Create/Horse Powered 1, cooking stations 1.5, HaC climate smelting 2, fermenting 4; recomputed after the station move) plus the cost of each
+//   (crafting 0.25 (lowered 2026-12-11), furnace/Create/Horse Powered 1, cooking stations 1.5, HaC climate smelting 2, fermenting 4; recomputed after the station move) plus the cost of each
 //   distinct ingredient, raw crops 1 and animal products 2, from the live recipe graph. Steak (cost 3) = 14. Saturation modifier kept
 //   from the mod but held within 0.4..1.0. Vanilla and Fossils values above follow their own rules and are not regenerated.
 const FOOD_VALUES = {
@@ -367,64 +367,64 @@ const FOOD_VALUES = {
   0.8
  ],
  "tofucraft:tofu_chikuwa": [
-  8,
-  0.481
+  7,
+  0.563
  ],
  "dcs_climate:food/pancake": [
-  19,
+  18,
   0.413
  ],
  "dcs_climate:food/cup_tea_blue_milk": [
   7,
-  0.453
+  0.432
  ],
  "sweetmagic:potatobutter": [
-  13,
-  0.469
+  12,
+  0.506
  ],
  "dcs_climate:food/crepe_caramel": [
-  20,
-  0.389
+  19,
+  0.407
  ],
  "dcs_climate:food/drink_plum": [
   5,
-  0.372
+  0.337
  ],
  "dcs_climate:food/cup_cappuccino_nuts": [
-  5,
-  0.358
+  4,
+  0.481
  ],
  "reagenica:beef_stew": [
   11,
-  0.974
+  0.973
  ],
  "tofucraft:moyashiohitashi": [
   17,
-  0.53
+  0.526
  ],
  "sweetmagic:katsudon": [
-  17,
-  0.696
+  18,
+  0.682
  ],
  "dcs_climate:food/stew_tomyumgoong": [
   17,
-  0.619
+  0.613
  ],
  "dcs_climate:food/soba_kitsune": [
-  17,
-  0.389
+  16,
+  0.424
  ],
  "dcs_climate:food/bread_nuts_baked": [
-  12,
-  0.409
+  11,
+  0.426
  ],
  "sweetmagic:salad_ohitasi": [
   17,
   0.516
  ],
  "dcs_climate:food/icecream_melon": [
-  15,
-  0.374
+  14,
+  0.402
  ],
  "reagenica:maitake_tempura": [
   4,
@@ -436,43 +436,43 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/pasta_ketchup": [
   17,
-  0.612
+  0.599
  ],
  "dcs_climate:food/drink_lassi_plane": [
   7,
-  0.4
+  0.375
  ],
  "sweetmagic:baked_corn": [
-  13,
-  0.409
+  12,
+  0.434
  ],
  "dcs_climate:food/stick_vegi_cooked": [
-  13,
-  0.366
+  12,
+  0.401
  ],
  "sweetmagic:icing_cookies": [
   15,
-  0.51
+  0.473
  ],
  "dcs_climate:food/deepfry_tonkatsu": [
-  16,
-  0.39
+  15,
+  0.415
  ],
  "dcs_climate:food/icecream_cocoa": [
   7,
-  0.436
+  0.402
  ],
  "tofucraft:negima": [
   14,
-  0.684
+  0.678
  ],
  "urushi:egg_sushi": [
   8,
-  0.726
+  0.654
  ],
  "sweetmagic:hotcake": [
   13,
-  0.665
+  0.673
  ],
  "quark:cooked_crab_leg": [
   5,
@@ -480,7 +480,7 @@ const FOOD_VALUES = {
  ],
  "urushi:gomoku_gohan": [
   11,
-  0.808
+  0.797
  ],
  "reagenica:raw_fried_salmon": [
   2,
@@ -488,35 +488,35 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/tempura_fish": [
   13,
-  0.432
+  0.403
  ],
  "tofucraft:soulmanju": [
-  7,
-  0.357
+  6,
+  0.403
  ],
  "reagenica:nanbanzuke": [
   12,
-  0.988
+  0.972
  ],
  "tofucraft:soborotofusaute": [
   15,
-  0.783
+  0.759
  ],
  "reagenica:corn_soup": [
   10,
-  1.0
+  1.061
  ],
  "dcs_climate:food/ramen_tantan": [
   14,
-  0.622
+  0.601
  ],
  "dcs_climate:food/taco_quesadilla": [
   15,
-  0.51
+  0.481
  ],
  "dcs_climate:food/stew_cream_salmon": [
-  14,
-  0.576
+  13,
+  0.642
  ],
  "reagenica:fugusashi": [
   5,
@@ -524,15 +524,15 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:tri_color_dango": [
   8,
-  0.917
+  0.863
  ],
  "urushi:sakura_yokan": [
-  9,
-  0.75
+  8,
+  0.852
  ],
  "biomancy:nutrient_bar": [
-  2,
-  1.0
+  1,
+  1.685
  ],
  "dcs_climate:food/soup_chinese_crab": [
   14,
@@ -540,11 +540,11 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/sandwich_salad": [
   15,
-  0.429
+  0.383
  ],
  "sweetmagic:salad_mixoil": [
-  17,
-  0.502
+  18,
+  0.522
  ],
  "dcs_climate:food/bottle_sake": [
   8,
@@ -552,7 +552,7 @@ const FOOD_VALUES = {
  ],
  "tofucraft:fukumeni": [
   12,
-  0.416
+  0.397
  ],
  "dcs_climate:food/cup_mint": [
   3,
@@ -560,35 +560,35 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/icecream_pudding": [
   20,
-  0.49
+  0.469
  ],
  "dcs_climate:food/drink_soda_tea": [
   8,
-  0.442
+  0.435
  ],
  "sweetmagic:mixed_juice": [
   5,
-  0.779
+  0.746
  ],
  "sweetmagic:fried_potato": [
   12,
-  0.445
+  0.409
  ],
  "dcs_climate:food/wagashi_kusa": [
-  14,
-  0.385
+  13,
+  0.412
  ],
  "dcs_climate:food/donut_rose": [
-  20,
-  0.405
+  19,
+  0.415
  ],
  "dcs_climate:food/plate_potato_cooked": [
-  11,
-  0.56
+  10,
+  0.625
  ],
  "dcs_climate:food/drink_soda_apple": [
   5,
-  0.372
+  0.337
  ],
  "dcs_climate:food/cake_cassata": [
   14,
@@ -596,7 +596,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:sunny_side_up": [
   12,
-  0.416
+  0.397
  ],
  "dcs_climate:food/hotpot_tofu": [
   12,
@@ -604,47 +604,47 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/porridge_simple": [
   8,
-  0.59
+  0.547
  ],
  "dcs_climate:food/pasta_puttanesca": [
   15,
-  0.636
+  0.615
  ],
  "dcs_climate:food/cup_tea_apple_milk": [
   9,
-  0.37
+  0.36
  ],
  "sweetmagic:pizza": [
   16,
-  0.715
+  0.703
  ],
  "dcs_climate:food/curry_vegi": [
   16,
-  0.614
+  0.581
  ],
  "sweetmagic:yogurt": [
   10,
-  0.503
+  0.475
  ],
  "urushi:color_dango": [
   9,
-  0.838
+  0.796
  ],
  "dcs_climate:food/kobachi_yakko": [
   14,
-  0.594
+  0.586
  ],
  "reagenica:simmered_mizuna_and_mushroom": [
   14,
-  1.0
+  1.052
  ],
  "dcs_climate:food/crepe_cream": [
-  17,
-  0.389
+  16,
+  0.417
  ],
  "dcs_climate:food/soup_sorrel": [
   14,
-  0.579
+  0.564
  ],
  "sweetmagic:butadon": [
   14,
@@ -652,27 +652,27 @@ const FOOD_VALUES = {
  ],
  "urushi:mustard_leaf_and_cod_caviar_gyudon": [
   14,
-  1.0
+  0.998
  ],
  "dcs_climate:food/drink_lassi_citrus": [
   7,
-  0.395
+  0.37
  ],
  "urushi:tsuna_sushi": [
   8,
-  0.726
+  0.654
  ],
  "dcs_climate:food/large_bowl_fish_carpaccio": [
   13,
-  0.397
+  0.366
  ],
  "reagenica:meatsauce_spaghetti": [
   11,
-  0.983
+  0.934
  ],
  "sweetmagic:ice_strawberrie": [
   16,
-  0.46
+  0.434
  ],
  "dcs_climate:food/wabowl_miso_age": [
   16,
@@ -680,35 +680,35 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/curry_beans": [
   16,
-  0.614
+  0.581
  ],
  "dcs_climate:food/casserole_parmigiana_baked": [
   15,
-  0.389
+  0.38
  ],
  "sweetmagic:cake_roll": [
   10,
-  1.0
+  0.941
  ],
  "dcs_climate:food/kobachi_white": [
   16,
-  0.6
+  0.596
  ],
  "sweetmagic:cookie_jam": [
   16,
-  0.509
+  0.474
  ],
  "dcs_climate:food/pizza_sausage_baked": [
   16,
-  0.526
+  0.487
  ],
  "dcs_climate:food/drink_soda_grape_white": [
   5,
-  0.372
+  0.337
  ],
  "sweetmagic:pumpkin_nituke": [
   8,
-  0.59
+  0.547
  ],
  "dcs_climate:food/soup_minestrone": [
   13,
@@ -716,39 +716,39 @@ const FOOD_VALUES = {
  ],
  "tofucraft:moyashiitame": [
   17,
-  0.547
+  0.544
  ],
  "dcs_climate:food/plate_big_chicken_cooked": [
   10,
-  1.0
+  1.037
  ],
  "sweetmagic:fruit_crepe": [
   18,
-  0.408
+  0.403
  ],
  "dcs_climate:food/cake_greentea": [
-  10,
-  0.36
+  9,
+  0.404
  ],
  "tofucraft:kinako_mochi": [
   9,
-  0.648
+  0.559
  ],
  "dcs_climate:food/drink_pomelo": [
   5,
-  0.372
+  0.337
  ],
  "dcs_climate:food/creamsoda_melon": [
   9,
-  0.395
+  0.374
  ],
  "reagenica:raw_fried_cod": [
   2,
   0.2
  ],
  "urushi:mandarin_slice": [
-  4,
-  0.297
+  2,
+  0.592
  ],
  "sweetmagic:salad_fruit": [
   11,
@@ -760,47 +760,47 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/omelet_vegi": [
   10,
-  0.779
+  0.746
  ],
  "dcs_climate:food/cake_jelly_rose": [
   20,
-  0.425
+  0.402
  ],
  "dcs_climate:food/drink_mandarin": [
   5,
-  0.372
+  0.337
  ],
  "sweetmagic:peppers_with_soy_sauce_and_bonito": [
   16,
-  0.584
+  0.58
  ],
  "dcs_climate:food/fried_egg": [
   8,
   0.375
  ],
  "sweetmagic:pretzel": [
-  12,
-  0.755
+  11,
+  0.808
  ],
  "dcs_climate:food/curry_green": [
   16,
-  0.6
+  0.591
  ],
  "tofucraft:tofu_buns_burger": [
   7,
-  0.819
+  0.774
  ],
  "reagenica:fig_and_meat_saute": [
   11,
-  1.0
+  1.047
  ],
  "dcs_climate:food/deepfry_croquette_corn": [
-  19,
-  0.384
+  18,
+  0.397
  ],
  "dcs_climate:food/soup_cream_shrimp": [
   15,
-  0.626
+  0.615
  ],
  "tofucraft:tofugrilled": [
   5,
@@ -808,83 +808,83 @@ const FOOD_VALUES = {
  ],
  "urushi:butadon": [
   13,
-  1.0
+  1.014
  ],
  "tofucraft:oage": [
-  8,
-  0.573
+  6,
+  0.667
  ],
  "urushi:tkg": [
   7,
-  0.819
+  0.774
  ],
  "tofucraft:saltymelon": [
-  7,
-  0.388
+  6,
+  0.443
  ],
  "dcs_climate:food/ramen_naeng_myeon": [
   18,
-  0.579
+  0.571
  ],
  "sweetmagic:pumpkin_soup": [
   10,
-  0.816
+  0.77
  ],
  "dcs_climate:food/dumpling_buckwheat": [
-  6,
-  0.34
+  4,
+  0.386
  ],
  "dcs_climate:food/taco_avocado": [
   17,
-  0.529
+  0.508
  ],
  "sweetmagic:sushi_egg": [
   19,
-  0.502
+  0.494
  ],
  "dcs_climate:food/stew_tomyumgai": [
   17,
-  0.619
+  0.613
  ],
  "dcs_climate:food/drink_tea_barley": [
   4,
-  0.398
+  0.34
  ],
  "dcs_climate:food/drink_mango": [
   5,
-  0.372
+  0.337
  ],
  "reagenica:dango_kinako": [
-  12,
-  0.948
+  11,
+  1.054
  ],
  "dcs_climate:food/stew_erwten": [
   12,
-  0.635
+  0.624
  ],
  "sweetmagic:icebox_cookie": [
-  15,
-  0.481
+  14,
+  0.509
  ],
  "reagenica:salmon_marinade": [
   10,
-  1.0
+  1.021
  ],
  "sweetmagic:panna_cotta": [
-  14,
-  0.614
+  13,
+  0.668
  ],
  "dcs_climate:food/stew_offal": [
   12,
   0.587
  ],
  "dcs_climate:food/tart_apple_baked": [
-  19,
-  0.48
+  18,
+  0.498
  ],
  "sweetmagic:french_toast": [
   20,
-  0.42
+  0.389
  ],
  "dcs_climate:food/saute_fuyung_dan": [
   12,
@@ -892,51 +892,51 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:strawberry_tart": [
   11,
-  1.0
+  1.002
  ],
  "dcs_climate:food/muesli": [
   11,
-  0.439
+  0.366
  ],
  "dcs_climate:food/icecream_guava": [
-  15,
-  0.374
+  14,
+  0.402
  ],
  "reagenica:garden_salad": [
   5,
-  1.0
+  1.021
  ],
  "reagenica:mayocorn_gunkan": [
-  14,
-  0.955
+  13,
+  1.051
  ],
  "dcs_climate:food/pasta_krill": [
   13,
-  0.588
+  0.558
  ],
  "dcs_climate:food/oat_milk": [
   4,
-  0.481
+  0.315
  ],
  "dcs_climate:food/rice_omerice": [
   20,
-  0.605
+  0.597
  ],
  "dcs_climate:food/saute_cashew_chicken": [
   14,
-  0.81
+  0.806
  ],
  "urushi:green_onion_and_raw_egg_gyudon": [
   14,
-  1.0
+  0.996
  ],
  "sweetmagic:applepie": [
-  15,
-  0.64
+  14,
+  0.683
  ],
  "reagenica:pork_onion": [
   14,
-  1.0
+  1.023
  ],
  "dcs_climate:food/bottle_wine": [
   5,
@@ -944,67 +944,67 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/saute_yuxiang_qiezi": [
   16,
-  0.812
+  0.808
  ],
  "dcs_climate:food/plate_pumpkin_cooked": [
   14,
-  0.619
+  0.598
  ],
  "sweetmagic:coconut_juice": [
   5,
   0.543
  ],
  "dcs_climate:food/cake_berry": [
-  19,
-  0.406
+  18,
+  0.404
  ],
  "dcs_climate:food/deepfry_croquette_crab": [
-  19,
-  0.4
+  18,
+  0.415
  ],
  "tofucraft:inari": [
   13,
-  0.833
+  0.793
  ],
  "reagenica:ikura_gunkan": [
   13,
-  1.0
+  1.007
  ],
  "reagenica:popcorn": [
   3,
-  1.0
+  1.09
  ],
  "urushi:salmon_sushi": [
   9,
-  0.701
+  0.648
  ],
  "urushi:roasted_rice_cake": [
   6,
-  0.808
+  0.74
  ],
  "dcs_climate:food/icecream_berry": [
-  15,
-  0.374
+  14,
+  0.402
  ],
  "sweetmagic:white_chocolate": [
-  8,
-  0.917
+  7,
+  1.058
  ],
  "urushi:fried_shrimp": [
-  11,
-  0.663
+  10,
+  0.746
  ],
  "dcs_climate:food/sundae_peach": [
   17,
-  0.424
+  0.407
  ],
  "dcs_climate:food/large_bowl_acqua_pazza": [
-  13,
-  0.659
+  12,
+  0.747
  ],
  "dcs_climate:food/stick_chicken_cooked": [
   11,
-  0.439
+  0.392
  ],
  "dcs_climate:food/grilled_salmon": [
   10,
@@ -1012,63 +1012,63 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/icecream_nuts": [
   15,
-  0.412
+  0.383
  ],
  "dcs_climate:food/crepe_tuna": [
-  19,
-  0.382
+  18,
+  0.404
  ],
  "sweetmagic:sukiyaki": [
-  17,
-  0.502
+  19,
+  0.506
  ],
  "dcs_climate:food/kobachi_tikuzen": [
-  19,
-  0.572
+  18,
+  0.627
  ],
  "sweetmagic:melon_bread": [
-  16,
-  0.425
+  15,
+  0.448
  ],
  "sweetmagic:mont_blanc": [
   10,
-  0.816
+  0.736
  ],
  "dcs_climate:food/taco_fish": [
   19,
-  0.513
+  0.494
  ],
  "dcs_climate:food/saute_mabo_tofu": [
   13,
-  0.81
+  0.805
  ],
  "sweetmagic:macaroon": [
   12,
-  0.533
+  0.518
  ],
  "sweetmagic:croquette": [
   12,
-  0.635
+  0.624
  ],
  "dcs_climate:food/plate_beef_cooked": [
   7,
-  1.0
+  1.011
  ],
  "dcs_climate:food/bread_cream_baked": [
   15,
-  0.429
+  0.383
  ],
  "tofucraft:hiyayakko": [
   17,
-  0.403
+  0.397
  ],
  "sweetmagic:itigo_daihuku": [
   11,
-  0.531
+  0.491
  ],
  "rats:confit_byaldi": [
   11,
-  0.973
+  0.949
  ],
  "dcs_climate:food/soup_leaves": [
   12,
@@ -1076,7 +1076,7 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/drink_soda_melon": [
   5,
-  0.372
+  0.337
  ],
  "dcs_climate:food/drink_vegetable": [
   5,
@@ -1084,7 +1084,7 @@ const FOOD_VALUES = {
  ],
  "tofucraft:nanbantofu": [
   16,
-  0.574
+  0.569
  ],
  "dcs_climate:food/bottle_wine_white": [
   5,
@@ -1092,35 +1092,35 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/deepfry_croquette_potato": [
   16,
-  0.42
+  0.39
  ],
  "dcs_climate:food/tempura_prawn": [
   13,
-  0.432
+  0.403
  ],
  "dcs_climate:food/cake_butter": [
-  17,
+  16,
   0.424
  ],
  "tofucraft:tofunian_soy_chocolate": [
-  12,
-  0.369
+  11,
+  0.377
  ],
  "sweetmagic:vienna_coffee": [
-  5,
-  0.59
+  4,
+  0.834
  ],
  "dcs_climate:food/casserole_shepherds_pie_baked": [
   19,
-  0.404
+  0.389
  ],
  "dcs_climate:food/chazuke_ume": [
   18,
-  0.383
+  0.378
  ],
  "dcs_climate:food/bread_sausage_baked": [
-  11,
-  0.601
+  10,
+  0.634
  ],
  "tofucraft:smoketofu": [
   5,
@@ -1128,27 +1128,27 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:banana_smoothy": [
   11,
-  0.799
+  0.777
  ],
  "rats:potato_pancake": [
-  6,
-  0.5
+  5,
+  0.584
  ],
  "dcs_climate:food/salad_nuts": [
-  9,
-  0.372
+  8,
+  0.43
  ],
  "urushi:matcha_yokan": [
-  9,
-  0.796
+  8,
+  0.88
  ],
  "create:builders_tea": [
-  1,
-  0.5
+  4,
+  0.528
  ],
  "rats:cheese": [
-  8,
-  0.481
+  7,
+  0.5
  ],
  "dcs_climate:food/drink_grape_white": [
   3,
@@ -1156,23 +1156,23 @@ const FOOD_VALUES = {
  ],
  "urushi:minced_tuna_bowl": [
   8,
-  0.792
+  0.76
  ],
  "dcs_climate:food/tart_berry_baked": [
   18,
-  0.515
+  0.481
  ],
  "dcs_climate:food/casserole_gratin_onion_baked": [
   17,
-  0.401
+  0.382
  ],
  "sweetmagic:donut_strawberrychoco": [
   15,
-  0.757
+  0.72
  ],
  "dcs_climate:food/drink_soda_peach": [
   5,
-  0.372
+  0.337
  ],
  "dcs_climate:food/hotpot_malatang": [
   12,
@@ -1184,31 +1184,31 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/pasta_squid": [
   13,
-  0.625
+  0.598
  ],
  "sweetmagic:amazake": [
-  10,
-  0.372
+  9,
+  0.43
  ],
  "sweetmagic:baked_green_onion": [
   7,
-  0.726
+  0.675
  ],
  "sweetmagic:applecandy": [
   9,
-  0.648
+  0.59
  ],
  "sweetmagic:salad_coleslaw": [
   20,
-  0.435
+  0.424
  ],
  "dcs_climate:food/stick_offal_cooked": [
   11,
-  0.439
+  0.392
  ],
  "sweetmagic:rum": [
   10,
-  0.435
+  0.372
  ],
  "sweetmagic:soy_soup": [
   19,
@@ -1216,27 +1216,27 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:sushi_salmon": [
   18,
-  0.502
+  0.498
  ],
  "dcs_climate:food/wabowl_miso_eggplant": [
   15,
   0.626
  ],
  "dcs_climate:food/cake_jelly_grape": [
-  19,
-  0.384
+  18,
+  0.401
  ],
  "urushi:kusa_dango": [
-  9,
-  0.75
+  8,
+  0.852
  ],
  "sweetmagic:yule_log": [
   18,
-  0.377
+  0.401
  ],
  "sweetmagic:red_bean_dango": [
-  9,
-  0.769
+  8,
+  0.874
  ],
  "dcs_climate:food/food_umeboshi": [
   13,
@@ -1247,36 +1247,36 @@ const FOOD_VALUES = {
   0.481
  ],
  "reagenica:sumeshi": [
-  13,
-  0.945
+  12,
+  1.057
  ],
  "sweetmagic:milkshake": [
   7,
-  0.414
+  0.39
  ],
  "dcs_climate:food/casserole_stuffing_baked": [
   16,
-  0.414
+  0.399
  ],
  "dcs_climate:food/cup_tea_berry_milk": [
   9,
-  0.37
+  0.36
  ],
  "dcs_climate:food/kobachi_namasu": [
-  14,
-  0.576
+  13,
+  0.642
  ],
  "dcs_climate:food/tart_quiche_baked": [
   17,
-  0.514
+  0.483
  ],
  "dcs_climate:food/donut_mint": [
-  19,
-  0.397
+  18,
+  0.402
  ],
  "dcs_climate:food/saute_green_squid": [
-  10,
-  0.739
+  9,
+  0.858
  ],
  "northstar:strawberry_ice_cream": [
   4,
@@ -1292,15 +1292,15 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:pine_smoothy": [
   13,
-  0.432
+  0.403
  ],
  "sweetmagic:omelet": [
   11,
-  0.523
+  0.483
  ],
  "dcs_climate:food/icecream_vanilla": [
-  17,
-  0.389
+  16,
+  0.424
  ],
  "dcs_climate:food/soup_leek": [
   12,
@@ -1308,15 +1308,15 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/stick_beef_cooked": [
   11,
-  0.439
+  0.392
  ],
  "tofucraft:mabodofu": [
-  14,
-  0.862
+  13,
+  0.942
  ],
  "dcs_climate:food/tart_cocoa_baked": [
   9,
-  0.496
+  0.459
  ],
  "dcs_climate:food/rice_boiled": [
   9,
@@ -1324,47 +1324,47 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:salad_mixcorn": [
   20,
-  0.423
+  0.411
  ],
  "dcs_climate:food/ramen_shoyu": [
   17,
-  0.594
+  0.584
  ],
  "tofucraft:hell_mabou": [
-  14,
-  0.588
+  13,
+  0.63
  ],
  "rats:herb_bundle": [
-  8,
-  0.375
+  7,
+  0.357
  ],
  "dcs_climate:food/chazuke_tarako": [
   15,
-  0.426
+  0.408
  ],
  "urushi:rice_ball": [
   5,
-  0.699
+  0.584
  ],
  "sweetmagic:cocoa_liqueur": [
   6,
-  0.566
+  0.524
  ],
  "sweetmagic:mille_feuille": [
-  20,
-  0.404
+  19,
+  0.418
  ],
  "tofucraft:tofuhamburg": [
   4,
   0.692
  ],
  "dcs_climate:food/cup_tea_green_milk": [
-  6,
-  0.361
+  5,
+  0.481
  ],
  "dcs_climate:food/stick_corn_cooked": [
   10,
-  0.423
+  0.358
  ],
  "dcs_climate:food/stew_bakkutteh": [
   12,
@@ -1372,51 +1372,51 @@ const FOOD_VALUES = {
  ],
  "reagenica:tomato_soup": [
   10,
-  1.0
+  1.011
  ],
  "dcs_climate:food/rice_pilav": [
   12,
   0.503
  ],
  "dcs_climate:food/bread_tortilla_baked": [
-  15,
-  0.378
+  14,
+  0.395
  ],
  "dcs_climate:food/cup_cappuccino_cocoa": [
-  5,
-  0.358
+  4,
+  0.481
  ],
  "tofucraft:ricetofu": [
-  8,
-  0.573
+  7,
+  0.621
  ],
  "sweetmagic:fluit_mix": [
   12,
-  0.409
+  0.389
  ],
  "dcs_climate:food/salad_salmon": [
   10,
-  0.423
+  0.392
  ],
  "sweetmagic:cheese_gyudon": [
   17,
-  0.619
+  0.635
  ],
  "dcs_climate:food/drink_soda_berry": [
   6,
-  0.369
+  0.327
  ],
  "dcs_climate:food/deepfry_croquette_pumpkin": [
-  17,
-  0.394
+  16,
+  0.408
  ],
  "sweetmagic:donut_choco": [
   15,
-  0.743
+  0.704
  ],
  "reagenica:onigiri_salmon": [
   12,
-  0.99
+  0.985
  ],
  "dcs_climate:food/soup_chilibeans": [
   11,
@@ -1424,39 +1424,39 @@ const FOOD_VALUES = {
  ],
  "urushi:cheese_gyudon_with_onsen_egg": [
   14,
-  1.0
+  1.015
  ],
  "dcs_climate:food/drink_lemon": [
   5,
-  0.372
+  0.337
  ],
  "sweetmagic:butter_role": [
   16,
-  0.425
+  0.389
  ],
  "dcs_climate:food/cake_cream_mango": [
-  15,
-  0.393
+  14,
+  0.425
  ],
  "reagenica:dango_sanshoku": [
-  12,
-  0.948
+  11,
+  1.061
  ],
  "dcs_climate:food/wagashi_sakura": [
   14,
-  0.432
+  0.409
  ],
  "dcs_climate:food/tart_quiche_salmon_baked": [
   17,
-  0.514
+  0.483
  ],
  "dcs_climate:food/kobachi_flower": [
   20,
-  0.576
+  0.575
  ],
  "dcs_climate:food/kobachi_poisson_cru": [
   10,
-  0.625
+  0.604
  ],
  "dcs_climate:food/stew_palmnuts": [
   13,
@@ -1464,31 +1464,31 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/phat_thai_chicken": [
   16,
-  0.633
+  0.626
  ],
  "dcs_climate:food/ramen_tomyum": [
   19,
-  0.582
+  0.574
  ],
  "sweetmagic:condensed_milk_shaved_ice": [
   7,
-  0.39
+  0.352
  ],
  "dcs_climate:food/crepe_sugar": [
-  15,
-  0.415
+  14,
+  0.418
  ],
  "dcs_climate:food/drink_soda_guava": [
   6,
-  0.369
+  0.327
  ],
  "dcs_climate:food/stick_potato_cooked": [
   10,
-  0.423
+  0.358
  ],
  "tofucraft:onigiri_salt": [
-  8,
-  0.59
+  7,
+  0.643
  ],
  "urushi:tsuna_sashimi": [
   5,
@@ -1496,7 +1496,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:coconuts_cookie": [
   15,
-  0.51
+  0.473
  ],
  "dcs_climate:food/cup_tea_black": [
   8,
@@ -1507,12 +1507,12 @@ const FOOD_VALUES = {
   0.454
  ],
  "sweetmagic:scone": [
-  14,
-  0.573
+  13,
+  0.603
  ],
  "urushi:yokan": [
   8,
-  0.792
+  0.726
  ],
  "tofucraft:soymeatdon": [
   13,
@@ -1520,83 +1520,83 @@ const FOOD_VALUES = {
  ],
  "urushi:kusa_mochi": [
   8,
-  0.852
+  0.822
  ],
  "dcs_climate:food/plate_fish_cooked": [
   10,
-  0.581
+  0.558
  ],
  "dcs_climate:food/wagashi_daifuku": [
   14,
-  0.432
+  0.409
  ],
  "dcs_climate:food/curry_butter_chicken": [
-  18,
-  0.594
+  17,
+  0.628
  ],
  "tofucraft:kinako_bread": [
-  12,
-  0.662
+  11,
+  0.705
  ],
  "sweetmagic:canele": [
   14,
-  0.741
+  0.71
  ],
  "sweetmagic:apple_jelly": [
   9,
-  0.76
+  0.736
  ],
  "dcs_climate:food/iwashi_mentai": [
   20,
-  0.434
+  0.431
  ],
  "sweetmagic:eclair": [
   16,
-  0.627
+  0.599
  ],
  "dcs_climate:food/galette_complete": [
   13,
-  0.801
+  0.789
  ],
  "dcs_climate:food/stew_tomyumpla": [
   17,
-  0.619
+  0.613
  ],
  "reagenica:chicken_saute": [
   15,
-  1.0
+  1.009
  ],
  "dcs_climate:food/curry_vindaloo": [
   18,
-  0.598
+  0.577
  ],
  "dcs_climate:food/kobachi_tuna_avocado": [
   15,
-  0.615
+  0.61
  ],
  "dcs_climate:food/grilled_crab": [
   8,
   0.375
  ],
  "dcs_climate:food/dumpling_cereals": [
-  6,
-  0.34
+  4,
+  0.386
  ],
  "tofucraft:zunda_ingot": [
   8,
-  1.0
+  1.049
  ],
  "sweetmagic:kurikinton": [
-  12,
-  0.515
+  11,
+  0.574
  ],
  "dcs_climate:food/plate_meat_cooked": [
   8,
-  0.852
+  0.822
  ],
  "dcs_climate:food/stick_fish_cooked": [
   11,
-  0.439
+  0.392
  ],
  "urushi:roasted_shiitake": [
   5,
@@ -1604,11 +1604,11 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/pasta_cod": [
   15,
-  0.605
+  0.571
  ],
  "urushi:rice_cake": [
   5,
-  0.699
+  0.584
  ],
  "sweetmagic:gyuudon": [
   19,
@@ -1619,164 +1619,164 @@ const FOOD_VALUES = {
   0.625
  ],
  "dcs_climate:food/cake_lemon": [
-  19,
-  0.406
+  18,
+  0.404
  ],
  "urushi:yakitori": [
   8,
-  0.852
+  0.822
  ],
  "sweetmagic:castella": [
   17,
-  0.459
+  0.423
  ],
  "dcs_climate:food/soup_cream_spinach": [
-  15,
-  0.478
+  14,
+  0.531
  ],
  "tofucraft:okarastick": [
   10,
-  0.423
+  0.392
  ],
  "dcs_climate:food/cup_coffee": [
   5,
   0.481
  ],
  "sweetmagic:sandwich_fruit": [
-  13,
-  0.81
+  12,
+  0.867
  ],
  "sweetmagic:dumpling": [
   15,
-  0.715
+  0.751
  ],
  "sweetmagic:devil_cake": [
   20,
-  0.415
+  0.384
  ],
  "sweetmagic:raspberrypie": [
-  14,
-  0.691
- ],
- "dcs_climate:food/drink_lassi_mango": [
-  7,
-  0.395
- ],
- "dcs_climate:food/stew_kharcho": [
-  15,
-  0.569
- ],
- "dcs_climate:food/icecream_citrus": [
-  15,
-  0.374
- ],
- "rats:plague_stew": [
-  12,
-  0.369
- ],
- "sweetmagic:baked_shrimp": [
-  11,
-  0.392
- ],
- "sweetmagic:sweet_potato": [
   13,
   0.744
  ],
+ "dcs_climate:food/drink_lassi_mango": [
+  7,
+  0.37
+ ],
+ "dcs_climate:food/stew_kharcho": [
+  14,
+  0.626
+ ],
+ "dcs_climate:food/icecream_citrus": [
+  14,
+  0.402
+ ],
+ "rats:plague_stew": [
+  11,
+  0.377
+ ],
+ "sweetmagic:baked_shrimp": [
+  11,
+  0.366
+ ],
+ "sweetmagic:sweet_potato": [
+  13,
+  0.702
+ ],
  "dcs_climate:food/udon_simple": [
-  15,
-  0.393
+  14,
+  0.425
  ],
  "dcs_climate:food/rice_jambalaya": [
   13,
   0.526
  ],
  "rats:assorted_vegetables": [
-  4,
-  0.297
+  2,
+  0.592
  ],
  "dcs_climate:food/sashimi_tuna": [
   8,
   0.375
  ],
  "sweetmagic:imokenpi": [
-  13,
-  0.403
+  12,
+  0.427
  ],
  "reagenica:seasoned_gohan": [
   14,
-  1.0
+  1.004
  ],
  "sweetmagic:sponge_cake": [
   16,
-  0.462
+  0.423
  ],
  "tofucraft:rice_nether_natto": [
   7,
-  0.726
+  0.621
  ],
  "urushi:salt_ramen": [
   8,
-  1.0
+  1.023
  ],
  "dcs_climate:food/cup_cappuccino": [
-  4,
-  0.375
+  3,
+  0.5
  ],
  "urushi:gyudon": [
   14,
-  0.967
+  0.961
  ],
  "dcs_climate:food/curry_spinach": [
   16,
-  0.622
+  0.59
  ],
  "dcs_climate:food/saute_gan_shao_yu": [
   16,
-  0.821
+  0.817
  ],
  "reagenica:cooked_matsutake": [
   3,
-  1.0
+  1.09
  ],
  "reagenica:fruit_salad": [
   6,
-  1.0
+  1.007
  ],
  "dcs_climate:food/soba_tenpura": [
-  19,
-  0.39
+  18,
+  0.418
  ],
  "reagenica:sushi_fugu": [
   13,
-  0.999
+  0.989
  ],
  "sweetmagic:riceball_salt": [
   13,
-  0.494
+  0.482
  ],
  "dcs_climate:food/stew_cream_mushroom": [
   13,
-  0.625
+  0.607
  ],
  "dcs_climate:food/taco_meat": [
-  19,
-  0.479
+  18,
+  0.511
  ],
  "reagenica:sushi_seabream": [
   13,
-  0.985
+  0.974
  ],
  "sweetmagic:natto_rice": [
-  9,
-  0.602
+  8,
+  0.705
  ],
  "dcs_climate:food/pasta_prawn": [
   13,
-  0.625
+  0.598
  ],
  "reagenica:onigiri_tunamayo": [
   13,
-  0.963
+  0.951
  ],
  "dcs_climate:food/cup_tea_berry": [
   8,
@@ -1784,23 +1784,23 @@ const FOOD_VALUES = {
  ],
  "urushi:salmon_roe_sushi": [
   10,
-  0.704
+  0.646
  ],
  "sweetmagic:berryorange_juice": [
   5,
-  0.481
+  0.453
  ],
  "dcs_climate:food/kobachi_taro_squid": [
   18,
-  0.572
+  0.57
  ],
  "urushi:karaage": [
   13,
-  0.775
+  0.769
  ],
  "sweetmagic:gateau_chocolat": [
   8,
-  0.614
+  0.581
  ],
  "dcs_climate:food/cup_saffron": [
   3,
@@ -1811,16 +1811,16 @@ const FOOD_VALUES = {
   0.479
  ],
  "sweetmagic:caramel_popcorn": [
-  17,
-  0.381
+  16,
+  0.393
  ],
  "sweetmagic:kurigohan": [
   11,
   0.645
  ],
  "dcs_climate:food/donut_cinnamon": [
-  19,
-  0.389
+  18,
+  0.388
  ],
  "dcs_climate:food/rice_taimeshi": [
   13,
@@ -1828,87 +1828,87 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:salmondon": [
   18,
-  0.502
+  0.498
  ],
  "dcs_climate:food/ramen_laksa": [
-  18,
-  0.588
+  17,
+  0.618
  ],
  "dcs_climate:food/chazuke_tai": [
   16,
-  0.414
+  0.407
  ],
  "northstar:ice_cream_cone": [
-  10,
-  0.435
+  9,
+  0.43
  ],
  "dcs_climate:food/rice_fish": [
   14,
-  0.39
+  0.378
  ],
  "tofucraft:nattohiyayakko": [
   17,
-  0.426
+  0.42
  ],
  "dcs_climate:food/cake_cream_vanilla": [
   16,
-  0.399
+  0.384
  ],
  "sweetmagic:choco_pie": [
   16,
-  0.521
+  0.488
  ],
  "dcs_climate:food/plate_bone_marrow_cooked": [
   11,
-  0.601
+  0.567
  ],
  "sweetmagic:sweet_and_sour_pork": [
-  15,
-  0.767
+  16,
+  0.773
  ],
  "dcs_climate:food/dumpling_tubers": [
-  4,
-  0.386
+  3,
+  0.369
  ],
  "dcs_climate:food/sweetpotato_cassava_cooked": [
   10,
-  0.423
+  0.358
  ],
  "dcs_climate:food/curry_biriyani": [
-  19,
-  0.577
+  18,
+  0.625
  ],
  "tofucraft:okara_donut": [
   10,
-  0.423
+  0.392
  ],
  "dcs_climate:food/soup_cream_corn": [
   13,
-  0.592
+  0.572
  ],
  "sweetmagic:japanese_fried_chicken": [
   20,
-  0.417
+  0.411
  ],
  "urushi:inari": [
-  9,
-  0.648
+  8,
+  0.726
  ],
  "dcs_climate:food/kobachi_chicken": [
   17,
-  0.624
+  0.621
  ],
  "dcs_climate:food/soup_cream_potato": [
   14,
-  0.514
+  0.496
  ],
  "urushi:mitarashi_dango": [
-  9,
-  0.796
+  8,
+  0.88
  ],
  "sweetmagic:waffle": [
   13,
-  0.684
+  0.635
  ],
  "sweetmagic:pork_soup": [
   16,
@@ -1916,19 +1916,19 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/donut_cocoa": [
   9,
-  0.43
+  0.383
  ],
  "tofucraft:tofusteak": [
   2,
   0.692
  ],
  "dcs_climate:food/salad_melon": [
-  9,
-  0.372
+  8,
+  0.43
  ],
  "tofucraft:pudding_soymilk": [
   7,
-  0.4
+  0.363
  ],
  "tofucraft:crimson_soup": [
   9,
@@ -1936,135 +1936,135 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/udon_kitsune": [
   16,
-  0.417
+  0.395
  ],
  "dcs_climate:food/cake_tarte_tatin": [
-  18,
-  0.387
+  17,
+  0.4
  ],
  "dcs_climate:food/rice_napa": [
   10,
-  0.435
+  0.404
  ],
  "sweetmagic:seaplant_soup": [
   14,
-  0.414
+  0.402
  ],
  "sweetmagic:saba_miso": [
   16,
-  0.517
+  0.512
  ],
  "sweetmagic:german_tree_cake": [
   16,
-  0.519
+  0.48
  ],
  "rats:rat_burger": [
   7,
-  1.0
+  0.955
  ],
  "urushi:sweetfish_with_salt": [
   8,
-  0.5
+  0.451
  ],
  "dcs_climate:food/omelet_basic": [
-  9,
-  0.76
+  8,
+  0.863
  ],
  "sweetmagic:marshmallow": [
   13,
-  0.489
+  0.477
  ],
  "dcs_climate:food/pasta_oil": [
-  12,
-  0.587
+  11,
+  0.642
  ],
  "dcs_climate:food/porridge_milk": [
   5,
-  0.581
+  0.508
  ],
  "reagenica:candied_fig": [
   11,
-  1.0
+  0.995
  ],
  "dcs_climate:food/plate_stuffed_bellpepper_cooked": [
   14,
-  0.619
+  0.598
  ],
  "reagenica:tarako": [
   4,
-  0.999
+  0.854
  ],
  "dcs_climate:food/deepfry_karaage": [
-  16,
-  0.39
+  15,
+  0.415
  ],
  "dcs_climate:food/casserole_janssons_frestelese_baked": [
-  19,
-  0.4
+  18,
+  0.424
  ],
  "dcs_climate:food/pasta_carbonara": [
   15,
-  0.605
+  0.594
  ],
  "sweetmagic:bagel": [
   8,
-  0.927
+  0.874
  ],
  "dcs_climate:food/tart_peach_baked": [
   19,
-  0.518
+  0.491
  ],
  "tofucraft:misodengaku": [
   14,
-  0.608
+  0.594
  ],
  "dcs_climate:food/crepe_baked": [
-  11,
-  0.402
+  10,
+  0.435
  ],
  "tofucraft:hell_red_soup": [
   10,
-  0.989
+  0.967
  ],
  "tofucraft:zundamanju": [
-  12,
-  0.401
+  11,
+  0.416
  ],
  "dcs_climate:food/donut_berry": [
-  19,
-  0.397
+  18,
+  0.402
  ],
  "sweetmagic:cheese_cake": [
   11,
-  1.0
+  0.975
  ],
  "sweetmagic:kiritanpo": [
-  14,
-  0.375
+  13,
+  0.429
  ],
  "sweetmagic:chocolate_muffin": [
-  18,
-  0.377
+  17,
+  0.394
  ],
  "dcs_climate:food/sausage_curry": [
   16,
-  0.802
+  0.778
  ],
  "dcs_climate:food/drink_soda_plum": [
   6,
-  0.369
+  0.327
  ],
  "dcs_climate:food/soup_gaspacho": [
   12,
-  0.616
+  0.566
  ],
  "dcs_climate:food/rice_jollof": [
   13,
   0.526
  ],
  "urushi:so": [
-  8,
-  0.398
+  7,
+  0.388
  ],
  "dcs_climate:food/wabowl_miso_carp": [
   16,
@@ -2072,27 +2072,27 @@ const FOOD_VALUES = {
  ],
  "reagenica:pizza_margherita": [
   9,
-  0.995
+  0.946
  ],
  "reagenica:mentaiko": [
   14,
-  1.0
+  1.026
  ],
  "reagenica:raisin_bread": [
   5,
-  1.0
+  1.07
  ],
  "tofucraft:steamed_bread": [
   8,
-  0.506
+  0.472
  ],
  "sweetmagic:salad_caesar": [
   19,
-  0.612
+  0.594
  ],
  "dcs_climate:food/drink_soda_mango": [
   6,
-  0.369
+  0.327
  ],
  "tofucraft:meatwrapped_yuba": [
   7,
@@ -2100,107 +2100,107 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/pizza_mentai_baked": [
   18,
-  0.493
+  0.475
  ],
  "sweetmagic:raw_egg_rice": [
   9,
-  0.711
+  0.686
  ],
  "sweetmagic:hamburger": [
   20,
-  0.656
+  0.678
  ],
  "dcs_climate:food/curry_rice": [
-  17,
-  0.572
+  16,
+  0.618
  ],
  "dcs_climate:food/sandwich_salmon": [
-  15,
-  0.397
+  14,
+  0.429
  ],
  "sweetmagic:steak_hamburg": [
   10,
-  0.417
+  0.482
  ],
  "sweetmagic:cafe_latte": [
   6,
-  0.445
+  0.409
  ],
  "reagenica:onigiri_miso": [
   13,
-  0.986
+  0.983
  ],
  "tofucraft:tofusomenbowl_glass": [
   20,
-  0.403
+  0.387
  ],
  "sweetmagic:baked_banana": [
-  10,
-  0.358
+  9,
+  0.414
  ],
  "dcs_climate:food/drink_soda_grape": [
   5,
-  0.372
+  0.337
  ],
  "dcs_climate:food/zarusoba_siso": [
   20,
-  0.49
+  0.48
  ],
  "dcs_climate:food/tempura_umesiso": [
   18,
-  0.395
+  0.385
  ],
  "reagenica:kakiage": [
   8,
-  0.986
+  0.912
  ],
  "create:honeyed_apple": [
-  4,
-  0.692
+  10,
+  0.84
  ],
  "sweetmagic:roll_cabbage": [
   13,
-  0.722
+  0.752
  ],
  "tofucraft:yakionigiri_shoyu": [
   13,
-  0.693
+  0.678
  ],
  "reagenica:maitake_salmon_gohan": [
   14,
-  1.0
+  1.004
  ],
  "dcs_climate:food/stick_lettuce_cooked": [
-  13,
-  0.366
+  12,
+  0.401
  ],
  "dcs_climate:food/large_bowl_fish": [
   11,
   0.713
  ],
  "sweetmagic:lemon_cookie": [
-  16,
-  0.486
+  15,
+  0.513
  ],
  "dcs_climate:food/curry_massaman": [
-  17,
-  0.571
+  16,
+  0.602
  ],
  "tofucraft:yakionigiri_miso": [
   13,
-  0.693
+  0.678
  ],
  "dcs_climate:food/sandwich_egg": [
+  12,
+  0.427
+ ],
+ "dcs_climate:food/sandwich_fruit": [
   13,
   0.403
  ],
- "dcs_climate:food/sandwich_fruit": [
-  14,
-  0.39
- ],
  "sweetmagic:blueberry_muffin": [
-  16,
-  0.486
+  15,
+  0.513
  ],
  "dcs_climate:food/cup_coffee_cardamom": [
   6,
@@ -2208,55 +2208,55 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/kobachi_pumpkin": [
   17,
-  0.612
+  0.609
  ],
  "reagenica:fig_vinegar_drink": [
   6,
-  0.773
+  0.755
  ],
  "sweetmagic:sandwich": [
-  17,
-  0.594
+  16,
+  0.626
  ],
  "sweetmagic:spinach_egg": [
   14,
-  0.785
+  0.78
  ],
  "dcs_climate:food/ramen_tantan_sesami": [
   14,
-  0.622
+  0.601
  ],
  "dcs_climate:food/salad_tofu": [
   10,
-  0.423
+  0.392
  ],
  "sweetmagic:baked_sweetpotato": [
   11,
-  0.439
+  0.392
  ],
  "dcs_climate:food/tempura_vegi": [
-  16,
-  0.387
+  15,
+  0.421
  ],
  "sweetmagic:lemon_shaved_ice": [
-  13,
-  0.366
+  12,
+  0.401
  ],
  "dcs_climate:food/drink_guava": [
   5,
-  0.372
+  0.337
  ],
  "tofucraft:monster_jerky": [
-  10,
-  0.372
+  9,
+  0.43
  ],
  "tofucraft:nanban": [
-  15,
-  0.664
+  14,
+  0.742
  ],
  "sweetmagic:fish_and_chips": [
   14,
-  0.739
+  0.714
  ],
  "dcs_climate:food/food_tsukemono": [
   12,
@@ -2271,16 +2271,16 @@ const FOOD_VALUES = {
   0.492
  ],
  "sweetmagic:youkan": [
-  8,
-  0.927
+  7,
+  1.101
  ],
  "dcs_climate:food/drink_apple": [
   3,
   0.535
  ],
  "sweetmagic:ice_choco": [
-  14,
-  0.731
+  13,
+  0.792
  ],
  "dcs_climate:food/saute_baiqieji": [
   11,
@@ -2288,11 +2288,11 @@ const FOOD_VALUES = {
  ],
  "urushi:shrimp_sushi": [
   8,
-  0.726
+  0.654
  ],
  "sweetmagic:sauteed_mushrooms": [
-  13,
-  0.576
+  12,
+  0.621
  ],
  "sweetmagic:honey_lemon": [
   9,
@@ -2300,59 +2300,59 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/cup_tea_lemon": [
   8,
-  0.442
+  0.435
  ],
  "urushi:syari": [
-  7,
-  0.357
+  6,
+  0.403
  ],
  "reagenica:berry_vinegar_drink": [
   6,
-  0.773
+  0.755
  ],
  "dcs_climate:food/food_yogult": [
-  13,
-  0.372
+  12,
+  0.427
  ],
  "dcs_climate:food/saute_koushuiji": [
   15,
-  0.83
+  0.827
  ],
  "dcs_climate:food/donut_coconut": [
-  19,
-  0.397
+  18,
+  0.402
  ],
  "dcs_climate:food/sausage_saute": [
   13,
-  0.787
+  0.762
  ],
  "dcs_climate:food/bread_square_baked": [
-  12,
-  0.369
+  10,
+  0.435
  ],
  "sweetmagic:strawberry_jelly": [
   9,
-  0.76
+  0.736
  ],
  "dcs_climate:food/zarusoba": [
   20,
-  0.48
+  0.471
  ],
  "dcs_climate:food/porridge_saffron": [
   14,
-  0.576
+  0.568
  ],
  "dcs_climate:food/pizza_tomato_baked": [
   12,
-  0.539
+  0.462
  ],
  "sweetmagic:maritozzo": [
-  19,
-  0.387
+  18,
+  0.4
  ],
  "create:sweet_roll": [
-  8,
-  0.804
+  7,
+  0.726
  ],
  "tofucraft:cooked_tofufish": [
   6,
@@ -2360,47 +2360,47 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/soup_cream_parsnip": [
   14,
-  0.514
+  0.496
  ],
  "sweetmagic:butter_toast": [
-  14,
-  0.37
+  13,
+  0.378
  ],
  "dcs_climate:food/ramen_okinawa": [
   18,
-  0.619
+  0.609
  ],
  "dcs_climate:food/bread_flat_baked": [
-  10,
-  0.372
+  8,
+  0.451
  ],
  "dcs_climate:food/sweetpotato_cooked": [
-  12,
-  0.401
+  11,
+  0.416
  ],
  "tofucraft:soy_chocolate": [
-  10,
-  0.435
+  9,
+  0.43
  ],
  "dcs_climate:food/food_sauerkraut": [
   15,
-  0.429
+  0.403
  ],
  "sweetmagic:coconut_milk_liqueur": [
-  6,
-  0.687
+  5,
+  0.873
  ],
  "dcs_climate:food/stick_eggplant_cooked": [
   10,
-  0.423
+  0.358
  ],
  "dcs_climate:food/plate_big_garlic_cooked": [
   10,
-  0.845
+  0.786
  ],
  "tofucraft:chikuwa": [
-  11,
-  0.567
+  10,
+  0.634
  ],
  "rats:string_cheese": [
   10,
@@ -2408,23 +2408,23 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/kobachi_skipjack_avocado": [
   15,
-  0.636
+  0.631
  ],
  "tofucraft:goheimochi": [
   14,
-  0.648
+  0.628
  ],
  "dcs_climate:food/phat_thai_prawn": [
   16,
-  0.633
+  0.626
  ],
  "dcs_climate:food/crepe_berry": [
   20,
-  0.42
+  0.395
  ],
  "dcs_climate:food/kobachi_age": [
   18,
-  0.578
+  0.575
  ],
  "dcs_climate:food/hotpot_crab": [
   13,
@@ -2432,27 +2432,27 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:cream_filled_roll": [
   14,
-  0.774
+  0.74
  ],
  "dcs_climate:food/saute_sanbeiji": [
   14,
-  0.785
+  0.78
  ],
  "dcs_climate:food/cup_caffe_latte": [
-  4,
-  0.375
+  3,
+  0.5
  ],
  "reagenica:carrot_stick_with_misomayo": [
   11,
-  1.0
+  0.999
  ],
  "tofucraft:ricesoborotofu": [
   15,
-  0.655
+  0.631
  ],
  "sweetmagic:cream_puff": [
-  15,
-  0.64
+  14,
+  0.683
  ],
  "dcs_climate:food/cup_hibiscus": [
   4,
@@ -2460,11 +2460,11 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:cream_brulee": [
   15,
-  0.426
+  0.399
  ],
  "dcs_climate:food/saute_green": [
   8,
-  0.852
+  0.822
  ],
  "rats:cooked_rat": [
   4,
@@ -2472,15 +2472,15 @@ const FOOD_VALUES = {
  ],
  "reagenica:beans_soup": [
   10,
-  1.0
+  1.051
  ],
  "dcs_climate:food/wabowl_miso_tofu": [
   16,
   0.591
  ],
  "dcs_climate:food/casserole_gratin_shrimp_baked": [
-  20,
-  0.4
+  19,
+  0.417
  ],
  "dcs_climate:food/sashimi_salmon": [
   8,
@@ -2488,19 +2488,19 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:salmon_meuniere": [
   13,
-  0.635
+  0.59
  ],
  "reagenica:fried_salmon": [
   9,
-  1.0
+  0.925
  ],
  "dcs_climate:food/plate_stuffed_paprika_cooked": [
   14,
-  0.619
+  0.598
  ],
  "dcs_climate:food/soup_tarator": [
-  14,
-  0.564
+  13,
+  0.62
  ],
  "dcs_climate:food/food_kimchi": [
   17,
@@ -2508,15 +2508,15 @@ const FOOD_VALUES = {
  ],
  "tofucraft:agedashi_tofu": [
   16,
-  0.586
+  0.568
  ],
  "dcs_climate:food/rice_ketchup": [
   19,
-  0.483
+  0.475
  ],
  "reagenica:ginkgo_gohan": [
   12,
-  0.958
+  0.957
  ],
  "dcs_climate:food/cup_tea_apple": [
   8,
@@ -2524,95 +2524,95 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/zarusoba_tea": [
   11,
-  0.408
+  0.4
  ],
  "sweetmagic:ogura_toast": [
-  16,
-  0.593
+  15,
+  0.623
  ],
  "dcs_climate:food/rice_chaofan": [
   15,
-  0.518
+  0.497
  ],
  "reagenica:chicken_saute_with_potato": [
   15,
-  1.0
+  1.009
  ],
  "dcs_climate:food/soba_simple": [
   15,
-  0.429
+  0.403
  ],
  "dcs_climate:food/salad_citrus": [
-  9,
-  0.372
+  8,
+  0.43
  ],
  "dcs_climate:food/deepfry_croquette_fish": [
   17,
-  0.426
+  0.397
  ],
  "reagenica:meat_wine": [
   6,
-  0.922
+  0.903
  ],
  "urushi:squid_sushi": [
   9,
-  0.701
+  0.648
  ],
  "dcs_climate:food/curry_fish": [
-  17,
-  0.571
+  16,
+  0.602
  ],
  "sweetmagic:baked_eggplant": [
   11,
-  0.392
+  0.366
  ],
  "urushi:sakura_mochi": [
   8,
-  0.852
+  0.822
  ],
  "reagenica:corn_bread": [
   5,
-  1.0
+  1.07
  ],
  "tofucraft:rice_nether_natto_leek": [
   8,
-  0.726
+  0.654
  ],
  "dcs_climate:food/sandwich_reuben": [
   20,
-  0.407
+  0.381
  ],
  "dcs_climate:food/kobachi_pork": [
   16,
-  0.608
+  0.604
  ],
  "dcs_climate:food/udon_tenpura": [
   18,
-  0.422
+  0.399
  ],
  "sweetmagic:tiramisu": [
-  16,
-  0.375
+  15,
+  0.406
  ],
  "dcs_climate:food/casserole_moussaka_baked": [
   18,
-  0.413
+  0.38
  ],
  "dcs_climate:food/ramen_tonkotsu": [
-  15,
-  0.571
+  14,
+  0.628
  ],
  "dcs_climate:food/pizza_margherita_baked": [
-  15,
-  0.478
+  14,
+  0.496
  ],
  "reagenica:roasted_ginkgo": [
   3,
-  1.0
+  1.09
  ],
  "tofucraft:ricenattoleek": [
   8,
-  0.726
+  0.654
  ],
  "dcs_climate:food/soup_chinese_egg": [
   12,
@@ -2628,27 +2628,27 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:salmon_carpaccio": [
   11,
-  0.639
+  0.624
  ],
  "dcs_climate:food/stick_mutton_cooked": [
   11,
-  0.439
+  0.392
  ],
  "reagenica:pizza_corn": [
   9,
-  0.995
+  0.946
  ],
  "sweetmagic:fruit_wine": [
   4,
-  0.59
+  0.547
  ],
  "urushi:pickled_japanese_apricot": [
-  7,
-  0.388
+  6,
+  0.443
  ],
  "dcs_climate:food/pasta_beef": [
   15,
-  0.603
+  0.586
  ],
  "dcs_climate:food/stew_consomme_vegetable": [
   13,
@@ -2656,79 +2656,79 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/cup_cocoa_milk": [
   6,
-  0.401
+  0.34
  ],
  "reagenica:cooked_onion": [
   3,
-  1.0
+  1.09
  ],
  "dcs_climate:food/tart_quiche_cod_baked": [
   17,
-  0.514
+  0.483
  ],
  "dcs_climate:food/soup_cream_pumpkin": [
   14,
-  0.514
+  0.496
  ],
  "tofucraft:tttburger": [
   9,
-  0.921
+  0.804
  ],
  "tofucraft:miso_cheese_dengaku": [
   12,
-  0.853
+  0.846
  ],
  "tofucraft:tofuegg": [
   13,
   0.403
  ],
  "dcs_climate:food/donut_jelly": [
-  20,
-  0.38
+  19,
+  0.385
  ],
  "dcs_climate:food/icecream_watermelon": [
-  15,
-  0.393
+  14,
+  0.414
  ],
  "tofucraft:ricenatto": [
   7,
-  0.726
+  0.621
  ],
  "dcs_climate:food/cup_tea_black_milk": [
   8,
-  0.455
+  0.442
  ],
  "sweetmagic:riceball_grilled": [
   20,
-  0.407
+  0.403
  ],
  "tofucraft:soy_karaage": [
   15,
-  0.583
+  0.577
  ],
  "dcs_climate:food/creamsoda_mallow": [
   9,
-  0.383
+  0.367
  ],
  "sweetmagic:softcream_strawberry": [
-  15,
-  0.433
+  14,
+  0.461
  ],
  "sweetmagic:short_cake": [
-  9,
-  0.963
+  8,
+  1.045
  ],
  "tofucraft:onigiri": [
   5,
-  0.699
+  0.584
  ],
  "sweetmagic:orange_jelly": [
   9,
-  0.76
+  0.736
  ],
  "reagenica:nori": [
   3,
-  1.0
+  1.09
  ],
  "dcs_climate:food/cup_tea_chai": [
   8,
@@ -2736,35 +2736,35 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:peach_compote": [
   9,
-  0.602
+  0.571
  ],
  "sweetmagic:pork_cutlet": [
   15,
-  0.412
+  0.403
  ],
  "reagenica:pot_au_feu": [
   11,
-  0.974
+  0.973
  ],
  "sweetmagic:peppers_stuffed_with_meat": [
-  17,
-  0.63
+  18,
+  0.592
  ],
  "sweetmagic:jam_toast": [
-  18,
-  0.391
+  17,
+  0.41
  ],
  "dcs_climate:food/ramen_houtou": [
   16,
-  0.633
+  0.622
  ],
  "dcs_climate:food/fish_meuniere": [
   15,
-  0.412
+  0.383
  ],
  "sweetmagic:strawberry_milk": [
   4,
-  0.917
+  0.863
  ],
  "dcs_climate:food/rice_seki": [
   10,
@@ -2776,91 +2776,91 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:omelet_rice": [
   15,
-  0.81
+  0.814
  ],
  "reagenica:onion_soup": [
   10,
-  1.0
+  1.051
  ],
  "dcs_climate:food/saute_yuxiang_rousi": [
   16,
-  0.83
+  0.825
  ],
  "urushi:cheese_gyudon": [
   14,
-  1.0
+  0.992
  ],
  "reagenica:onigiri_soysauce": [
   13,
-  0.986
+  0.983
  ],
  "sweetmagic:chocolate": [
-  8,
-  0.917
+  7,
+  1.058
  ],
  "dcs_climate:food/kobachi_radish_squid": [
   18,
-  0.572
+  0.57
  ],
  "dcs_climate:food/stick_pork_cooked": [
   11,
-  0.439
+  0.392
  ],
  "tofucraft:riceburger": [
   9,
-  0.914
+  0.838
  ],
  "dcs_climate:food/drink_soda_blue": [
-  6,
-  0.327
+  5,
+  0.464
  ],
  "urushi:cooked_sweetfish_with_salt": [
   8,
-  0.669
+  0.63
  ],
  "tofucraft:kinakomanju": [
   11,
-  0.439
+  0.366
  ],
  "dcs_climate:food/cup_cocoa": [
   5,
-  0.358
+  0.323
  ],
  "sweetmagic:steamed_bun": [
   8,
-  0.647
+  0.676
  ],
  "sweetmagic:fried_rice": [
-  16,
-  0.641
+  17,
+  0.64
  ],
  "dcs_climate:food/drink_milkshake": [
   8,
-  0.414
+  0.407
  ],
  "sweetmagic:softcream_chocolate": [
-  14,
-  0.723
+  13,
+  0.782
  ],
  "sweetmagic:riceball_salmon": [
   13,
-  0.635
+  0.627
  ],
  "dcs_climate:food/salad_potato": [
   11,
-  0.439
+  0.416
  ],
  "urushi:gravel_sushi": [
-  8,
-  0.654
+  7,
+  0.675
  ],
  "dcs_climate:food/cup_coffee_milk": [
   6,
-  0.472
+  0.438
  ],
  "dcs_climate:food/bread_round_baked": [
-  9,
-  0.389
+  8,
+  0.398
  ],
  "dcs_climate:food/sashimi_squid": [
   8,
@@ -2868,7 +2868,7 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/stew_borsch": [
   14,
-  0.579
+  0.564
  ],
  "dcs_climate:food/wabowl_miso_pork": [
   16,
@@ -2876,47 +2876,47 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/drink_soda_citrus": [
   6,
-  0.369
+  0.327
  ],
  "dcs_climate:food/ramen_lanzhou_beef": [
   14,
-  0.608
+  0.594
  ],
  "tofucraft:tofucookie": [
-  7,
-  0.357
+  6,
+  0.403
  ],
  "dcs_climate:food/simmered_fish": [
   20,
-  0.475
+  0.472
  ],
  "dcs_climate:food/bread_corn_baked": [
-  15,
-  0.426
+  14,
+  0.432
  ],
  "dcs_climate:food/soba_tsukimi": [
   17,
-  0.424
+  0.407
  ],
  "sweetmagic:witch_cake": [
   18,
-  0.51
+  0.478
  ],
  "dcs_climate:food/cup_hot_milk": [
   4,
-  0.375
+  0.315
  ],
  "dcs_climate:food/large_bowl_lamb": [
   13,
-  0.708
+  0.693
  ],
  "dcs_climate:food/sundae_affogato": [
   16,
-  0.402
+  0.379
  ],
  "mna:mana_coffee": [
   4,
-  0.977
+  0.901
  ],
  "dcs_climate:food/bottle_beer": [
   7,
@@ -2924,67 +2924,67 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:peach_jelly": [
   9,
-  0.76
+  0.736
  ],
  "reagenica:pumpkin_tempura": [
-  7,
-  0.947
+  6,
+  1.048
  ],
  "dcs_climate:food/pizza_romana_baked": [
-  18,
-  0.493
+  17,
+  0.525
  ],
  "sweetmagic:japanese_mixed_rice": [
-  16,
-  0.664
+  17,
+  0.682
  ],
  "dcs_climate:food/tart_pistachio_baked": [
-  18,
-  0.496
+  17,
+  0.516
  ],
  "dcs_climate:food/large_bowl_beef": [
   13,
-  0.708
+  0.693
  ],
  "rats:potato_knishes": [
   11,
-  1.0
+  1.012
  ],
  "sweetmagic:croissant": [
-  14,
-  0.63
+  13,
+  0.672
  ],
  "dcs_climate:food/crepe_cocoa": [
-  10,
-  0.369
+  9,
+  0.437
  ],
  "dcs_climate:food/kobachi_bamboo": [
   17,
-  0.612
+  0.609
  ],
  "sweetmagic:salad_caprese": [
   14,
-  0.414
+  0.407
  ],
  "reagenica:matsutake_gohan": [
   11,
-  1.0
+  1.065
  ],
  "dcs_climate:food/drink_grape": [
   3,
   0.535
  ],
  "urushi:baked_mochocho": [
-  10,
-  0.746
+  9,
+  0.866
  ],
  "tofucraft:nethermanju": [
-  7,
-  0.357
+  6,
+  0.403
  ],
  "dcs_climate:food/cup_mallow_lemon": [
   5,
-  0.358
+  0.323
  ],
  "dcs_climate:food/cup_tea_green": [
   4,
@@ -2992,15 +2992,15 @@ const FOOD_VALUES = {
  ],
  "reagenica:sushi": [
   13,
-  0.999
+  0.989
  ],
  "create:chocolate_glazed_berries": [
   4,
   0.692
  ],
  "sweetmagic:stew": [
-  10,
-  0.894
+  11,
+  0.954
  ],
  "dcs_climate:food/fried_egg_bacon": [
   13,
@@ -3012,27 +3012,27 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:cup_cake": [
   7,
-  0.64
+  0.592
  ],
  "reagenica:gohan": [
   10,
-  1.0
+  1.07
  ],
  "dcs_climate:food/cup_cappuccino_syrup": [
   7,
-  0.453
+  0.421
  ],
  "dcs_climate:food/bread_cinnamon_baked": [
-  13,
-  0.403
+  12,
+  0.389
  ],
  "urushi:ohagi": [
-  8,
-  0.726
+  7,
+  0.861
  ],
  "dcs_climate:food/saute_gan_shao_xia": [
   12,
-  0.824
+  0.816
  ],
  "tofucraft:red_soup": [
   11,
@@ -3044,7 +3044,7 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:madeleine": [
   14,
-  0.688
+  0.659
  ],
  "tofucraft:koyadofustew": [
   19,
@@ -3052,31 +3052,31 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/drink_berry": [
   5,
-  0.372
+  0.337
  ],
  "reagenica:onigiri_mentai": [
   16,
-  0.956
+  0.954
  ],
  "dcs_climate:food/soup_jute": [
-  15,
-  0.571
+  14,
+  0.615
  ],
  "dcs_climate:food/tart_lemon_baked": [
-  17,
-  0.506
+  16,
+  0.53
  ],
  "dcs_climate:food/curry_red": [
   16,
-  0.6
+  0.591
  ],
  "tofucraft:edamame_rice": [
-  8,
-  0.59
+  7,
+  0.643
  ],
  "tofucraft:steamed_bread_cocoa": [
   7,
-  0.414
+  0.39
  ],
  "sweetmagic:boiled_edamame": [
   9,
@@ -3084,11 +3084,11 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/sandwich_blt": [
   17,
-  0.415
+  0.397
  ],
  "dcs_climate:food/rice_barley": [
-  8,
-  0.375
+  7,
+  0.432
  ],
  "tofucraft:tastybeefstew": [
   12,
@@ -3096,47 +3096,47 @@ const FOOD_VALUES = {
  ],
  "reagenica:oyakodon": [
   15,
-  0.972
+  0.97
  ],
  "dcs_climate:food/chazuke_sake": [
   8,
-  0.431
+  0.424
  ],
  "dcs_climate:food/wabowl_shiruko": [
   10,
-  0.625
+  0.581
  ],
  "dcs_climate:food/plate_legs_cooked": [
   9,
-  0.59
+  0.559
  ],
  "tofucraft:tofuminced": [
-  10,
-  0.423
+  9,
+  0.414
  ],
  "dcs_climate:food/tart_quiche_potato_baked": [
-  17,
-  0.488
+  16,
+  0.509
  ],
  "reagenica:sausage": [
   13,
-  0.983
+  0.964
  ],
  "sweetmagic:cake_chiffon": [
   11,
-  0.627
+  0.578
  ],
  "tofucraft:tofuzunda": [
-  16,
-  0.402
+  15,
+  0.421
  ],
  "dcs_climate:food/icecream_grape": [
-  15,
-  0.374
+  14,
+  0.402
  ],
  "dcs_climate:food/kobachi_sweetpotato": [
   10,
-  0.625
+  0.581
  ],
  "reagenica:raw_tonkatsu": [
   2,
@@ -3144,35 +3144,35 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:softcream_vannila": [
   16,
-  0.423
+  0.393
  ],
  "dcs_climate:food/tempura_ikaten": [
   13,
-  0.432
+  0.403
  ],
  "dcs_climate:food/stew_cream_shrimp": [
-  14,
-  0.576
+  13,
+  0.642
  ],
  "reagenica:chawanmushi": [
   12,
-  1.0
+  1.021
  ],
  "dcs_climate:food/pizza_tonno_baked": [
-  16,
-  0.493
+  15,
+  0.521
  ],
  "sweetmagic:talttatan": [
   13,
-  0.77
+  0.731
  ],
  "sweetmagic:apple_muffin": [
   12,
-  0.815
+  0.766
  ],
  "reagenica:tonkatsu": [
   9,
-  1.0
+  0.925
  ],
  "dcs_climate:food/large_bowl_cabbage": [
   11,
@@ -3180,43 +3180,43 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:sandwitch_egg": [
   14,
-  0.785
+  0.752
  ],
  "sweetmagic:buridaikon": [
   18,
-  0.422
+  0.418
  ],
  "reagenica:raw_pumpkin_tempura": [
   2,
   0.2
  ],
  "urushi:hiyayakko": [
-  7,
-  0.357
+  6,
+  0.403
  ],
  "dcs_climate:food/crepe_apple": [
-  20,
-  0.389
+  19,
+  0.407
  ],
  "tofucraft:apricotjerry_bread": [
   9,
-  0.711
+  0.659
  ],
  "sweetmagic:choko_cornet": [
   20,
-  0.487
+  0.458
  ],
  "sweetmagic:toast": [
-  16,
-  0.399
+  15,
+  0.417
  ],
  "tofucraft:zunda_mochi": [
-  10,
-  0.581
+  9,
+  0.62
  ],
  "dcs_climate:food/cake_chocolate": [
-  19,
-  0.406
+  18,
+  0.404
  ],
  "urushi:cooked_sweetfish": [
   6,
@@ -3227,52 +3227,52 @@ const FOOD_VALUES = {
   0.357
  ],
  "dcs_climate:food/porridge_squid": [
-  14,
-  0.576
+  13,
+  0.642
  ],
  "sweetmagic:nikujaga": [
-  18,
-  0.446
+  20,
+  0.433
  ],
  "sweetmagic:donut_plane": [
   13,
-  0.728
+  0.676
  ],
  "dcs_climate:food/stew_cullenskink": [
   14,
-  0.622
+  0.601
  ],
  "reagenica:cream_stew": [
   12,
-  1.0
+  0.988
  ],
  "dcs_climate:food/cake_baklava": [
-  18,
-  0.406
+  17,
+  0.423
  ],
  "dcs_climate:food/sundae_cocoa": [
   9,
-  0.395
+  0.369
  ],
  "reagenica:apple_vinegar_drink": [
   6,
-  0.773
+  0.755
  ],
  "dcs_climate:food/bread_anko_baked": [
-  14,
-  0.39
+  13,
+  0.403
  ],
  "dcs_climate:food/kobachi_namerou": [
   15,
-  0.594
+  0.588
  ],
  "dcs_climate:food/wabowl_miso_mushroom": [
   16,
   0.574
  ],
  "dcs_climate:food/wagashi_bota": [
-  13,
-  0.397
+  12,
+  0.42
  ],
  "urushi:rice": [
   4,
@@ -3280,31 +3280,31 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:pudding": [
   11,
-  0.663
+  0.633
  ],
  "dcs_climate:food/drink_peach": [
   3,
   0.535
  ],
  "dcs_climate:food/icecream_mango": [
-  15,
-  0.374
+  14,
+  0.402
  ],
  "dcs_climate:food/cup_tea_blue_jasmine": [
   7,
   0.409
  ],
  "sweetmagic:sweetpotato_seed": [
-  7,
-  0.357
+  6,
+  0.403
  ],
  "dcs_climate:food/casserole_doria_baked": [
   16,
-  0.632
+  0.612
  ],
  "sweetmagic:milk_pack": [
   3,
-  0.5
+  0.403
  ],
  "dcs_climate:food/stew_goulash": [
   13,
@@ -3312,27 +3312,27 @@ const FOOD_VALUES = {
  ],
  "dcs_climate:food/udon_tsukimi": [
   17,
-  0.401
+  0.382
  ],
  "dcs_climate:food/donut_sugar": [
-  18,
+  17,
   0.412
  ],
  "dcs_climate:food/cake_cream_sesami": [
-  14,
-  0.385
+  13,
+  0.426
  ],
  "northstar:chocolate_ice_cream": [
-  8,
-  0.804
+  7,
+  0.877
  ],
  "dcs_climate:food/salad_green": [
-  9,
-  0.372
+  8,
+  0.43
  ],
  "dcs_climate:food/ramen_miso": [
   17,
-  0.594
+  0.584
  ],
  "urushi:kitsune_udon": [
   8,
@@ -3340,39 +3340,39 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:orange_tart": [
   13,
-  0.775
+  0.736
  ],
  "sweetmagic:cocoa": [
-  6,
-  0.445
+  5,
+  0.59
  ],
  "dcs_climate:food/large_bowl_carpaccio": [
   13,
-  0.426
+  0.397
  ],
  "tofucraft:tofufried_pouch": [
-  8,
-  0.654
+  7,
+  0.675
  ],
  "tofucraft:soystick": [
   7,
-  0.643
+  0.587
  ],
  "dcs_climate:food/cup_tea_blue": [
   7,
   0.36
  ],
  "dcs_climate:food/pasta_roe": [
-  17,
-  0.574
+  16,
+  0.622
  ],
  "dcs_climate:food/pasta_basil": [
   12,
-  0.635
+  0.599
  ],
  "dcs_climate:food/kobachi_taro": [
   17,
-  0.612
+  0.609
  ],
  "reagenica:pork_miso_grill": [
   15,
@@ -3380,43 +3380,43 @@ const FOOD_VALUES = {
  ],
  "sweetmagic:salad_potate": [
   15,
-  0.429
+  0.412
  ],
  "tofucraft:tofuannin": [
-  14,
-  0.37
+  13,
+  0.378
  ],
  "dcs_climate:food/grilled_white_fish": [
   10,
   0.435
  ],
  "dcs_climate:food/sandwich_marmalade": [
-  14,
-  0.39
+  13,
+  0.403
  ],
  "tofucraft:edamame_templa": [
-  13,
-  0.372
+  12,
+  0.409
  ],
  "sweetmagic:salt_popcorn": [
   11,
-  0.402
+  0.377
  ],
  "reagenica:ikura": [
   4,
-  0.999
+  0.854
  ],
  "dcs_climate:food/pasta_tomato": [
   13,
-  0.607
+  0.578
  ],
  "reagenica:fried_cod": [
   9,
-  1.0
+  0.925
  ],
  "sweetmagic:strawberry_shaved_ice": [
-  13,
-  0.366
+  12,
+  0.401
  ],
  "reagenica:sushi_salmon": [
   7,

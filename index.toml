@@ -1037,6 +1037,10 @@ file = "kubejs/client_scripts/example.js"
 hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
 
 [[files]]
+file = "kubejs/client_scripts/quiet_opium_log.js"
+hash = "f00b23b2d77b3fed4f8b154d91fdc31445eeb8fb965ffea1056b13cd0cf44818"
+
+[[files]]
 file = "kubejs/config/client.properties"
 hash = "6d67b7e2ef889962d0e0eda53f3e4f6d5f3d80719426cdfa0a7b122b8d834dda"
 

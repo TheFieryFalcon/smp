@@ -5493,10 +5493,6 @@ file = "kubejs/data/urushi/recipes/yokan.json"
 hash = "40e3165b869b2ec15225a8994065172bc75ccac06cf57212002a7789920aab0f"
 
 [[files]]
-file = "kubejs/server_scripts/butcher_reroll.js"
-hash = "b0ade5253e320d24a23ef3b033318f0cd87a53dcc69616f9d2554d7c15df0996"
-
-[[files]]
 file = "kubejs/server_scripts/chain_anchor.js"
 hash = "b2233aee4b056809d984c8e70bcd7487c4d497e4840311bbd9bbe5602d3a6cad"
 
@@ -5555,10 +5551,6 @@ hash = "2fc1a87342b3063b5890db9c89c6c5c82691c3fecd3b176aa2848c0332297d2a"
 [[files]]
 file = "kubejs/startup_scripts/rabbit_stew.js"
 hash = "8aa88c5c0d223d84221b9f0e4a203a4375a1b93467b289eca243396348ff795c"
-
-[[files]]
-file = "kubejs/startup_scripts/trades.js"
-hash = "d0d26c11d8acef1dd687d09e0eebb7b6e44c6311d25155f361f034661340ecbd"
 
 [[files]]
 file = "mods/ArcaneArchives-1.0.2_Neoforge-1.20.1.jar"

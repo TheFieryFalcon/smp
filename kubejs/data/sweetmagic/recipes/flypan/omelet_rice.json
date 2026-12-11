@@ -22,7 +22,7 @@
    "tag": "forge:ketchup"
   },
   {
-   "tag": "forge:butter"
+   "item": "quanpack:prep_omelet_rice"
   }
  ],
  "input_fluids": [

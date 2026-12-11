@@ -22,7 +22,7 @@
    "tag": "forge:eggs"
   },
   {
-   "tag": "forge:butter"
+   "item": "quanpack:prep_yule_log"
   }
  ],
  "input_fluids": [

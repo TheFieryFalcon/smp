@@ -22,7 +22,7 @@
    "tag": "forge:soysauce"
   },
   {
-   "tag": "forge:oil"
+   "item": "quanpack:prep_steamed_bun"
   }
  ],
  "input_fluids": [

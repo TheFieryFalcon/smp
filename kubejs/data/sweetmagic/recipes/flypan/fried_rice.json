@@ -22,7 +22,7 @@
    "tag": "forge:cook/pork"
   },
   {
-   "tag": "forge:soysauce"
+   "item": "quanpack:prep_fried_rice"
   }
  ],
  "input_fluids": [

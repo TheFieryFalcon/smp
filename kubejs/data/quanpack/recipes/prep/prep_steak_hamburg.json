@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:ketchup"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_steak_hamburg",
+  "count": 1
+ }
+}

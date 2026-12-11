@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:bread_crumbs"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_croquette",
+  "count": 1
+ }
+}

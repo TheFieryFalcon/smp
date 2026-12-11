@@ -22,7 +22,7 @@
    "tag": "forge:eggs"
   },
   {
-   "tag": "forge:ketchup"
+   "item": "quanpack:prep_steak_hamburg"
   }
  ],
  "input_fluids": [

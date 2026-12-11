@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "item": "dcs_climate:food/food_soysauce"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_mentaiko",
+  "count": 1
+ }
+}

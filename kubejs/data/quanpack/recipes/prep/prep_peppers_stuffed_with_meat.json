@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:wine"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_peppers_stuffed_with_meat",
+  "count": 1
+ }
+}

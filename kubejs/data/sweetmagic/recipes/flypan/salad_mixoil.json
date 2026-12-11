@@ -22,7 +22,7 @@
    "tag": "forge:foods/meat/raw"
   },
   {
-   "tag": "forge:soysauce"
+   "item": "quanpack:prep_salad_mixoil"
   }
  ],
  "input_fluids": [

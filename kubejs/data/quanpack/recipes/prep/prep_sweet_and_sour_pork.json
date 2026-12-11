@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:oil"
+  },
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:vinegar"
+  },
+  {
+   "tag": "forge:soysauce"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_sweet_and_sour_pork",
+  "count": 1
+ }
+}

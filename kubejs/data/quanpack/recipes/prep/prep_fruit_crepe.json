@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:butter"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_fruit_crepe",
+  "count": 1
+ }
+}

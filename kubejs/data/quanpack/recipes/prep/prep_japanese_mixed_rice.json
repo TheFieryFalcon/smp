@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:salt"
+  },
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:bonito_flakes"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_japanese_mixed_rice",
+  "count": 1
+ }
+}

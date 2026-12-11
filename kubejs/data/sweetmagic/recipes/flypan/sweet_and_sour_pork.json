@@ -13,16 +13,16 @@
    "tag": "forge:crops/onion"
   },
   {
+   "tag": "forge:crops/carrot"
+  },
+  {
    "tag": "forge:crops/greenpepper"
   },
   {
    "tag": "forge:crops/pineapple"
   },
   {
-   "tag": "forge:soysauce"
-  },
-  {
-   "tag": "forge:vinegar"
+   "item": "quanpack:prep_sweet_and_sour_pork"
   }
  ],
  "input_fluids": [

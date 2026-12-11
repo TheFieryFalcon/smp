@@ -22,7 +22,7 @@
    "tag": "forge:flour"
   },
   {
-   "tag": "forge:wine"
+   "item": "quanpack:prep_dumpling"
   }
  ],
  "input_fluids": [

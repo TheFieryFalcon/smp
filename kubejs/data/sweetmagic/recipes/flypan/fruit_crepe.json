@@ -19,10 +19,10 @@
    "tag": "forge:cream"
   },
   {
-   "tag": "forge:butter"
+   "tag": "forge:ingredients/cow_milk"
   },
   {
-   "tag": "forge:ingredients/cow_milk"
+   "item": "quanpack:prep_fruit_crepe"
   }
  ],
  "input_fluids": [

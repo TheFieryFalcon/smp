@@ -22,7 +22,7 @@
    "tag": "forge:flour"
   },
   {
-   "tag": "forge:bread_crumbs"
+   "item": "quanpack:prep_croquette"
   }
  ],
  "input_fluids": [

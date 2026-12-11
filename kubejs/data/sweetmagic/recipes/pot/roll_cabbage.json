@@ -19,10 +19,10 @@
    "tag": "forge:raw_pork"
   },
   {
-   "tag": "forge:wine"
+   "tag": "forge:ingredients/cow_milk"
   },
   {
-   "tag": "forge:ingredients/cow_milk"
+   "item": "quanpack:prep_roll_cabbage"
   }
  ],
  "input_fluids": [

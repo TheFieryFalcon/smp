@@ -22,7 +22,7 @@
    "tag": "forge:mushroom"
   },
   {
-   "tag": "forge:soysauce"
+   "item": "quanpack:prep_sukiyaki"
   }
  ],
  "input_fluids": [

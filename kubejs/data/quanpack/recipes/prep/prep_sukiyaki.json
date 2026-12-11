@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:soysauce"
+  },
+  {
+   "tag": "forge:eggs"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_sukiyaki",
+  "count": 1
+ }
+}

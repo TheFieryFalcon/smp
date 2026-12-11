@@ -22,7 +22,7 @@
    "tag": "forge:soysauce"
   },
   {
-   "tag": "forge:wine"
+   "item": "quanpack:prep_cheese_gyudon"
   }
  ],
  "input_fluids": [

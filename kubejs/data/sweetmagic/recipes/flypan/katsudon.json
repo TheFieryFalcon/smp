@@ -19,10 +19,10 @@
    "tag": "forge:eggs"
   },
   {
-   "tag": "forge:bonito_flakes"
+   "tag": "forge:soysauce"
   },
   {
-   "tag": "forge:soysauce"
+   "item": "quanpack:prep_katsudon"
   }
  ],
  "input_fluids": [

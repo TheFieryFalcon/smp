@@ -19,10 +19,10 @@
    "tag": "forge:butter"
   },
   {
-   "tag": "forge:oil"
+   "tag": "forge:honey"
   },
   {
-   "tag": "forge:honey"
+   "item": "quanpack:prep_hotcake"
   }
  ],
  "input_fluids": [

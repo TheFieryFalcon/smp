@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:wine"
+  },
+  {
+   "tag": "forge:bonito_flakes"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_katsudon",
+  "count": 1
+ }
+}

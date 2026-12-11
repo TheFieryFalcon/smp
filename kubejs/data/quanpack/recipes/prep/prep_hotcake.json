@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:sugar"
+  },
+  {
+   "tag": "forge:oil"
+  }
+ ],
+ "result": {
+  "item": "quanpack:prep_hotcake",
+  "count": 1
+ }
+}

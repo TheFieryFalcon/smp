@@ -22,7 +22,7 @@
    "tag": "forge:flour"
   },
   {
-   "tag": "forge:ingredients/cow_milk"
+   "item": "quanpack:prep_stew"
   }
  ],
  "input_fluids": [

@@ -1,0 +1,8 @@
+{
+ "type": "sweetmagic:mill_craft",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

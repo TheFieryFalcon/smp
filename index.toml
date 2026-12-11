@@ -1010,7 +1010,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/emi/index/stacks/quanpack_hidden.json"
-hash = "b7aa857597eae79a358ea00da7a559e3f8653e3555cbcabe7d6d5917d5a84cca"
+hash = "ca3938a0e9710ccb896c9900b7959c75823221dd9cbac84fb08abd700a2dcfcc"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/filters/quanpack_hidden_categories.json"
@@ -3713,6 +3713,86 @@ file = "kubejs/data/quanpack/recipes/oyakodon.json"
 hash = "203cdff28b7fd6e59529f7a589b284ef94435f4af428b90c977d48b6c02b183b"
 
 [[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_cheese_gyudon.json"
+hash = "c3a2fdbc448f8fb2e33312711879afc737f39b19d0fb512d3c60173cdc29ee24"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_croquette.json"
+hash = "60cf64fa1c12226c9f32d61e14181a46b1c6a590d8d1e00c8946308f6d522fd6"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_dumpling.json"
+hash = "037a13cb15f412dc727adcb5d8e21e9c061b52e32ee43163114e5be08db3f764"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_fried_rice.json"
+hash = "f284fa69e47cf508af258160b810829a81f34cf212db531508a3d47d3b343d9a"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_fruit_crepe.json"
+hash = "d9906e96d1b9626d8cc84669ea08a8afb9bde4fba6db456dd2d063b3f4c3722d"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_hotcake.json"
+hash = "b7f3f6ce1b1314eeab7578e93fabc8fcfd03499baeff31bef32792fad16842d4"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_japanese_mixed_rice.json"
+hash = "a8bdb1610d26ea0fd77d034f8e2b377b8fdac1612cbcfc3ee2eeb8afa23802d3"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_katsudon.json"
+hash = "0ffbf8368ab4f614659f674a7b4c3e639263cbb62e757049ea2908b330235e45"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_mentaiko.json"
+hash = "24c96c05a07703be1c1341f768fcb26e53f67f2479232dd63959095313c673d1"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_nikujaga.json"
+hash = "96be9fb442a59e54560f8df3ba3bfec364b8e20691da27b46f96997191df140a"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_omelet_rice.json"
+hash = "f8279e969ae8582cfd2e93154cf0e5c9cdeb7448a836566b4d83099b1388ed0c"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_peppers_stuffed_with_meat.json"
+hash = "aad7314b58d02bfb0fc60140cbec96a00e344745d50da2bf09232fc6975b8167"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_roll_cabbage.json"
+hash = "90b4f84c5f65275c23f21003825e90b86babcb4fb24cfa09a033d6b4a5c53cc5"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_salad_mixoil.json"
+hash = "41dc898e7b59b373ff3464cd23b0a8b5d6c63996380f145e8c02c791a0df109d"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_steak_hamburg.json"
+hash = "693d1df137e959975fbf68de3f320614665f33fa95aae930781196e6009d67d0"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_steamed_bun.json"
+hash = "21f4722ea69253d52e5431321f8e8d6020d6d55beb9227dcab755406d55d8346"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_stew.json"
+hash = "033f001ec9565afb553890c25b4dce196cb089734a17561c10e2b7defd7ddd40"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_sukiyaki.json"
+hash = "3dad89cabd95a75c4d0b622a9e2afcade26751825545037bbae3f84ed168e22a"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_sweet_and_sour_pork.json"
+hash = "b48b126f8ca4c1a38f4a4f7903c1e5a68c9ef98088f60139805e75c693115bfc"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/prep/prep_yule_log.json"
+hash = "6f8b260e96252e3907a4044045c8f39fc8035a7e343d03288bceadf1faa4b15b"
+
+[[files]]
 file = "kubejs/data/quanpack/recipes/reagenica_bridge/bauxite_from_raw_aluminum.json"
 hash = "24b847b57862271455598578e35e59277304fbc1d7b8e632dd5c98fd96bcb8d4"
 
@@ -4342,7 +4422,7 @@ hash = "5b26b3f4bf0ec70d97b839c2cd6a7cc6815bace92e25fbbc3b6abe7368eaa07c"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/fermenting/mentaiko.json"
-hash = "7edde5f79e4655466cf8845a0702d3a5ccce9971bbb3b638c2e693648954affb"
+hash = "919b25eb7889d2823804047f71a7be81e0e3ec8c27d1d8a8af8576b021166779"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/fermenting/mirin.json"
@@ -4634,7 +4714,7 @@ hash = "086d11a6149fd99806f32f5785cb0b3998f43922db48f2851a99a1cf8f6837fc"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/dumpling.json"
-hash = "d0c6f3be6115a11cb60ba235d87460fbd63bde2a14b7dfb81446eb8b92958328"
+hash = "8585880afafba20a9dcd2e1c01b7d0dc9bb3f493fc0082e2cf121070baed4739"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/french_toast.json"
@@ -4642,11 +4722,11 @@ hash = "9cf382d6cee8ff71a7da536462e3f0e985553a1764712a84fc26a44d7ff333ab"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/fried_rice.json"
-hash = "3411ac2c2cc448eabc085e520afba5c3fe4d4637e67df4278a4c413cbd4cc717"
+hash = "99592ab21e45287c52224aa29def1807d926ee8a4e3eaadbc4013db45ac289f8"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/fruit_crepe.json"
-hash = "c0a15ed7848bd971c5faeb6fff001671a179b31a40b10d132344c074d0cb433b"
+hash = "7be32c1574ff99f59b54f6b73cda69deeabda3af5a6181326c477c0447a292ad"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/hamburger.json"
@@ -4654,11 +4734,11 @@ hash = "c69ac310ea37ac3883fcaab3c089ee527c7acfffea140e5967021067f55b0963"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/hotcake.json"
-hash = "4c52b1296352dec4fa2ddf019b0ec9eed067e79b09cb3774f6e623a3681d990e"
+hash = "954cc0fa4bd0d8384080303a456291c5f1d30461bed526b625cfb5807f02356a"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/katsudon.json"
-hash = "84cd016831d6891683f5f9334d6bdfcf7d8b337d356081503d9a47705a85aa53"
+hash = "e870bf258c969ac3cb9fa594bb8540af3f03aaf8509cb6c2ec79d5dc7a54a780"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/kiritanpo.json"
@@ -4670,7 +4750,7 @@ hash = "dfdc39d453b37d755d28a0107eabe34c527990029c03186b6818dad9473f98ea"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/omelet_rice.json"
-hash = "fa4f3cc343e886a742cbe6803e404869fd9ede5c6e738c58b9dbeddeb4a48028"
+hash = "0f27fec0a02364033be60b2cecc3f7127772615852a32781ef1508ce2b4de789"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/oyakodon.json"
@@ -4678,7 +4758,7 @@ hash = "8b557a84f5baecfa40755164b7626d8e5f384ea24d5827051de54e42887a6544"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/peppers_stuffed_with_meat.json"
-hash = "77edff1656ce4aeddbac4f2a86fab361f5aefd32a3ff3bc990090cc7c5c8fc0d"
+hash = "a64fa3f0a2acf7eaeb692109de828775369e12a4e52f0e44e5830ccf3f231b1e"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/riceball_grilled.json"
@@ -4686,7 +4766,7 @@ hash = "10532ad4ffde714fe5a02c6848cd2701e9dbc70de88aaa39dc0010266997dd22"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/salad_mixoil.json"
-hash = "2754124e0aab91f18ac08e8eabbb14c2ae39bb0c0f9f432e9b48bc4c82b2e838"
+hash = "918302b9c47ca90e74a379de86e1d0d84a62635256be6dd0e608f7b1378a999a"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/salt_popcorn.json"
@@ -4702,7 +4782,7 @@ hash = "c804e770fad5ed38281ea415eff9a2eb45bdbef28a1603493e958c4ef007d01c"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/steak_hamburg.json"
-hash = "7dfe97f0062db9d2d6b2d5a42a8a5bed53a5e9ef066f01d56f2cc1b34f817d4e"
+hash = "93587aa8f3cea6ab10603c36a16d1c133045b4dd7c71f173c23da96285edd5e6"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/sunny_side_up.json"
@@ -4710,7 +4790,7 @@ hash = "1e30eced2eda33511fc99a4e061c9b83b1be7722e11b424fcc207d6724b4f87c"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/flypan/sweet_and_sour_pork.json"
-hash = "48d75df6cd59aae8f770f98d3d4a9a61ebf467e0cd817af3a3dd864a275bf89b"
+hash = "6897c2a8ac8bfbf9e38085192756dadf3b172e4d93ddac09e0b30c996e1e6fa0"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/freezer/cake_roll.json"
@@ -4901,6 +4981,42 @@ file = "kubejs/data/sweetmagic/recipes/milk_pack_recipe.json"
 hash = "c612223400ac995ebb570b3fd18723c5cdd27a1fa9692f1586801428cdd71815"
 
 [[files]]
+file = "kubejs/data/sweetmagic/recipes/mill.json"
+hash = "20b1bfe088db3a86e124359b95ff1e18156b8c6cb69186428405c119c3c7d0f1"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/acacia_sapling.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/amethyst_shard.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/andesite.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/azalea.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/birch_sapling.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/blaze_powder.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/bone_block.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/bone_meal.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/bread_crumbs.json"
 hash = "b3f9663eb52bc7b5fb42d3ef123b040e3eec729f2eabeecd5f5a530d7d283c25"
 
@@ -4913,20 +5029,100 @@ file = "kubejs/data/sweetmagic/recipes/mill/canola_oil.json"
 hash = "678b12573f0338afa86a70521863e6feeb1a7503b85936f9fb70ebb1a53519e1"
 
 [[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/clay_ball.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/cobbled_deepslate.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/cobblestone.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/cobblestone_stone.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/cocoa_powder.json"
 hash = "82cfcde461115ee924b4175b362a4e7e3092cc55d4786b22c4884c2ee6397dfb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/dark_oak_sapling.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/diorite.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/dirt.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/fire_powder.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/flour.json"
 hash = "7cb1141309bf33fca790419c76dbfee651bacfdd42f4a5075f8b4c011ceee82a"
 
 [[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/glowstone_dust.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/grantite.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/gravel.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/jungle_sapling.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/mangrove_propagule.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/oak_sapling.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/olive_oil.json"
 hash = "23c8dce46ed72e667e6fc5de5a7163dd30a005e5a52765f59dab2288690cfaba"
 
 [[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/prismarine_shard.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/quartz.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/sand.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/sandstone.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/soybean_flour.json"
 hash = "45658c0406dd78a11721aa5e9dae0ac7323143e1b6d238ca48b4f49076b51860"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/spruce_sapling.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/string.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/sugar.json"
@@ -4935,6 +5131,14 @@ hash = "c863fb86adbfeb167bc9a3804be59311fe3c57ba4bbeae7a6de961587dd6721f"
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/sweetpotato_seed.json"
 hash = "c0daae5936b3edf9b2e89b29c56534b665ec914e3b52941a9fd0c0c047c3c90e"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/terracotta.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
+
+[[files]]
+file = "kubejs/data/sweetmagic/recipes/mill/tuff.json"
+hash = "d9a159ce96c7a8743c6c159c916f003b1fdd03f704632dae2cedc316183ad4fb"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/mill/vannila_essence.json"
@@ -5078,7 +5282,7 @@ hash = "a972ad8b42c7273d7e88659ff8149de06ca03678276a9a480c2f24e90bc6bbbd"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/oven/yule_log.json"
-hash = "5aee4195ff10919e39056c2849611f05c6d1de3aa7fc0560e3a14a09a48cd5b1"
+hash = "d513b7a88934fb2247937aecb6d74e54c834536228ce3a93545337520668f082"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pedal/snowdrop_pot.json"
@@ -5106,7 +5310,7 @@ hash = "eee459274fe9a540cbabb93205c53bca1356b0b863c1007c047aab2fd1e46022"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/cheese_gyudon.json"
-hash = "568e9afc2153cab0e746a8e3be48855484336294679ad2967b59116a5d263c76"
+hash = "e5a5c85f1e9ace8ba5f9803cec73a52d048aa661e86ae29ab4a6119472cc93c6"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/cooked_rice.json"
@@ -5114,7 +5318,7 @@ hash = "731fcf52a098e38639a9be665e860c4c11bac4061e1b0916d234368f55e65227"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/croquette.json"
-hash = "39989371fd0e9b7aec2c6257a6466b0fa562c964bee0936f0be6edd4ccc2c707"
+hash = "e5f526731eccd1005ea9985cd2f9a8a1c89fc51c12a0209023f754a02124ecc2"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/donut_plane.json"
@@ -5150,7 +5354,7 @@ hash = "66322d796c4a59174aec5f8e11c35fc8baed5baff0d324d8f846489fa3059aa2"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/japanese_mixed_rice.json"
-hash = "5bb334384465c02cd8f4c82ae4934f8ad111510773188f28ea440d6a25b165fc"
+hash = "2ad897014892d12425c1343ca21ee5e6e09003c8dc20df540102b0c971960fb3"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/ketchup.json"
@@ -5170,7 +5374,7 @@ hash = "a2de6169f186d79927a5f8e45335155c9a16bcf7e07f68bd1c2b733e83a0447d"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/nikujaga.json"
-hash = "6d454a524bfc08e28d1345e6ad62cccb59cbcbe8834390d689e2ba1c67e236e4"
+hash = "499eaa0278fe832668a46aac91f981871a9eca16572ae633eabb5eea0bdf1f94"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/pork_cutlet.json"
@@ -5190,7 +5394,7 @@ hash = "de23712f5f6a8425f8382130adfae88665e21208011f3a8dbc064c5420abb2fc"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/roll_cabbage.json"
-hash = "ffe6034950fea2c12cac1b73f11c6ea6c0fab3f7edee7bfd6c476de59ba7ab1b"
+hash = "10571e6777203cd097aec3735d6563a86be1fd3fa87fcdb6ead2a24476f3c5ce"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/saba_miso.json"
@@ -5210,15 +5414,15 @@ hash = "1e17c4588ee2b0d6a0419586d47dae7a1875a7c36710563edd0508c110046132"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/steamed_bun.json"
-hash = "b83509c7d271e0b9ce9b4b00e2c45e95541c129dde4c366c758af45a9983661e"
+hash = "555350df29af24c644756bc82d67c2ab779561ea1d392715afd9b1206bf41dcb"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/stew.json"
-hash = "3b766369480b0eee10f46b141cb7b97a5a652cb351f3f7b0c1b4894073a5f898"
+hash = "5beced14d651927a2941b18e779bc2d18be9f5b468dc4a20fc62c399ab2720f1"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/sukiyaki.json"
-hash = "557424ed652e12f97e752ca738ed63d37ba8fdebb45ad489c89dc079700ee2b5"
+hash = "fc69d904edf9a2ad4b89111c6512cc51d9e6cb247af42a89f4d635cc8d0296b4"
 
 [[files]]
 file = "kubejs/data/sweetmagic/recipes/pot/sweet_azuki_bean_soup.json"
@@ -5943,6 +6147,10 @@ hash = "c94c194ba9a9a8b840a2ce7b71ebbc3743d1ca247f23d689954832473d90e6f5"
 [[files]]
 file = "kubejs/startup_scripts/quanpack_items.js"
 hash = "2fc1a87342b3063b5890db9c89c6c5c82691c3fecd3b176aa2848c0332297d2a"
+
+[[files]]
+file = "kubejs/startup_scripts/quanpack_prep.js"
+hash = "f086666375c763407bd5c3376f5d7e56d38e80572513c266d7119496c6e65b59"
 
 [[files]]
 file = "kubejs/startup_scripts/rabbit_stew.js"

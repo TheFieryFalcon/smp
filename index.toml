@@ -1345,6 +1345,14 @@ file = "kubejs/data/dcs_climate/recipes/climate_smelting/food_tart_quiche_salmon
 hash = "722cc293c8fc68249ee52802b184e1d4df535766fb4b16ff662fc48a4802d7ef"
 
 [[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_bscco.json"
+hash = "4ce27eb393cdc1eddaf5f4387c4a0650055cdb0973c7ce6e2a2ee9ffb6223106"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_magnet.json"
+hash = "aa85cd3ee4b8e1fd698a5015d571f9956c1ade6579bc0c4e61687e470b76e961"
+
+[[files]]
 file = "kubejs/data/dcs_climate/recipes/core/drink_lassi_plane_2.json"
 hash = "8a23d28bd2a3228d1844e0c456833ee24381a75b7c8f4bdba062725e9428f1bf"
 

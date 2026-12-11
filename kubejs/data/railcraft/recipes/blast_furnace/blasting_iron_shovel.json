@@ -1,0 +1,8 @@
+{
+ "type": "railcraft:blasting",
+ "conditions": [
+  {
+   "type": "forge:false"
+  }
+ ]
+}

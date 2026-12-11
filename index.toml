@@ -4169,6 +4169,74 @@ file = "kubejs/data/quanpack/worldgen/placed_feature/venus_ore_oilsand.json"
 hash = "24a62eac2cee585139220badf99a10e4436e1849010cf6b60a1af4e0a48d5eb9"
 
 [[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_bucket.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_axe.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_boots.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_chestplate.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_crowbar.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_door.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_helmet.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_hoe.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_horse_armor.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_ingot.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_leggings.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_pickaxe.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_shovel.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_sword.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_iron_trapdoor.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_shears.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipes/blast_furnace/blasting_steel_block.json"
+hash = "25a24327c0de044c4ece1b8296ab92c69564a9da5273cc492c46e71da60b601e"
+
+[[files]]
 file = "kubejs/data/rats/recipes/block_of_cheese.json"
 hash = "72506e087af06677ce50e7b04a7e7ed308a5a6cd46250753a365a5811fc5eca4"
 

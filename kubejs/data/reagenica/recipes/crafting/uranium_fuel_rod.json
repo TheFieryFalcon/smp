@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#U#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/steel"
+    },
+    "U": {
+      "item": "reagenica:uranium_ingot"
+    }
+  },
+  "result": {
+    "item": "reagenica:uranium_fuel_rod"
+  }
+}

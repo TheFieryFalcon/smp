@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "northstar:rocket_combustion_chamber"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "T": {
+      "tag": "forge:plates/titanium"
+    }
+  },
+  "pattern": [
+    "PTP",
+    "TCT",
+    "AAA"
+  ],
+  "result": {
+    "item": "northstar:combustion_engine"
+  },
+  "show_notification": true
+}

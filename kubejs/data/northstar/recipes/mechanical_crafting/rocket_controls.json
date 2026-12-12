@@ -1,0 +1,27 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "C": {
+      "item": "northstar:circuit"
+    },
+    "I": {
+      "tag": "forge:plates/steel"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    },
+    "T": {
+      "tag": "forge:plates/titanium"
+    }
+  },
+  "pattern": [
+    "L L",
+    "TTT",
+    "CCC",
+    "III"
+  ],
+  "result": {
+    "item": "northstar:rocket_controls"
+  }
+}

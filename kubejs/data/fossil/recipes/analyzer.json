@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "fossil:fossils"
+    },
+    "I": {
+      "tag": "forge:ingots/steel"
+    },
+    "R": {
+      "item": "fossil:relic_scrap"
+    }
+  },
+  "pattern": [
+    "IRI",
+    "IBI"
+  ],
+  "result": {
+    "item": "fossil:analyzer"
+  },
+  "show_notification": true
+}

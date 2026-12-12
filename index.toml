@@ -1069,6 +1069,10 @@ file = "kubejs/data/create/recipes/crafting/appliances/slime_ball.json"
 hash = "fdb42b1ec06caac969bba3cd1f5187dfb12e9ff9ef4854682da4365a75ffb9e2"
 
 [[files]]
+file = "kubejs/data/create/recipes/crafting/kinetics/item_vault.json"
+hash = "e8cb1a1f766fc87d16de5a4060e21e6f071fc68517fd2883679a649d7f1b84b4"
+
+[[files]]
 file = "kubejs/data/create/recipes/filling/builders_tea.json"
 hash = "1454b7956e76b985b77dca9c7e35f51761c9e59e6a7f56153fca3b4d5f479cd2"
 
@@ -1119,6 +1123,30 @@ hash = "33977801421d8593f0664a998de6c627aca2f3b990c76b149ace7df44a7a8ab9"
 [[files]]
 file = "kubejs/data/create/recipes/splashing/wheat_flour.json"
 hash = "4e1e51b036798722c9113c4839799d7f55e0bc39908aea66bb296ef91868abc2"
+
+[[files]]
+file = "kubejs/data/createpropulsion/recipes/crafting/stirling_engine.json"
+hash = "ca7c40748fa32426729fba2847bc48ae25fdff002bd9f03b8ccee7a14433e84e"
+
+[[files]]
+file = "kubejs/data/createpropulsion/recipes/crafting/thruster.json"
+hash = "eecbda202636b7e426543a7336c4b9e8e87db01fcafcfab205155abfef96ff99"
+
+[[files]]
+file = "kubejs/data/createpropulsion/recipes/crafting/tilt_adapter.json"
+hash = "8b98c03f22cddab646f250adc6fb5c6095366f89d7fc6cfd5a66e6639991f5c4"
+
+[[files]]
+file = "kubejs/data/createpropulsion/recipes/crafting/wing.json"
+hash = "38e1f3265d19828d1e42bcfcc5a69a12d03eb3928f5754148855da219ff60b9a"
+
+[[files]]
+file = "kubejs/data/crowns/recipes/machines/turbine_stage.json"
+hash = "1511c2a0239f5b223d3fa9b3167c565740fc7c2deb330d8152ef92878a6f29e9"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/build/plate_metal_1.json"
+hash = "ae338876487135dbf0c1d02b4a90f4211a092e496f7cf017e5be0160f1f7a335"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/climate_smelting/food_bread_anko_baked.json"
@@ -2677,6 +2705,10 @@ file = "kubejs/data/forge/tags/items/storage_blocks/raw_lead.json"
 hash = "d70ddd7f4607f4b882820d62829ad0741b6a92ba49c4a6a9e1f5bd789f9660f5"
 
 [[files]]
+file = "kubejs/data/fossil/recipes/analyzer.json"
+hash = "a7a99f0ef49e8522664bea15fc3f4daa70961d26b6f22f13ea813bfcb1a6eaa2"
+
+[[files]]
 file = "kubejs/data/fossil/recipes/bio_goo_from_failuresaurus_flesh.json"
 hash = "105ff65f44619d8fdca108cdb82ef31720416aeade54c3a31368995c0693f1bf"
 
@@ -3461,6 +3493,10 @@ file = "kubejs/data/fossil/recipes/cooked_walliserops_from_smoking.json"
 hash = "043ce1f678eb9b10c236a90da1b07633dde9463023ce2288e7b45c7c1d068dc3"
 
 [[files]]
+file = "kubejs/data/fossil/recipes/culture_vat.json"
+hash = "f48dc83ed14078a64784e5a90fd40ecef6f9de5ea1cfe12f9e96226f4e38af86"
+
+[[files]]
 file = "kubejs/data/fossil/recipes/fa_cookable_eggs_to_cooked_egg.json"
 hash = "b14545ef7a927c3abfeaa11577a81a92610a3db72d9208f424a1bcd4f039b829"
 
@@ -3497,12 +3533,64 @@ file = "kubejs/data/minecraft/recipes/rabbit_stew_from_red_mushroom.json"
 hash = "e7b56d4e24f3327e7bfa3cdbe3e1386f31deec30ab493d759a9f2f0aa9843211"
 
 [[files]]
+file = "kubejs/data/modularrouters/recipes/modular_router.json"
+hash = "c4a1fe1b9420fb45188f63b846daa39e7b59814c35f813c6d69d085e7be74074"
+
+[[files]]
+file = "kubejs/data/mts/recipes/enginebench.json"
+hash = "2faa046746deae9168c0968fbb2dba993708da00d383a3fd12c39d8e5762eb01"
+
+[[files]]
+file = "kubejs/data/mts/recipes/gunbench.json"
+hash = "a965e9ba82e485154d43a3f506c9f11963bea7047a642d2e7855c6c4be62a7a4"
+
+[[files]]
+file = "kubejs/data/mts/recipes/propellerbench.json"
+hash = "5fda85348036d97bc5df31d019894afb067bad7a08672df192e3d69b3474198e"
+
+[[files]]
+file = "kubejs/data/mtsofficialpack/recipes/piston.json"
+hash = "c59c0d1a08b9bc3a8f5e366fd7b7ab46f611100ae28a1bfb2469a8fcf7ad289b"
+
+[[files]]
+file = "kubejs/data/mtsofficialpack/recipes/plating.json"
+hash = "6edf9ee34b30262266dbb25216fa45330944ab347c81f9a40bb1d9b0dc5640b6"
+
+[[files]]
+file = "kubejs/data/northstar/recipes/crafting/combustion_engine.json"
+hash = "33f2cc7f1d2672d93bc07eec7033907e5aac7d225d981db43208a2ac678edf53"
+
+[[files]]
+file = "kubejs/data/northstar/recipes/crafting/iron_space_suit_boots.json"
+hash = "80927542b4aeb7a67071e1340b2de4a23b35996fcaa7246e0db8bcc56a77d8f2"
+
+[[files]]
+file = "kubejs/data/northstar/recipes/crafting/iron_space_suit_chestpiece.json"
+hash = "753d90a6a5901d7b300675eae87a7f9c5692d925c9646e1e3e3e30b070a458f6"
+
+[[files]]
+file = "kubejs/data/northstar/recipes/crafting/iron_space_suit_helmet.json"
+hash = "82d8e376b72281be3003a72b603a48129de51185cc9cb54c5988cf9f154d0235"
+
+[[files]]
+file = "kubejs/data/northstar/recipes/crafting/iron_space_suit_leggings.json"
+hash = "07adc9aa206f94dd05dda9e01a7d33424c3c347de1fcbad879981558ced20c93"
+
+[[files]]
+file = "kubejs/data/northstar/recipes/crafting/oxygen_filler.json"
+hash = "5bf14d926e23bcf2fecbca472e235f7e366144a16b5fa80a6baf627dcba962b7"
+
+[[files]]
 file = "kubejs/data/northstar/recipes/filling/vanilla_ice_cream.json"
 hash = "26b7b977ada806f15c12fdb6fdb29e10b959b7147c5b190782ab3a91b86a10af"
 
 [[files]]
 file = "kubejs/data/northstar/recipes/freezing/vanilla_ice_cream.json"
 hash = "522c42a8fd2dc88b1331e0b761e37c9b8f145758598a7dd5a4c4bd3bdfb22d51"
+
+[[files]]
+file = "kubejs/data/northstar/recipes/mechanical_crafting/rocket_controls.json"
+hash = "76eabe53d02717701802de07c65a2e6a8b299c6aa152d941609237a0a2e95ec5"
 
 [[files]]
 file = "kubejs/data/northstar/recipes/pressing/dough.json"
@@ -3519,6 +3607,18 @@ hash = "80a5cec4b049df2e1fe4ebe2ce5a61b19cc70894a303558bdedee182b59335c0"
 [[files]]
 file = "kubejs/data/opium/forge/biome_modifier/add_wild_coca.json"
 hash = "80a5cec4b049df2e1fe4ebe2ce5a61b19cc70894a303558bdedee182b59335c0"
+
+[[files]]
+file = "kubejs/data/opium/recipes/chemical_injector.json"
+hash = "c4ee4134caabda793b37de3151cc3e769c995388383a60f3d140410e774f05f6"
+
+[[files]]
+file = "kubejs/data/opium/recipes/lab_table.json"
+hash = "fe989685386fbbfc31bfc8fe701957238dbffaa2456af05810ecad6285486ac6"
+
+[[files]]
+file = "kubejs/data/projectred_core/recipes/motor.json"
+hash = "5cc2b768fced1bdae8b9640a8dcc3b8a4decf62eb8568e1155414ec7ba94ebef"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/chopping/fugusashi.json"
@@ -4117,6 +4217,10 @@ file = "kubejs/data/quanpack/recipes/reagenimart/tobacco_seeds.json"
 hash = "4af86472444885aeb832c81903673fd6f26a84101744415810c7314446d44b1e"
 
 [[files]]
+file = "kubejs/data/quanpack/recipes/steel_plate_pressing.json"
+hash = "2732f8ee68451d6e8723d84b26f80a5bad81efded340439f79d36f89796ef9fe"
+
+[[files]]
 file = "kubejs/data/quanpack/tags/items/alt/tastystew.json"
 hash = "55b768920bef0e5cbcb48e91d0e902b6300abe9ee7720ce08a9ce4fc82ca0143"
 
@@ -4621,6 +4725,10 @@ file = "kubejs/data/reagenica/recipes/crafting/corn_bread.json"
 hash = "b793580bb2c2a9b37b648640aae541c6443d754aafa9eafc9202d01ef58c66e8"
 
 [[files]]
+file = "kubejs/data/reagenica/recipes/crafting/crusher.json"
+hash = "40ea46b9653e954d4a39ebe3e5b41c091885a231d6dc348961af7acb4e4c4d43"
+
+[[files]]
 file = "kubejs/data/reagenica/recipes/crafting/dough.json"
 hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
 
@@ -4667,6 +4775,10 @@ hash = "f42b9ec6dca51d4901c225d534872b9ef89bf89c899f239da6c3efef2860d63b"
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/milk.json"
 hash = "20b1bfe088db3a86e124359b95ff1e18156b8c6cb69186428405c119c3c7d0f1"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/mox_fuel_rod.json"
+hash = "8f7649a41a434996f00f0243de23ba11717df50ebe6d59704375972ad1c4328f"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/noodle.json"
@@ -4755,6 +4867,10 @@ hash = "079a6a4f12cde0e086aafcff36133eecf0491f213a8e7c498ca63fb503c31293"
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/sushi_seabream.json"
 hash = "367a0dbb49f6c7ac0654e2bc1cf826152f7124d673a53edbad6abbf649f24b2c"
+
+[[files]]
+file = "kubejs/data/reagenica/recipes/crafting/uranium_fuel_rod.json"
+hash = "c71d8a89ec8977afacaac7456542e8c290f0ad357d4f3312be493672016badcc"
 
 [[files]]
 file = "kubejs/data/reagenica/recipes/crafting/uv_lamp.json"
@@ -6553,6 +6669,22 @@ file = "kubejs/data/urushi/recipes/yokan.json"
 hash = "40e3165b869b2ec15225a8994065172bc75ccac06cf57212002a7789920aab0f"
 
 [[files]]
+file = "kubejs/data/vs_clockwork/recipes/crafting/pneumatics/air_compressor.json"
+hash = "3b50dfa8678fa961fb6bf9e73d9eccbbf04486233000337bff76076f884ee92b"
+
+[[files]]
+file = "kubejs/data/vs_clockwork/recipes/crafting/pneumatics/gas_engine.json"
+hash = "e7dfc4032490593aabae697a8aac21313f3f38a925ca3a07c8afa6a2fd503a41"
+
+[[files]]
+file = "kubejs/data/vs_clockwork/recipes/crafting/pneumatics/heat_exchanger.json"
+hash = "5dbbb5a9917039dc5c56e7f3b2499ef53448d339370b410a82fd6362f8f32ba0"
+
+[[files]]
+file = "kubejs/data/vs_clockwork/recipes/mechanical_crafting/gas_thruster.json"
+hash = "eff34d56b6fd4434069597881e3d997b56b35a498373e3de93602afcfe09696b"
+
+[[files]]
 file = "kubejs/server_scripts/chain_anchor.js"
 hash = "b2233aee4b056809d984c8e70bcd7487c4d497e4840311bbd9bbe5602d3a6cad"
 
@@ -6585,6 +6717,10 @@ file = "kubejs/server_scripts/rice_tags.js"
 hash = "79868cc488627ffee1572fea20d41557ec6d6b8ab24aee336e19b65851c96fca"
 
 [[files]]
+file = "kubejs/server_scripts/steel_guns.js"
+hash = "81389076519a217984f072bed278edaf0ec22652923b0e949eab6420b8bca6c6"
+
+[[files]]
 file = "kubejs/server_scripts/structures.js"
 hash = "1411a6c49eb72b12d9eff3da59b87b5eacc3498bdd2e8d68c665290f82e7cb53"
 
@@ -6607,6 +6743,10 @@ hash = "6527382def82d3de0f10d2b5fcda76b3e05b7b3fa706671680b4f46027841fb5"
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"
 hash = "64b2c616ba98fdbef426da2621863c5bb4826b9c60d0826233927e33f4cae6e4"
+
+[[files]]
+file = "kubejs/startup_scripts/opium_book_once.js"
+hash = "c6d6fcecc523db82ca53cfe4c617a92b2da3af422437bae1c8708f752e29f4de"
 
 [[files]]
 file = "kubejs/startup_scripts/opium_seeds.js"
@@ -6880,11 +7020,6 @@ metafile = true
 [[files]]
 file = "mods/immersive-flight-simulator-ifs-immersive-vehicles.pw.toml"
 hash = "d524a4b8e3821d9a4329332b4d69f78767badb8ce683e62d0fc71c467a463c26"
-metafile = true
-
-[[files]]
-file = "mods/immersive-vehicles-blocky-rage.pw.toml"
-hash = "2824dc467b0b0931119e45ab2c617e4c5335b4f7bdd07856912c1fe724d7fc93"
 metafile = true
 
 [[files]]

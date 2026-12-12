@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#M#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/steel"
+    },
+    "M": {
+      "item": "reagenica:mox_fuel"
+    }
+  },
+  "result": {
+    "item": "reagenica:mox_fuel_rod"
+  }
+}

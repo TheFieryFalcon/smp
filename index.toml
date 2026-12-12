@@ -1365,6 +1365,30 @@ file = "kubejs/data/dcs_climate/recipes/core/drink_lassi_plane_2.json"
 hash = "8a23d28bd2a3228d1844e0c456833ee24381a75b7c8f4bdba062725e9428f1bf"
 
 [[files]]
+file = "kubejs/data/dcs_climate/recipes/device_fuel/fluid_bioethanol.json"
+hash = "ab74caeef3c0d1864bb5993b1e4e06e888a5d773f10584ad93d7d2919f113330"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_fuel/fluid_biofuel.json"
+hash = "44b912a913836f76f5ae28a72321f4fe43b1284ff8c6604bee159781b1fdb047"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_fuel/fluid_crude_oil.json"
+hash = "876aacba3ccd2a417304f55aaeee288981d1b5f49fd1533da49267bca3031b00"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_fuel/fluid_diesel_fuel.json"
+hash = "11812314981db41451d348dd5a1784fb0f6d7019c1cd03575319319ea56b393d"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_fuel/fluid_ethanol.json"
+hash = "2ca0b94f3ec2f06624e23f15bd1ddb375273e619ee677d3f785bf14bbb56170e"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/device_fuel/fluid_naphtha.json"
+hash = "875e7de892305d03c19958d8afd594f38cae52d7f16445981205c0aba63d52b5"
+
+[[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/cooking_food_cake_cassata_1.json"
 hash = "7b6029d53a62433d38b8730456b48704b812083a1a813e026d506bfd6089b263"
 

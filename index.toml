@@ -4230,19 +4230,19 @@ hash = "12e88c33339e480d43e9903f62e9740bae14509aa2ddf6b6cea2379fe035500c"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/cannabis_seeds.json"
-hash = "cc199fd946943cb17ece2841a63dfa702367ee37bf64d6df0183a22327f57047"
+hash = "23af39f351261c760afe924bb6c3db12bfa321bde22b3ff6c3ad121e496f1549"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/coca_seeds.json"
-hash = "e865f229c3eb7f5ed43fb6c4abe4ddf8f63ef2e164cd658b3ba30c75f18e6e44"
+hash = "0f15d4ecf4cde9e8a99de78474f06b3f7d4317f15f4daf82b41b4fa68b2e1cce"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/hops_seeds.json"
-hash = "6109c9cef551f6e37c8e2f6d88a97e79858de5532bd5fdfccc8a6ea97b041963"
+hash = "15787538d29563143165b68809cf0ded98ae15918bfdd7f33a7488cbd763c4fa"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/tobacco_seeds.json"
-hash = "4af86472444885aeb832c81903673fd6f26a84101744415810c7314446d44b1e"
+hash = "fa0b8e4e3f68b1a094860ab550fbc8e7a9e7a14e97bdcad24636b787bc65b3a4"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/steel_plate_pressing.json"
@@ -6774,7 +6774,7 @@ hash = "64b2c616ba98fdbef426da2621863c5bb4826b9c60d0826233927e33f4cae6e4"
 
 [[files]]
 file = "kubejs/startup_scripts/opium_book_once.js"
-hash = "c6d6fcecc523db82ca53cfe4c617a92b2da3af422437bae1c8708f752e29f4de"
+hash = "133e89205f0ce1a097d83a2fbdcf27c80793308a6126878d87ae447aca9bb7f2"
 
 [[files]]
 file = "kubejs/startup_scripts/opium_seeds.js"

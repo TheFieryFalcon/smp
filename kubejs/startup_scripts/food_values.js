@@ -3,6 +3,9 @@
 //   foods at strength 4 or less and the enchanted golden apple are untouched.
 // Fossils cooked meats: strength grows with the creature's adult health (13 smallest .. 39 giants), saturation 0.8.
 // Saturation modifier is held at 0.3..0.5 for every food above strength 4 (2026-12-11: high saturation is wasted); same strength, more hunger.
+// 2026-12-13 audit: every remaining food with hunger > 0 was added (user: touch all foods). Raw/found items and dupes use the vanilla
+//   compression (4..20.8 -> 4..14, saturation 0.3..0.5), strength <= 4 kept as is; missed dishes set by hand (Create Fishery cooked
+//   seafood/seafood steak, HaC Irish stew, Sweet Magic mochi sweets, rabbit stew kept at the user's 10/0.6). MTS foods are left out (IV ignores them).
 // Table values are BEFORE the x1.25 saturation scale applied at the bottom (2026-12-13).
 // Uncooked intermediates (Reagenica batter-coated items waiting for the fryer) are weak: [2, 0.2], below raw meat.
 // Effects (e.g. golden apple) are kept: the builder starts from the item's existing food properties.
@@ -3478,6 +3481,986 @@ const FOOD_VALUES = {
  "reagenica:raw_maitake_tempura": [
   2,
   0.2
+ ],
+ "biomancy:acid_extract": [
+  1,
+  0.2
+ ],
+ "biomancy:bloomberry": [
+  1,
+  0.6
+ ],
+ "biomancy:living_flesh": [
+  2,
+  0.4
+ ],
+ "biomancy:mob_gland": [
+  1,
+  0.2
+ ],
+ "biomancy:mob_marrow": [
+  1,
+  0.2
+ ],
+ "biomancy:nutrient_paste": [
+  1,
+  0.6
+ ],
+ "biomancy:toxin_gland": [
+  3,
+  0.3
+ ],
+ "biomancy:volatile_gland": [
+  3,
+  0.3
+ ],
+ "biomancy:withered_mob_marrow": [
+  1,
+  0.2
+ ],
+ "create:bar_of_chocolate": [
+  4,
+  0.42
+ ],
+ "createfisheryindustry:cod_steak": [
+  2,
+  0.4
+ ],
+ "createfisheryindustry:cooked_blue_mussel": [
+  3,
+  0.5
+ ],
+ "createfisheryindustry:cooked_cod_steak": [
+  4,
+  0.5
+ ],
+ "createfisheryindustry:cooked_lobster": [
+  5,
+  0.5
+ ],
+ "createfisheryindustry:cooked_mediterranean_mussel": [
+  3,
+  0.5
+ ],
+ "createfisheryindustry:cooked_salmon_steak": [
+  5,
+  0.5
+ ],
+ "createfisheryindustry:fish_skin": [
+  1,
+  0.4
+ ],
+ "createfisheryindustry:raw_blue_mussel": [
+  2,
+  0.3
+ ],
+ "createfisheryindustry:raw_lobster": [
+  3,
+  0.3
+ ],
+ "createfisheryindustry:raw_mediterranean_mussel": [
+  2,
+  0.4
+ ],
+ "createfisheryindustry:roasted_fish_skin": [
+  2,
+  0.5
+ ],
+ "createfisheryindustry:salmon_steak": [
+  2,
+  0.4
+ ],
+ "createfisheryindustry:seafood_steak": [
+  8,
+  0.47
+ ],
+ "dcs_climate:food/crop_apium_wild": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_brassica_rare": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_capsicum_rare": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_cherry_common": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_cherry_rare": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_cinnamon_rare": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_citrus_common": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_citrus_rare": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_citrus_wild": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_erica_rare": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_gourd_common": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_gourd_rare": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_grape_common": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_grape_rare": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_grape_wild": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_morningglory_common": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_morus_common": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_morus_wild": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_palm_common": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_palm_wild": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_reed_rare": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_rose_common": [
+  1,
+  0.0
+ ],
+ "dcs_climate:food/crop_solanum_epic": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_solanum_rare": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_sumac_common": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/crop_sumac_rare": [
+  2,
+  0.0
+ ],
+ "dcs_climate:food/demitasse_espresso": [
+  4,
+  0.0
+ ],
+ "dcs_climate:food/large_bowl_caprese": [
+  4,
+  0.43
+ ],
+ "dcs_climate:food/salad_simple": [
+  3,
+  0.3
+ ],
+ "dcs_climate:food/stew_irish": [
+  8,
+  0.5
+ ],
+ "fossil:berry_crataegus": [
+  2,
+  0.1
+ ],
+ "fossil:berry_ephedra": [
+  2,
+  0.1
+ ],
+ "fossil:berry_vaccinium": [
+  2,
+  0.1
+ ],
+ "fossil:meat_alligator_gar": [
+  3,
+  0.3
+ ],
+ "fossil:meat_allosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_ankylosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_aquilolamna": [
+  3,
+  0.3
+ ],
+ "fossil:meat_arthropleura": [
+  3,
+  0.3
+ ],
+ "fossil:meat_brachiosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_ceratosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_citipati": [
+  3,
+  0.3
+ ],
+ "fossil:meat_coelacanth": [
+  3,
+  0.3
+ ],
+ "fossil:meat_compsognathus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_confuciusornis": [
+  3,
+  0.3
+ ],
+ "fossil:meat_crassigyrinus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_deinonychus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_dicranurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_dilophosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_dimetrodon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_dimorphodon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_diplocaulus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_diplodocus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_dodo": [
+  3,
+  0.3
+ ],
+ "fossil:meat_dryosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_edaphosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_elasmotherium": [
+  3,
+  0.3
+ ],
+ "fossil:meat_gallimimus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_gastornis": [
+  3,
+  0.3
+ ],
+ "fossil:meat_henodus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_ichthyosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_kelenken": [
+  3,
+  0.3
+ ],
+ "fossil:meat_liopleurodon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_lonchodomas": [
+  3,
+  0.3
+ ],
+ "fossil:meat_mammoth": [
+  3,
+  0.3
+ ],
+ "fossil:meat_megalania": [
+  3,
+  0.3
+ ],
+ "fossil:meat_megaloceros": [
+  3,
+  0.3
+ ],
+ "fossil:meat_megalodon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_megalograptus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_meganeura": [
+  3,
+  0.3
+ ],
+ "fossil:meat_mosasaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_nautilus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_ornitholestes": [
+  3,
+  0.3
+ ],
+ "fossil:meat_pachycephalosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_pachyrhinosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_parasaurolophus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_phorusrhacos": [
+  3,
+  0.3
+ ],
+ "fossil:meat_platybelodon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_plesiosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_postosuchus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_protoceratops": [
+  3,
+  0.3
+ ],
+ "fossil:meat_psittacosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_pteranodon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_quagga": [
+  3,
+  0.3
+ ],
+ "fossil:meat_quetzalcoatlus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_sarcosuchus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_scotoharpes": [
+  3,
+  0.3
+ ],
+ "fossil:meat_smilodon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_spinosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_stegosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_sturgeon": [
+  3,
+  0.3
+ ],
+ "fossil:meat_therizinosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_tiktaalik": [
+  3,
+  0.3
+ ],
+ "fossil:meat_titanis": [
+  3,
+  0.3
+ ],
+ "fossil:meat_triceratops": [
+  3,
+  0.3
+ ],
+ "fossil:meat_tyrannosaurus": [
+  3,
+  0.3
+ ],
+ "fossil:meat_velociraptor": [
+  3,
+  0.3
+ ],
+ "fossil:meat_walliserops": [
+  3,
+  0.3
+ ],
+ "minecraft:beetroot": [
+  1,
+  0.6
+ ],
+ "minecraft:chicken": [
+  2,
+  0.3
+ ],
+ "minecraft:cod": [
+  2,
+  0.1
+ ],
+ "minecraft:cookie": [
+  2,
+  0.1
+ ],
+ "minecraft:dried_kelp": [
+  1,
+  0.3
+ ],
+ "minecraft:glow_berries": [
+  2,
+  0.1
+ ],
+ "minecraft:melon_slice": [
+  2,
+  0.3
+ ],
+ "minecraft:mutton": [
+  2,
+  0.3
+ ],
+ "minecraft:poisonous_potato": [
+  2,
+  0.3
+ ],
+ "minecraft:potato": [
+  1,
+  0.3
+ ],
+ "minecraft:pufferfish": [
+  1,
+  0.1
+ ],
+ "minecraft:rabbit_stew": [
+  10,
+  0.6
+ ],
+ "minecraft:salmon": [
+  2,
+  0.1
+ ],
+ "minecraft:sweet_berries": [
+  2,
+  0.1
+ ],
+ "minecraft:tropical_fish": [
+  1,
+  0.1
+ ],
+ "northstar:chocolate_ice_cream_bucket": [
+  4,
+  0.48
+ ],
+ "northstar:martian_strawberry": [
+  3,
+  0.4
+ ],
+ "northstar:strawberry_ice_cream_bucket": [
+  5,
+  0.38
+ ],
+ "northstar:vanilla_ice_cream": [
+  6,
+  0.35
+ ],
+ "northstar:vanilla_ice_cream_bucket": [
+  4,
+  0.42
+ ],
+ "opium:blue_crystal": [
+  1,
+  0.1
+ ],
+ "opium:magic_mushroom": [
+  1,
+  0.1
+ ],
+ "quark:ancient_fruit": [
+  3,
+  0.4
+ ],
+ "quark:crab_leg": [
+  1,
+  0.3
+ ],
+ "rats:blue_cheese": [
+  3,
+  0.37
+ ],
+ "rats:contaminated_food": [
+  2,
+  0.5
+ ],
+ "rats:nether_cheese": [
+  3,
+  0.37
+ ],
+ "rats:ratfish": [
+  1,
+  0.35
+ ],
+ "rats:raw_rat": [
+  3,
+  0.3
+ ],
+ "rats:treacle": [
+  2,
+  0.5
+ ],
+ "reagenica:dango_mitarashi": [
+  7,
+  0.38
+ ],
+ "reagenica:fig": [
+  4,
+  0.3
+ ],
+ "reagenica:grape": [
+  4,
+  0.3
+ ],
+ "reagenica:miso_soup": [
+  7,
+  0.38
+ ],
+ "reagenica:mizuna": [
+  4,
+  0.3
+ ],
+ "reagenica:onigiri_salt": [
+  7,
+  0.38
+ ],
+ "reagenica:tomato": [
+  4,
+  0.3
+ ],
+ "sweetmagic:apple_juice": [
+  6,
+  0.41
+ ],
+ "sweetmagic:baked_rice_cake": [
+  8,
+  0.5
+ ],
+ "sweetmagic:banana": [
+  4,
+  0.45
+ ],
+ "sweetmagic:beefstew": [
+  9,
+  0.42
+ ],
+ "sweetmagic:beer": [
+  5,
+  0.33
+ ],
+ "sweetmagic:blueberry_seed": [
+  3,
+  0.4
+ ],
+ "sweetmagic:cabbage": [
+  2,
+  0.5
+ ],
+ "sweetmagic:cheese": [
+  4,
+  0.45
+ ],
+ "sweetmagic:chestnut": [
+  4,
+  0.45
+ ],
+ "sweetmagic:coconut": [
+  4,
+  0.45
+ ],
+ "sweetmagic:coffee": [
+  3,
+  0.3
+ ],
+ "sweetmagic:corn": [
+  3,
+  0.3
+ ],
+ "sweetmagic:corn_soup": [
+  6,
+  0.33
+ ],
+ "sweetmagic:edamame": [
+  3,
+  0.31
+ ],
+ "sweetmagic:eggplant": [
+  3,
+  0.3
+ ],
+ "sweetmagic:estor_apple": [
+  3,
+  0.3
+ ],
+ "sweetmagic:fried_shrimp": [
+  7,
+  0.47
+ ],
+ "sweetmagic:fugu_sashimi": [
+  4,
+  0.33
+ ],
+ "sweetmagic:gratin": [
+  7,
+  0.36
+ ],
+ "sweetmagic:green_onion": [
+  3,
+  0.3
+ ],
+ "sweetmagic:greenpepper": [
+  3,
+  0.3
+ ],
+ "sweetmagic:j_radish": [
+  3,
+  0.3
+ ],
+ "sweetmagic:kinakomochi": [
+  8,
+  0.45
+ ],
+ "sweetmagic:lemon": [
+  3,
+  0.3
+ ],
+ "sweetmagic:lemonade": [
+  7,
+  0.36
+ ],
+ "sweetmagic:lettuce": [
+  2,
+  0.5
+ ],
+ "sweetmagic:mochi": [
+  4,
+  0.46
+ ],
+ "sweetmagic:natto": [
+  3,
+  0.46
+ ],
+ "sweetmagic:ohagi": [
+  8,
+  0.45
+ ],
+ "sweetmagic:onion_seed": [
+  3,
+  0.3
+ ],
+ "sweetmagic:orange": [
+  3,
+  0.3
+ ],
+ "sweetmagic:orange_juice": [
+  6,
+  0.41
+ ],
+ "sweetmagic:oyakodon": [
+  9,
+  0.37
+ ],
+ "sweetmagic:peach": [
+  3,
+  0.3
+ ],
+ "sweetmagic:peach_tart": [
+  6,
+  0.38
+ ],
+ "sweetmagic:pineapple": [
+  4,
+  0.31
+ ],
+ "sweetmagic:raspberry_seed": [
+  3,
+  0.44
+ ],
+ "sweetmagic:sake": [
+  5,
+  0.44
+ ],
+ "sweetmagic:salad_green": [
+  5,
+  0.34
+ ],
+ "sweetmagic:salmon_sashimi": [
+  4,
+  0.33
+ ],
+ "sweetmagic:shrimp": [
+  2,
+  0.5
+ ],
+ "sweetmagic:soy_milk": [
+  3,
+  0.37
+ ],
+ "sweetmagic:soybean_seed": [
+  3,
+  0.31
+ ],
+ "sweetmagic:spinach": [
+  3,
+  0.3
+ ],
+ "sweetmagic:strawberry_seed": [
+  3,
+  0.4
+ ],
+ "sweetmagic:sweet_azuki_bean_soup": [
+  8,
+  0.45
+ ],
+ "sweetmagic:tomato_seed": [
+  3,
+  0.3
+ ],
+ "sweetmagic:watercup": [
+  1,
+  0.5
+ ],
+ "sweetmagic:whitenet": [
+  4,
+  0.45
+ ],
+ "sweetmagic:zunda": [
+  7,
+  0.39
+ ],
+ "tofucraft:apricot": [
+  2,
+  0.3
+ ],
+ "tofucraft:chili": [
+  1,
+  0.1
+ ],
+ "tofucraft:misosoup": [
+  4,
+  0.36
+ ],
+ "tofucraft:natto": [
+  1,
+  0.1
+ ],
+ "tofucraft:nether_natto": [
+  1,
+  0.1
+ ],
+ "tofucraft:nikujaga": [
+  5,
+  0.35
+ ],
+ "tofucraft:pudding": [
+  3,
+  0.4
+ ],
+ "tofucraft:raw_tofufish": [
+  1,
+  0.1
+ ],
+ "tofucraft:shudofu": [
+  3,
+  0.3
+ ],
+ "tofucraft:soy_cheese": [
+  3,
+  0.34
+ ],
+ "tofucraft:soy_nether_cheese": [
+  3,
+  0.34
+ ],
+ "tofucraft:soy_soul_cheese": [
+  3,
+  0.34
+ ],
+ "tofucraft:soymeat": [
+  1,
+  0.1
+ ],
+ "tofucraft:soysause_ramen": [
+  8,
+  0.4
+ ],
+ "tofucraft:sprouts": [
+  1,
+  0.1
+ ],
+ "tofucraft:sukiyaki": [
+  12,
+  0.31
+ ],
+ "tofucraft:tofudried": [
+  2,
+  0.22
+ ],
+ "tofucraft:tofufried": [
+  2,
+  0.5
+ ],
+ "tofucraft:tofuhell": [
+  2,
+  0.3
+ ],
+ "tofucraft:tofuishi": [
+  2,
+  0.3
+ ],
+ "tofucraft:tofukinu": [
+  2,
+  0.1
+ ],
+ "tofucraft:tofumiso": [
+  4,
+  0.36
+ ],
+ "tofucraft:tofumomen": [
+  2,
+  0.1
+ ],
+ "tofucraft:tofusesame": [
+  3,
+  0.37
+ ],
+ "tofucraft:tofusoul": [
+  2,
+  0.3
+ ],
+ "tofucraft:tofustrawberry": [
+  2,
+  0.3
+ ],
+ "tofucraft:tomato_soybean_stew": [
+  5,
+  0.32
+ ],
+ "tofucraft:yuba": [
+  1,
+  0.1
+ ],
+ "tofucraft:yudofu": [
+  3,
+  0.3
+ ],
+ "urushi:lantern_plant_fruit": [
+  2,
+  0.4
+ ],
+ "urushi:miso_soup": [
+  4,
+  0.37
+ ],
+ "urushi:salmon_sashimi": [
+  2,
+  0.4
+ ],
+ "urushi:sekihan": [
+  6,
+  0.41
+ ],
+ "urushi:squid_sashimi": [
+  2,
+  0.4
+ ],
+ "urushi:sweetfish": [
+  2,
+  0.4
+ ],
+ "urushi:tofu": [
+  3,
+  0.48
+ ],
+ "urushi:tsuna": [
+  2,
+  0.4
+ ],
+ "urushi:yomotsuhegui_fruit": [
+  2,
+  0.4
  ]
 }
 // Saturation +25% (user, 2026-12-13): every saturation modifier in the table above is multiplied by SATURATION_SCALE,

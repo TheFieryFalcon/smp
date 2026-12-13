@@ -146,7 +146,7 @@ hash = "dfff3ff00997fd6a60a32e3d83344c9ff6a8b2e8454bb58ac6c644ec8e813efe"
 
 [[files]]
 file = "config/dishquality-levels.json"
-hash = "c5ef425d945ca9f47d497aba923a2b5d6377efdbe873e42c760b43b5fa6fd37d"
+hash = "e3c0aa4b5c5a059dce002268487da7eb6524e5444399eefbc9027706c25567dd"
 
 [[files]]
 file = "config/dummmmmmy-client.toml"
@@ -6758,7 +6758,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "07a3e2e238a37b38ff3576c359ba58e8996f25d759c5739272954f7bd4c0bf19"
+hash = "865266d9800d031e0edb64bb84c2dbabe54fada101b04427d8e656c7accfc3c4"
 
 [[files]]
 file = "kubejs/startup_scripts/hac_no_inferno.js"
@@ -6963,7 +6963,7 @@ metafile = true
 
 [[files]]
 file = "mods/dishquality-1.0.0.jar"
-hash = "94940de81ba4db1d98d929fa52d8382aeccddc19a2847f2be89e0d877d4ead28"
+hash = "05f6c86282e9991fb3f1382ef9dfffdc6827e2a07137aaca8ff2ca74a939989e"
 
 [[files]]
 file = "mods/dungeon-and-taverns.pw.toml"

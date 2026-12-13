@@ -6758,7 +6758,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "60d9acbee237226ab036285b28352d98b3e7a6ee884498ee724c2a059b4d72d6"
+hash = "07a3e2e238a37b38ff3576c359ba58e8996f25d759c5739272954f7bd4c0bf19"
 
 [[files]]
 file = "kubejs/startup_scripts/hac_no_inferno.js"
@@ -6766,7 +6766,7 @@ hash = "f38f7ae5ee811919b962309e574fc1688225aedd3f6000526215124d9277e484"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"
-hash = "6527382def82d3de0f10d2b5fcda76b3e05b7b3fa706671680b4f46027841fb5"
+hash = "351f5afa8895ceb26eabcb9b0e5f36ae496f66ce57c1cecdc6c94fcf79898f73"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_mobs_heat_immune.js"

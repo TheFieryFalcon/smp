@@ -3,6 +3,7 @@
 //   foods at strength 4 or less and the enchanted golden apple are untouched.
 // Fossils cooked meats: strength grows with the creature's adult health (13 smallest .. 39 giants), saturation 0.8.
 // Saturation modifier is held at 0.3..0.5 for every food above strength 4 (2026-12-11: high saturation is wasted); same strength, more hunger.
+// Table values are BEFORE the x1.25 saturation scale applied at the bottom (2026-12-13).
 // Uncooked intermediates (Reagenica batter-coated items waiting for the fryer) are weak: [2, 0.2], below raw meat.
 // Effects (e.g. golden apple) are kept: the builder starts from the item's existing food properties.
 // Mod dishes (generated 2026-12-11): strength = 14 + 6 x ln(cost / 8) (flattened above cost 8, then below it so cheap dishes match vanilla bread/cooked fish, 2026-12-11), drinks half, min 2. Chain cost = station step
@@ -3479,17 +3480,50 @@ const FOOD_VALUES = {
   0.2
  ]
 }
+// Saturation +25% across the board (user, 2026-12-13): every saturation modifier is multiplied by SATURATION_SCALE,
+// hunger unchanged. Applies to the table above (so its 0.3..0.5 band is now 0.375..0.625) and to every other food item in
+// the registry, using that item's own saturation. The IV MRE (iv_food.js) uses the same scale.
+const SATURATION_SCALE = 1.25
+function scaleSaturation(event, rid, sat) {
+  event.modify(rid, item => {
+    item.setFoodProperties(food => {
+      food.saturation(sat)
+    })
+  })
+}
 ItemEvents.modification(event => {
   Object.keys(FOOD_VALUES).forEach(id => {
     try {
       event.modify(id, item => {
         item.setFoodProperties(food => {
           food.hunger(FOOD_VALUES[id][0])
-          food.saturation(FOOD_VALUES[id][1])
+          food.saturation(Math.round(FOOD_VALUES[id][1] * SATURATION_SCALE * 1000) / 1000)
         })
       })
     } catch (e) {
       console.warn('food_values.js failed for ' + id + ': ' + e)
     }
   })
+  var scaled = 0
+  try {
+    var Registries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+    var it = Registries.ITEMS.getEntries().iterator()
+    while (it.hasNext()) {
+      var entry = it.next()
+      var rid = String(entry.getKey().location())
+      if (FOOD_VALUES[rid]) continue
+      var props = entry.getValue().getFoodProperties()
+      if (props == null) continue
+      var sat = Math.round(props.getSaturationModifier() * SATURATION_SCALE * 1000) / 1000
+      try {
+        scaleSaturation(event, rid, sat)
+        scaled++
+      } catch (e2) {
+        console.warn('food_values.js saturation scale failed for ' + rid + ': ' + e2)
+      }
+    }
+  } catch (e) {
+    console.warn('food_values.js saturation scale loop failed: ' + e)
+  }
+  console.info('food_values.js: ' + Object.keys(FOOD_VALUES).length + ' table foods and ' + scaled + ' other foods, saturation x' + SATURATION_SCALE)
 })

@@ -3480,17 +3480,10 @@ const FOOD_VALUES = {
   0.2
  ]
 }
-// Saturation +25% across the board (user, 2026-12-13): every saturation modifier is multiplied by SATURATION_SCALE,
-// hunger unchanged. Applies to the table above (so its 0.3..0.5 band is now 0.375..0.625) and to every other food item in
-// the registry, using that item's own saturation. The IV MRE (iv_food.js) uses the same scale.
+// Saturation +25% (user, 2026-12-13): every saturation modifier in the table above is multiplied by SATURATION_SCALE,
+// hunger unchanged (the 0.3..0.5 band is now 0.375..0.625). Only foods in this table; others keep their mod values.
+// The IV MRE (iv_food.js) uses the same scale.
 const SATURATION_SCALE = 1.25
-function scaleSaturation(event, rid, sat) {
-  event.modify(rid, item => {
-    item.setFoodProperties(food => {
-      food.saturation(sat)
-    })
-  })
-}
 ItemEvents.modification(event => {
   Object.keys(FOOD_VALUES).forEach(id => {
     try {
@@ -3504,26 +3497,5 @@ ItemEvents.modification(event => {
       console.warn('food_values.js failed for ' + id + ': ' + e)
     }
   })
-  var scaled = 0
-  try {
-    var Registries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
-    var it = Registries.ITEMS.getEntries().iterator()
-    while (it.hasNext()) {
-      var entry = it.next()
-      var rid = String(entry.getKey().location())
-      if (FOOD_VALUES[rid]) continue
-      var props = entry.getValue().getFoodProperties()
-      if (props == null) continue
-      var sat = Math.round(props.getSaturationModifier() * SATURATION_SCALE * 1000) / 1000
-      try {
-        scaleSaturation(event, rid, sat)
-        scaled++
-      } catch (e2) {
-        console.warn('food_values.js saturation scale failed for ' + rid + ': ' + e2)
-      }
-    }
-  } catch (e) {
-    console.warn('food_values.js saturation scale loop failed: ' + e)
-  }
-  console.info('food_values.js: ' + Object.keys(FOOD_VALUES).length + ' table foods and ' + scaled + ' other foods, saturation x' + SATURATION_SCALE)
+  console.info('food_values.js: ' + Object.keys(FOOD_VALUES).length + ' foods set, saturation x' + SATURATION_SCALE)
 })

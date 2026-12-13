@@ -146,7 +146,7 @@ hash = "dfff3ff00997fd6a60a32e3d83344c9ff6a8b2e8454bb58ac6c644ec8e813efe"
 
 [[files]]
 file = "config/dishquality-levels.json"
-hash = "71c3c555ae98d7e15824656d6a1385b5689942c74eb38d796b03da02e5553a84"
+hash = "c5ef425d945ca9f47d497aba923a2b5d6377efdbe873e42c760b43b5fa6fd37d"
 
 [[files]]
 file = "config/dummmmmmy-client.toml"
@@ -1123,6 +1123,22 @@ hash = "33977801421d8593f0664a998de6c627aca2f3b990c76b149ace7df44a7a8ab9"
 [[files]]
 file = "kubejs/data/create/recipes/splashing/wheat_flour.json"
 hash = "4e1e51b036798722c9113c4839799d7f55e0bc39908aea66bb296ef91868abc2"
+
+[[files]]
+file = "kubejs/data/createfisheryindustry/recipes/mixing/lobster_soup.json"
+hash = "ef6655d3a46a259ac40a3e010fa3b4c35cd5f21f16556d64bcab59648c239717"
+
+[[files]]
+file = "kubejs/data/createfisheryindustry/recipes/mixing/mussel_soup.json"
+hash = "ef6655d3a46a259ac40a3e010fa3b4c35cd5f21f16556d64bcab59648c239717"
+
+[[files]]
+file = "kubejs/data/createfisheryindustry/recipes/mixing/seafood_chowder_from_raw.json"
+hash = "ef6655d3a46a259ac40a3e010fa3b4c35cd5f21f16556d64bcab59648c239717"
+
+[[files]]
+file = "kubejs/data/createfisheryindustry/recipes/mixing/seafood_chowder_from_soups.json"
+hash = "ef6655d3a46a259ac40a3e010fa3b4c35cd5f21f16556d64bcab59648c239717"
 
 [[files]]
 file = "kubejs/data/createpropulsion/recipes/crafting/stirling_engine.json"
@@ -3831,6 +3847,18 @@ hash = "f5d35d5fe0d9f92151621be90de9220d7fcd7cbccfc0be0d1b36d5199e77db10"
 [[files]]
 file = "kubejs/data/quanpack/recipes/cooking/gyudon_topping.json"
 hash = "6f82e8d146178b0bd07380d6da5cd55d2c1adb035fd5da25af02652159336632"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/cooking/lobster_soup.json"
+hash = "9afe045f31ae985f9733f223f8b0c5b353153cf265e3263465323e84b863d094"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/cooking/mussel_soup.json"
+hash = "4f6d8f9778d6c04b54c11571cac11ed52883729fe20407a45c56b570a0777d85"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/cooking/seafood_chowder.json"
+hash = "412aec543d30ff73cedd0769909e9b4fa2b162375cc068f8174726921f32ea87"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/cooking_oil_bucket.json"
@@ -6730,7 +6758,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/food_values.js"
-hash = "499bda20314a024fdaee695ee7bf99a6d4ae673a3f09eac075982a1afeaf9b21"
+hash = "60d9acbee237226ab036285b28352d98b3e7a6ee884498ee724c2a059b4d72d6"
 
 [[files]]
 file = "kubejs/startup_scripts/hac_no_inferno.js"

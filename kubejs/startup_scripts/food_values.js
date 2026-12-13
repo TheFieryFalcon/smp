@@ -10,6 +10,18 @@
 //   distinct ingredient, raw crops 1 and animal products 2, from the live recipe graph. Steak-equivalent at cost 8 = 14. Saturation modifier kept
 //   from the mod but held within 0.3..0.5. TofuCraft tofu costs its soy milk + bittern block plus one in-world step (momen two). Vanilla and Fossils values above follow their own rules and are not regenerated.
 const FOOD_VALUES = {
+ "createfisheryindustry:lobster_soup": [
+  9,
+  0.5
+ ],
+ "createfisheryindustry:mussel_soup": [
+  10,
+  0.45
+ ],
+ "createfisheryindustry:seafood_chowder": [
+  13,
+  0.47
+ ],
  "minecraft:cooked_beef": [
   7,
   0.5

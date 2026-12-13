@@ -1,0 +1,44 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "createfisheryindustry:mussel_soup",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/basesoup"
+  },
+  {
+   "tag": "forge:mussels"
+  },
+  {
+   "tag": "forge:mussels"
+  },
+  {
+   "tag": "forge:butter"
+  },
+  {
+   "tag": "forge:flour"
+  },
+  {
+   "tag": "forge:crops/garlic"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN",
+  "KILN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "createfisheryindustry:lobster_soup",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "tag": "forge:ingredients/basesoup"
+  },
+  {
+   "item": "createfisheryindustry:raw_lobster"
+  },
+  {
+   "tag": "forge:ingredients/creams"
+  },
+  {
+   "tag": "forge:crops/onions"
+  },
+  {
+   "item": "minecraft:kelp"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN",
+  "KILN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

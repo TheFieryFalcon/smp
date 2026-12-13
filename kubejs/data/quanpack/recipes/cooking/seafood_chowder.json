@@ -1,0 +1,44 @@
+{
+ "type": "dcs_climate:device_recipe",
+ "group": "cooking",
+ "result": {
+  "item": "createfisheryindustry:seafood_chowder",
+  "count": 2
+ },
+ "ingredients": [
+  {
+   "item": "createfisheryindustry:lobster_soup"
+  },
+  {
+   "item": "createfisheryindustry:mussel_soup"
+  },
+  {
+   "tag": "forge:raw_fish_steaks"
+  },
+  {
+   "tag": "forge:crops/potato"
+  },
+  {
+   "tag": "forge:ingredients/bacon"
+  },
+  {
+   "tag": "forge:ingredients/creams"
+  }
+ ],
+ "heat": [
+  "BOIL",
+  "OVEN",
+  "KILN"
+ ],
+ "hum": [
+  "DRY",
+  "NORMAL",
+  "WET"
+ ],
+ "air": [
+  "TIGHT",
+  "NORMAL",
+  "FLOW",
+  "WIND"
+ ]
+}

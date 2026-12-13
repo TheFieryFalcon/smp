@@ -601,6 +601,9 @@
   "urushi:tsuna_sashimi": 1,
   "urushi:tsuna_sushi": 2,
   "urushi:yakitori": 2,
-  "urushi:yokan": 2
+  "urushi:yokan": 2,
+  "createfisheryindustry:lobster_soup": 5,
+  "createfisheryindustry:mussel_soup": 6,
+  "createfisheryindustry:seafood_chowder": 10
  }
 }

@@ -1029,16 +1029,16 @@ file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
+file = "kubejs/assets/mna/lang/en_us.json"
+hash = "66b79c34ab8e0a006180b653f7b7d9e057498ae861b8863fca3be6b2654e2996"
+
+[[files]]
 file = "kubejs/assets/reagenica/lang/en_us.json"
 hash = "96a2f9c6b0ec1d8dd5b5e1b5cfef0f968ba86226fc297e8536951f2a7defd1c1"
 
 [[files]]
 file = "kubejs/client_scripts/example.js"
 hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
-
-[[files]]
-file = "kubejs/client_scripts/quiet_opium_log.js"
-hash = "703eaa31bc23dfe625b54ef18e5c7c177512016e6165f59fbd54df28691dec8f"
 
 [[files]]
 file = "kubejs/config/client.properties"
@@ -7207,8 +7207,8 @@ hash = "7a51b041979e7584c922ae8aefdb6de7b1a4d3ac443d16d594a4508ff6ac41a0"
 metafile = true
 
 [[files]]
-file = "mods/quanpackcore-1.0.0.jar"
-hash = "b5a4f91ede7cc39ca2ae17eb5ebdbfc3461dad33820c0802eee8700ab2625d74"
+file = "mods/quanpackcore-1.0.1.jar"
+hash = "b948a2096e5efa6e1725fad46c111f3e107aaf1f4644ce413e54aed936be6a72"
 
 [[files]]
 file = "mods/quantified-api.pw.toml"

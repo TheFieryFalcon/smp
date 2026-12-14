@@ -7207,8 +7207,8 @@ hash = "7a51b041979e7584c922ae8aefdb6de7b1a4d3ac443d16d594a4508ff6ac41a0"
 metafile = true
 
 [[files]]
-file = "mods/quanpackcore-1.0.2.jar"
-hash = "a221bf0fd10822007df4570ef1198265bb9e7c66df19163235d695fb3d3b3fdb"
+file = "mods/quanpackcore-1.0.3.jar"
+hash = "08dafab8018966a44a34eced1e973de5c9311419a1c948e85c3d3c4c640f60f0"
 
 [[files]]
 file = "mods/quantified-api.pw.toml"

@@ -614,7 +614,7 @@ hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "9f9fc9ddc255887e140bc3b3c5d3ec04f1545e3e30a8e941d11924ba1e7e3a01"
+hash = "2abc3bfcc02ccf7ab1c7cd607c6fcabe307bda275a15d3e155e55ce705c5c2e2"
 
 [[files]]
 file = "config/mtsconfigclient.json"
@@ -7207,8 +7207,8 @@ hash = "7a51b041979e7584c922ae8aefdb6de7b1a4d3ac443d16d594a4508ff6ac41a0"
 metafile = true
 
 [[files]]
-file = "mods/quanpackcore-1.0.3.jar"
-hash = "08dafab8018966a44a34eced1e973de5c9311419a1c948e85c3d3c4c640f60f0"
+file = "mods/quanpackcore-1.0.4.jar"
+hash = "c2ce53c757cd8464f0ec1f019e11fb9f089653e196cffaa342102b0c9511b68e"
 
 [[files]]
 file = "mods/quantified-api.pw.toml"

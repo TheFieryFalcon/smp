@@ -77,7 +77,7 @@
 	"Enable Snow Layer Effect" = true
 	#*Optional* Enabling configs increases the load on the computer.
 	#Enable all climate smelting and vanilla smelting in drop item state.
-	"Enable Drop Item Smelting" = false
+	"Enable Drop Item Smelting" = true
 	#The taste of crops varies depending on fertilizer and climate.
 	"Enable Unstable Crop Taste" = true
 	#Enable natural generation of common crops.

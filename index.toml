@@ -134,7 +134,7 @@ hash = "85515ab6409e4aba9d5c8788e9b2856dd65838bcfcf5d1d63f69cdbca434044d"
 
 [[files]]
 file = "config/dcs_climate-common.toml"
-hash = "9797bc8a639a1c22afa2bd7fecd87548476a4fe1aa16628bb0b244fa7847a748"
+hash = "39f1941de420b3bd7ab21f85f342f164b8add67cbbeeefa8d002cd33419c6ce4"
 
 [[files]]
 file = "config/dimdoors-config.json5"
@@ -6731,6 +6731,10 @@ hash = "ec870b5ed92bcd5097d784ad5fbf0c5e72d9830d021f41bc7afa390c0c5e34f8"
 [[files]]
 file = "kubejs/server_scripts/nether_mobs_list.js"
 hash = "4c5eb48f12d4304af26ee5eba83972400ef26e4d5f7df8d2eb0e278a622f7418"
+
+[[files]]
+file = "kubejs/server_scripts/qclimate.js"
+hash = "7769bf7ee77acc5226d52d0254e5e4758de12062f76f993a926c44ef1596cf5b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"

@@ -207,7 +207,7 @@
       "comment": "Whether or not velocity is ignored when calculating wheel damage."
     },
     "allowExternalDamage": {
-      "value": true,
+      "value": false,
       "comment": "Whether or not non-IV things can damage vehicles.  This is normally false, as external damage is a hassle for most people, but can be true if you want other mod's guns to be able to attack vehicles in addition to IV's."
     },
     "propellerDamageFactor": {

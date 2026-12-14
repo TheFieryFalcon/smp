@@ -28,14 +28,15 @@ ServerEvents.recipes(event => {
     .replaceIngredient('reagenica:cooking_oil_bucket', 'minecraft:bucket')
     .id('quanpack:cooking_oil_from_bucket')
 
-  // Jerrycans are HDPE: need Reagenica Polyethylene (crude oil -> ethylene -> polyethylene)
+  // Jerrycans need Reagenica Nylon: crude oil -> naphtha -> benzene -> cyclohexane -> adipic acid -> nylon.
+  // (Not polyethylene: ethylene can also be made from bio-ethanol. Benzene has no non-oil source.)
   event.remove({ id: 'mts:jerrycan' })
   event.shaped('mts:mts.jerrycan', [
     ' PP',
     'IBI',
     'PPP'
   ], {
-    P: 'reagenica:polyethylene',
+    P: 'reagenica:nylon_pellet',
     I: '#forge:ingots/iron',
     B: 'minecraft:bucket'
   }).id('quanpack:jerrycan')

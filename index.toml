@@ -614,7 +614,7 @@ hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "2abc3bfcc02ccf7ab1c7cd607c6fcabe307bda275a15d3e155e55ce705c5c2e2"
+hash = "e304c8f4726b8f7882523ecc56e97aa1cf109da0d584f24885ac252f7e948129"
 
 [[files]]
 file = "config/mtsconfigclient.json"
@@ -6738,7 +6738,7 @@ hash = "7769bf7ee77acc5226d52d0254e5e4758de12062f76f993a926c44ef1596cf5b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "36261d71e2e983ba10a26e5ebe54267476fecb2ebe50c801e9b0d30714da1e6e"
+hash = "6f10e09592f67029b68a80386522ea1f706d69b41140e6ffb7f516a4858b8390"
 
 [[files]]
 file = "kubejs/server_scripts/rice_tags.js"

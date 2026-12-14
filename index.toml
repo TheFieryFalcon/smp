@@ -614,7 +614,7 @@ hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "d7fde3c11999567074b87b0a0e184d3e6766cb14df52009dbd25e64a1ec470ed"
+hash = "9f9fc9ddc255887e140bc3b3c5d3ec04f1545e3e30a8e941d11924ba1e7e3a01"
 
 [[files]]
 file = "config/mtsconfigclient.json"
@@ -6721,6 +6721,10 @@ file = "kubejs/server_scripts/food_unify.js"
 hash = "294bcfe0caf03b261c3ff08ff8d286ef53b5064911a8f338128f6a6c8e794b9b"
 
 [[files]]
+file = "kubejs/server_scripts/fuel_bucket_fire.js"
+hash = "af69ff9f8854eabc1feca3fc021f6fa7e7f3454fec02458dbfdecf3d33b72fdb"
+
+[[files]]
 file = "kubejs/server_scripts/hac_no_inferno.js"
 hash = "ec870b5ed92bcd5097d784ad5fbf0c5e72d9830d021f41bc7afa390c0c5e34f8"
 
@@ -6730,7 +6734,7 @@ hash = "4c5eb48f12d4304af26ee5eba83972400ef26e4d5f7df8d2eb0e278a622f7418"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "e143a581e6c2aac8eb57af1de4ba7c5464685646cea0e980f6a658d4b2ec0bae"
+hash = "36261d71e2e983ba10a26e5ebe54267476fecb2ebe50c801e9b0d30714da1e6e"
 
 [[files]]
 file = "kubejs/server_scripts/rice_tags.js"

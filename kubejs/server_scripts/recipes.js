@@ -27,4 +27,16 @@ ServerEvents.recipes(event => {
   event.shapeless('4x reagenica:cooking_oil', ['reagenica:cooking_oil_bucket'])
     .replaceIngredient('reagenica:cooking_oil_bucket', 'minecraft:bucket')
     .id('quanpack:cooking_oil_from_bucket')
+
+  // Jerrycans are HDPE: need Reagenica Polyethylene (crude oil -> ethylene -> polyethylene)
+  event.remove({ id: 'mts:jerrycan' })
+  event.shaped('mts:mts.jerrycan', [
+    ' PP',
+    'IBI',
+    'PPP'
+  ], {
+    P: 'reagenica:polyethylene',
+    I: '#forge:ingots/iron',
+    B: 'minecraft:bucket'
+  }).id('quanpack:jerrycan')
 })

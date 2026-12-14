@@ -2154,59 +2154,59 @@ hash = "8ed6df11809b7f180e2bafd1e585adec0f40ff478444ae898faf7eb9224554e3"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_1.json"
-hash = "5f9898c94f46d21d86cd6d9d7035d5da4820c5226679275506c20268d9d05e80"
+hash = "6f1c4f8135add8024b9021d6d701b8e5fff4af1e4ecf2f471a94dec45c324864"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_10.json"
-hash = "f9ebdd2133bb2cf0efdf7ea6028be9dd0a1be1d2a0d06e99ce4097c831884483"
+hash = "db3baf46a89ceaa025cc445d23bdce72b740306ea709e717de7075cbc7bf3ec9"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_11.json"
-hash = "6e384aec5e23688cc40475068998efb3bf14a8d34cc1c229651523b23953c494"
+hash = "767198c6d301d512ace5271444d60d5039283aa7e1c53cb84638eae3f480e940"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_12.json"
-hash = "bc33351e0fdb0033e6b0e88e9c7d84a9aeb341d76409cf63b40deb007e655c29"
+hash = "b6e51a9c33fe4559fd4f37b252755f32f443ce3bc53f37655036245c785467a0"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_13.json"
-hash = "6988befd63b4629c6768c73721bb71911830ca11acce32a76989f2166a213b9e"
+hash = "783fe370c2aacaefaf83c13fbf69ea0640f0b657fb4f842608dc37104364b9ab"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_14.json"
-hash = "141e667751c1e6fb666d6019fe841a348b2203c7f8234ab009c9d1460825fb9a"
+hash = "9ef3cbb8f145031ed69adfd49177b006b6e619d4d95d94480ac244a75801a41d"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_2.json"
-hash = "951bc1e509fc1397c2b5906417385c5f0c013c912ebe78362a3c29f22b26d797"
+hash = "552e79fb8a2735bf066c2cc56f16c9daf7b0cecddf9b7a0b56cf460584bea477"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_3.json"
-hash = "d1c5522aecab0d635bdf1dff1def76056e8195f722753ca3c2f914979ba2c3d5"
+hash = "3c66eccdbf5413714af3660429a79627e7f2e83eaa53e44f8f84cb9cf851ec37"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_4.json"
-hash = "80e5dbe6648339376888e33aa8917d000bbad37831f509635b6abb18895b683d"
+hash = "c84eb249fee77354ad8310892aa078d31a2ccbea7156fadb372571fd106693c0"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_5.json"
-hash = "cd128651cb836673feaf46c86373dfbcdb157e5efd7fcbd71340902cde0b2a95"
+hash = "0845a58389cfd1d450af5b5556a73cf55a09df6ed01cc5a335a1998a663b8583"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_6.json"
-hash = "95bfccce8ad4a55e8e367196b376bf00da98844a2edf55b46bb7339f34f63c67"
+hash = "1f6ef27e9eb8c4d5b6f1bf4b961875be686ab74dccde61464687cbd74d9e0449"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_7.json"
-hash = "100d5b1d11f8fa2a0c2b0976e5117a4878348710acba0f710acffc866647501c"
+hash = "c7a33751d6754bad049c789b4953b8f4ec3c2950293e843b49a6578d9dd1ef33"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_8.json"
-hash = "483c274f1522876b5457c86baa75bec878e18708d0452dd488168c78ae8aa01e"
+hash = "bf0c96d05a111d51489dda98f968bf2e21fcf8a38b053cf9e5583ddca625c32a"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_9.json"
-hash = "fc88a32ef51cf2a8e6f835aa43f005e608211333e5d007c1db4bbde59c0632e5"
+hash = "a08a08ff8903ae3c81d8c22b594006583f001361159ec7873c1ae219a274ff0f"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/tea_food_drink_apple_1.json"
@@ -6738,7 +6738,7 @@ hash = "4c5eb48f12d4304af26ee5eba83972400ef26e4d5f7df8d2eb0e278a622f7418"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "847d8415526674daa806663b22cd8ddbe4153ec3304f75741dcad6163f9cd130"
+hash = "e143a581e6c2aac8eb57af1de4ba7c5464685646cea0e980f6a658d4b2ec0bae"
 
 [[files]]
 file = "kubejs/server_scripts/rice_tags.js"

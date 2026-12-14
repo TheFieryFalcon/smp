@@ -11,7 +11,7 @@
  },
  "secondary_rate": 100,
  "result_fluid": {
-  "fluid": "dcs_climate:plant_oil",
+  "fluid": "reagenica:cooking_oil",
   "amount": 500
  },
  "ingredients": [

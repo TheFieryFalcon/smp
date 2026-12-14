@@ -23,4 +23,8 @@ ServerEvents.recipes(event => {
     C: 'minecraft:recovery_compass'
   }
 )
+  // Cooking Oil from the Roll Crusher comes out as fluid: a bucket splits back into 4 items (reverse of quanpack:cooking_oil_bucket)
+  event.shapeless('4x reagenica:cooking_oil', ['reagenica:cooking_oil_bucket'])
+    .replaceIngredient('reagenica:cooking_oil_bucket', 'minecraft:bucket')
+    .id('quanpack:cooking_oil_from_bucket')
 })

@@ -3463,8 +3463,8 @@ const FOOD_VALUES = {
   0.5
  ],
  "fossil:chicken_soup_raw": [
-  10,
-  0.5
+  2,
+  0.2
  ],
  "sweetmagic:chocolate_cake": [
   8,

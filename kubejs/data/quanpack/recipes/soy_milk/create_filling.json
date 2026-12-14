@@ -1,0 +1,8 @@
+{
+ "type": "create:filling",
+ "ingredients": [
+  {"item": "minecraft:glass_bottle"},
+  {"fluid": "tofucraft:soymilk", "amount": 250}
+ ],
+ "results": [{"item": "dcs_climate:food/pack_soy_milk"}]
+}

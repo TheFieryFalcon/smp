@@ -373,7 +373,7 @@ ServerEvents.tags('item', event => {
     // egg cooking uses fossil:cookable_eggs, which keeps them.
     event.remove('forge:eggs', '#fossil:dino_eggs')   // Fossils adds them as a nested tag, so remove the tag reference
     event.remove('forge:eggs', /^fossil:egg_item_/)
-    // HaC's Plant Oil Pack is industrial oil (cotton, kukui, soap); food uses Reagenica Cooking Oil
+    // HaC's Plant Oil Pack is industrial oil (cotton, sunflower, kukui, cinnamon; soap); food uses Reagenica Cooking Oil
     event.remove('forge:oil', 'dcs_climate:food/pack_plant_oil')
   } catch (e) {
     console.warn('food_unify.js failed: ' + e)

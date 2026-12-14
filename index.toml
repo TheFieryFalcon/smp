@@ -2105,14 +2105,6 @@ file = "kubejs/data/dcs_climate/recipes/device_recipe/mill_food_pack_plant_oil_1
 hash = "814c58ebdb5f9c127d5d1cbb67ba5bb44dc69e015d5a54c45cc343b2b149392d"
 
 [[files]]
-file = "kubejs/data/dcs_climate/recipes/device_recipe/mill_food_pack_plant_oil_13.json"
-hash = "5107887b677cfcff5c89dc1ffc2652081c8fe2a964a4a4b67f21c50357d80a51"
-
-[[files]]
-file = "kubejs/data/dcs_climate/recipes/device_recipe/mill_food_pack_plant_oil_14.json"
-hash = "37d426663b744a2c4a32fde5c2c297030ff861247b927759c11cb9e5f1c57222"
-
-[[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/mill_food_pack_plant_oil_15.json"
 hash = "487603a9197fc499fbeb45ce64924d5f9d453cefcc0347482a1530eb29deb78e"
 
@@ -2167,14 +2159,6 @@ hash = "767198c6d301d512ace5271444d60d5039283aa7e1c53cb84638eae3f480e940"
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_12.json"
 hash = "b6e51a9c33fe4559fd4f37b252755f32f443ce3bc53f37655036245c785467a0"
-
-[[files]]
-file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_13.json"
-hash = "783fe370c2aacaefaf83c13fbf69ea0640f0b657fb4f842608dc37104364b9ab"
-
-[[files]]
-file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_14.json"
-hash = "9ef3cbb8f145031ed69adfd49177b006b6e619d4d95d94480ac244a75801a41d"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/device_recipe/squeeze_food_pack_plant_oil_2.json"
@@ -2415,10 +2399,6 @@ hash = "5552d061ad5933d57a139e6e8fd2941da0f3193b94375b64184f1202d9c1466e"
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/food/mortar_crop_cotton.json"
 hash = "3320eccbab5b64a65e0694dd1f91af7545f11b1316b4e5d45c4e5d79209be2fb"
-
-[[files]]
-file = "kubejs/data/dcs_climate/recipes/food/mortar_crop_kukui.json"
-hash = "0ff85b00553330fe0591b26beb22511df4489ff8ca50d5ab25f1d2499ea5c60d"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/food/mortar_crop_oil_palm.json"
@@ -4243,6 +4223,18 @@ hash = "15787538d29563143165b68809cf0ded98ae15918bfdd7f33a7488cbd763c4fa"
 [[files]]
 file = "kubejs/data/quanpack/recipes/reagenimart/tobacco_seeds.json"
 hash = "fa0b8e4e3f68b1a094860ab550fbc8e7a9e7a14e97bdcad24636b787bc65b3a4"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/soy_milk/create_filling.json"
+hash = "914473f264176582636371df151a87109316becc033b133fc78f657eb8b4ff1c"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/soy_milk/create_mixing.json"
+hash = "be576cc6cfa499c9b7541aa5e986b569de6d5c5f6a05967489acf0ce663b1d60"
+
+[[files]]
+file = "kubejs/data/quanpack/recipes/soy_milk/mortar.json"
+hash = "fe45776390d794f2d8655c4190c9171588369f5854b60ef053a9f66b7fd9dbaa"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/steel_plate_pressing.json"
@@ -6726,7 +6718,7 @@ hash = "07bfb090b55a0bf0bfa85b070f2675557c8b45c6c2e209b474d881dac994829c"
 
 [[files]]
 file = "kubejs/server_scripts/food_unify.js"
-hash = "7f6675cf563e6cc6579242efec278bd82bb12759347bc71c4842bda9e9077c72"
+hash = "294bcfe0caf03b261c3ff08ff8d286ef53b5064911a8f338128f6a6c8e794b9b"
 
 [[files]]
 file = "kubejs/server_scripts/hac_no_inferno.js"

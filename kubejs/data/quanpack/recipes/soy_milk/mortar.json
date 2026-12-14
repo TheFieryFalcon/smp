@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "crusher_mortar",
+ "ingredients": [
+  {"tag": "forge:crops/soy"},
+  {"tag": "forge:crops/soy"},
+  {"tag": "forge:crops/soy"},
+  {"item": "minecraft:water_bucket"},
+  {"item": "dcs_climate:main/agate_mortar"}
+ ],
+ "result": {"item": "dcs_climate:food/pack_soy_milk", "count": 3}
+}

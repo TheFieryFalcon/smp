@@ -6709,6 +6709,10 @@ file = "kubejs/server_scripts/chain_anchor.js"
 hash = "b2233aee4b056809d984c8e70bcd7487c4d497e4840311bbd9bbe5602d3a6cad"
 
 [[files]]
+file = "kubejs/server_scripts/climate_food.js"
+hash = "beb881e3e4078b940babf28c7d2f7e9c502a2071891effb9cf881533a5efff6f"
+
+[[files]]
 file = "kubejs/server_scripts/example.js"
 hash = "a19b7c81a150bd965b153ded9c45ee7649eaad9e10d0a5ec1d662e7b15ceadb2"
 

@@ -294,7 +294,7 @@
       "avgas_o360": {
         "hydrocarbon": 1.0,
         "ethanol": 0.7,
-        "bioethanol": 0.7,
+        "bioethanol": 0.3,
         "biofuel": 0.4,
         "diesel_fuel": 1.0,
         "methane": 1.0,

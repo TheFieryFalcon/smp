@@ -614,7 +614,7 @@ hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
 
 [[files]]
 file = "config/mtsconfig.json"
-hash = "e304c8f4726b8f7882523ecc56e97aa1cf109da0d584f24885ac252f7e948129"
+hash = "05ee7bffa13409bbbc6bbec4f687ca77da75725a01da7c2cad641a1112f24ccd"
 
 [[files]]
 file = "config/mtsconfigclient.json"
@@ -3854,7 +3854,7 @@ hash = "921a10a361b8fd07fa3d22a3fb561567d75cb43317a22baeac4a39ebb121ad20"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/fermenting/koji_mold.json"
-hash = "49906430321f11f51252e2aca698ba49d87115774a07f11f1de35acc90539bfe"
+hash = "fc790c8c33cb46ede9aebb21986c49850850199bbee854b5529d1cb20bbd400f"
 
 [[files]]
 file = "kubejs/data/quanpack/recipes/fossil_heat/chicken_soup_cooked.json"

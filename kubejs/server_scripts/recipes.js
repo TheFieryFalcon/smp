@@ -41,6 +41,17 @@ ServerEvents.recipes(event => {
   ], {
     G: '#forge:glass'
   }).id('quanpack:glass_petri_dish')
+  // The fractional distiller (bioethanol -> ethanol) was the last PVC gate: copper still instead.
+  event.remove({ id: 'reagenica:crafting/fractional_distiller' })
+  event.shaped('reagenica:fractional_distiller', [
+    'CCC',
+    'CWC',
+    'CFC'
+  ], {
+    C: '#forge:plates/copper',
+    W: 'minecraft:glass_pane',
+    F: 'minecraft:furnace'
+  }).id('quanpack:fractional_distiller_copper')
   event.shaped('reagenica:incubator', [
     'ICI',
     'GGG',

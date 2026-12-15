@@ -32,7 +32,9 @@ ServerEvents.recipes(event => {
 
   // Reagenica yeast loop: ethylene needs ethanol -> bioethanol -> yeast, but yeast needs an incubator (PVC)
   // and medium plates (polyethylene dishes), both made from ethylene; crude oil is Venus-only.
-  // Glass petri dishes and a metal-and-glass incubator break the loop (the plastic recipes stay).
+  // Glass petri dishes and a metal-and-glass incubator break the loop; the plastic versions are removed.
+  event.remove({ id: 'reagenica:crafting/plastic_dish' })
+  event.remove({ id: 'reagenica:crafting/incubator' })
   event.shaped(Item.of('reagenica:plastic_dish', 16), [
     'G G',
     'GGG'

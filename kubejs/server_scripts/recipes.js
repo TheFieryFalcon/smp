@@ -30,6 +30,25 @@ ServerEvents.recipes(event => {
     .replaceIngredient('reagenica:cooking_oil_bucket', 'minecraft:bucket')
     .id('quanpack:cooking_oil_from_bucket')
 
+  // Reagenica yeast loop: ethylene needs ethanol -> bioethanol -> yeast, but yeast needs an incubator (PVC)
+  // and medium plates (polyethylene dishes), both made from ethylene; crude oil is Venus-only.
+  // Glass petri dishes and a metal-and-glass incubator break the loop (the plastic recipes stay).
+  event.shaped(Item.of('reagenica:plastic_dish', 16), [
+    'G G',
+    'GGG'
+  ], {
+    G: '#forge:glass'
+  }).id('quanpack:glass_petri_dish')
+  event.shaped('reagenica:incubator', [
+    'ICI',
+    'GGG',
+    'ICI'
+  ], {
+    I: '#forge:plates/iron',
+    G: '#forge:glass',
+    C: 'minecraft:chest'
+  }).id('quanpack:incubator_iron_glass')
+
   // Jerrycans need Reagenica Nylon: crude oil -> naphtha -> benzene -> cyclohexane -> adipic acid -> nylon.
   // (Not polyethylene: ethylene can also be made from bio-ethanol. Benzene has no non-oil source.)
   event.remove({ id: 'mts:jerrycan' })

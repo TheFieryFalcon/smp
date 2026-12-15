@@ -3853,6 +3853,10 @@ file = "kubejs/data/quanpack/recipes/dairy/cream_cool_pot.json"
 hash = "921a10a361b8fd07fa3d22a3fb561567d75cb43317a22baeac4a39ebb121ad20"
 
 [[files]]
+file = "kubejs/data/quanpack/recipes/fermenting/koji_mold.json"
+hash = "49906430321f11f51252e2aca698ba49d87115774a07f11f1de35acc90539bfe"
+
+[[files]]
 file = "kubejs/data/quanpack/recipes/fossil_heat/chicken_soup_cooked.json"
 hash = "d8b944cc6bc8064697d8c3df2738e49c8e5c56ad3a8d1b3c7775a1e4b9440243"
 

@@ -1,0 +1,8 @@
+{
+  "type": "reagenica:fermentation",
+  "inputs": [
+    { "tag": "forge:crops/rice" }
+  ],
+  "result_item": { "item": "dcs_climate:food/food_koji", "count": 2 },
+  "catalyst": { "item": "reagenica:aspergillus_oryzae" }
+}

@@ -6742,7 +6742,7 @@ hash = "7769bf7ee77acc5226d52d0254e5e4758de12062f76f993a926c44ef1596cf5b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "f961168ed1432926e394e70e830350373f4d31ab07366ae7082b8e205684e16b"
+hash = "26305503b2b7572b147e65b0f2b0a205519cbaab42f0c71b9b170314e7b13a2e"
 
 [[files]]
 file = "kubejs/server_scripts/rice_tags.js"

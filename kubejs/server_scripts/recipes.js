@@ -41,17 +41,18 @@ ServerEvents.recipes(event => {
   ], {
     G: '#forge:glass'
   }).id('quanpack:glass_petri_dish')
-  // The fractional distiller (bioethanol -> ethanol) was the last PVC gate: copper still instead.
-  event.remove({ id: 'reagenica:crafting/fractional_distiller' })
-  event.shaped('reagenica:fractional_distiller', [
-    'CCC',
-    'CWC',
-    'CFC'
-  ], {
-    C: '#forge:plates/copper',
-    W: 'minecraft:glass_pane',
-    F: 'minecraft:furnace'
-  }).id('quanpack:fractional_distiller_copper')
+  // Bioethanol -> ethanol moved off the PVC fractional distiller (the distiller stays PVC-gated) onto a
+  // heated Create mixer (pot still), same yield, so ethanol -> ethylene -> PVC is reachable without plastic.
+  event.remove({ id: 'reagenica:distilling/bioethanol' })
+  event.custom({
+    type: 'create:mixing',
+    ingredients: [{ fluid: 'reagenica:bioethanol', amount: 100 }],
+    results: [
+      { fluid: 'reagenica:ethanol', amount: 25 },
+      { fluid: 'reagenica:distilled_water', amount: 75 }
+    ],
+    heatRequirement: 'heated'
+  }).id('quanpack:ethanol_pot_still')
   event.shaped('reagenica:incubator', [
     'ICI',
     'GGG',

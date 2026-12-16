@@ -1,0 +1,7 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/stone_guano"
+ ],
+ "text": "quanpack.hac.spring/guano"
+}

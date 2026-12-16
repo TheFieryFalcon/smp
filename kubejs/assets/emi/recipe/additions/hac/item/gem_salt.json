@@ -1,0 +1,7 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/gem_salt"
+ ],
+ "text": "quanpack.hac.item/gem_salt"
+}

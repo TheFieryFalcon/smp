@@ -1,0 +1,9 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/stone_travertine",
+  "item:dcs_climate:main/stone_gypsum",
+  "item:dcs_climate:fluid/bucket_hotspring"
+ ],
+ "text": "quanpack.hac.spring/hot"
+}

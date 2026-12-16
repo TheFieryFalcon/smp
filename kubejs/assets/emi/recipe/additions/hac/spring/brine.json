@@ -1,0 +1,9 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/stone_natron",
+  "item:dcs_climate:main/stone_salt",
+  "item:dcs_climate:fluid/bucket_brine"
+ ],
+ "text": "quanpack.hac.spring/brine"
+}

@@ -1,0 +1,7 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/oreitem_red_2"
+ ],
+ "text": "quanpack.hac.item/oreitem_red_2"
+}

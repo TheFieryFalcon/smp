@@ -1,0 +1,7 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/dust_trona"
+ ],
+ "text": "quanpack.hac.item/dust_trona"
+}

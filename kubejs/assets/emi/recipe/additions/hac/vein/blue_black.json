@@ -1,0 +1,8 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/stone_hornfels",
+  "item:dcs_climate:main/stone_mud"
+ ],
+ "text": "quanpack.hac.vein/blue_black"
+}

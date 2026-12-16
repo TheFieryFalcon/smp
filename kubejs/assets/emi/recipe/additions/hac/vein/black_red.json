@@ -1,0 +1,8 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/stone_marble",
+  "item:dcs_climate:main/stone_granite"
+ ],
+ "text": "quanpack.hac.vein/black_red"
+}

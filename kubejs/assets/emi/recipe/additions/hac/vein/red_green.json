@@ -1,0 +1,7 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/stone_schist_blue"
+ ],
+ "text": "quanpack.hac.vein/red_green"
+}

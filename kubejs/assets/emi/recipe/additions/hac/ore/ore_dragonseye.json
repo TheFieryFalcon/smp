@@ -1,0 +1,7 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/ore_dragonseye"
+ ],
+ "text": "quanpack.hac.ore/ore_dragonseye"
+}

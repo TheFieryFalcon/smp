@@ -1,0 +1,8 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/stone_schist_nether",
+  "item:dcs_climate:main/stone_sulfur"
+ ],
+ "text": "quanpack.hac.vein/nether"
+}

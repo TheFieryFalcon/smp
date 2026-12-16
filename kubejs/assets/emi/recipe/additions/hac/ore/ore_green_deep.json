@@ -1,0 +1,7 @@
+{
+ "type": "emi:info",
+ "stacks": [
+  "item:dcs_climate:main/ore_green_deep"
+ ],
+ "text": "quanpack.hac.ore/ore_green_deep"
+}

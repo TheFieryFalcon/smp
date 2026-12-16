@@ -1,7 +1,0 @@
-{
- "type": "emi:info",
- "stacks": [
-  "item:dcs_climate:main/dust_salt"
- ],
- "text": "quanpack.hac.item/dust_salt"
-}

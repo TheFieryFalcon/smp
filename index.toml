@@ -1017,46 +1017,6 @@ file = "kubejs/assets/emi/index/stacks/quanpack_hidden.json"
 hash = "add212e953ee8cf541ccb579c70c894012d30f8a79e505440b12f204f3006b6a"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_alumina.json"
-hash = "85d11b38b85f72cd3030dc862501212ca3ffd7f89884cefdb004a7cdd2f69aab"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_borax.json"
-hash = "d37feeac16f883ab378771fd9f8aed43d789879932f7a0183f90c5395a01e423"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_crystal.json"
-hash = "6e18669f4519e1949185709321e1e936e1ee4a6a9ac4cdf9b01c246ebf75e161"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_lime.json"
-hash = "85cb2db6a2856793609201c9d4c448b1ba24b568a38f1ae711a744f5f90ced20"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_lithium.json"
-hash = "5fc40ceca10ec0961345a3675ea76d40ad540267a42b640e4b80fadaf6afc8cf"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_niter.json"
-hash = "003e258094361c2f6507fe423332df1a898415c10f843ef05f118da649e72573"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_salt.json"
-hash = "0b4da2efe859c16b5ebf60e76099fb33ea5e9d7ee77e844bbe5b2231812d338a"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_sulfur.json"
-hash = "5986b7dc2dcb3bbacff3a7f28d50711bea32000a0f9443442af80f083fa7e739"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/dust_trona.json"
-hash = "aaf8dff08ad283409eb460da88a8343f0d49db3b0f6893ed3ffadc97ddd50db2"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_almandine.json"
-hash = "057c68aece2a823b2a2d5c1ad839db5c435f7241aed5c8e3e797ce0e38eec3fd"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_amazonite.json"
 hash = "b57796ab71e38f39ea9673e1a598cfed246d62d3451560c54b87f667444b61f4"
 
@@ -1065,24 +1025,8 @@ file = "kubejs/assets/emi/recipe/additions/hac/item/gem_aquamarine.json"
 hash = "7d5d05dc896e856932de17afc00f3315f0a022189a478100275b067cec6e1faa"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_catseye.json"
-hash = "443b7de29fff8007616a22aa40179fd6ad9dfe37857be9f1d4d63e5113b98bfb"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_celestite.json"
-hash = "3960a8f9d4634a31ec2982237298e6b080c0b11cdd45e5f52f47d16a468bccb0"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_chalcedony.json"
 hash = "ccadc04227c0d4ce26298e3a97cdaad685de8d1feb3d4eaa5b8412d6da3e351c"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_crystal.json"
-hash = "f9ca3b8f330638407c4cb22e73eafb5c47e7317ea3c1273a0bd3205883ae1947"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_demantoid.json"
-hash = "5ed266257c431ce565f75fc70293d02c6796e6de24781d867e413474d22a9078"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_desertrose.json"
@@ -1091,10 +1035,6 @@ hash = "1b2881851866800b7ad4e1519f541fdb9f4015bf71174e18d7c7acb09a0f3237"
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_dragonseye.json"
 hash = "50afc7145201a3a3b548610871a7d821a7df830a153ede8d86fa74a570d6be1d"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_fang.json"
-hash = "fe70ed3e611a6e4d0bf9776cef4b6a09df6e7dbf6e3c7c9c1977bb9f534ec07a"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_fluorite.json"
@@ -1113,36 +1053,12 @@ file = "kubejs/assets/emi/recipe/additions/hac/item/gem_jadeite.json"
 hash = "bfdbe4651a7230a99d50152dc07f7c56bf00ad806650f9a8bcd73f18a370fa5e"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_jasper.json"
-hash = "a516eac5238d57a1e133f948259ac283038b753750d28bab083d496ba7ca6a3a"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_jet.json"
 hash = "2a0d6f8ebae114ad6e5df713de44753459ee33fa06395d4fb90027eca0ae10e8"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_kunzite.json"
-hash = "1e86263b8789b20d54c3c2fd17ce7fd205c3c79559de508d6df704373949f79a"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_larimar.json"
 hash = "4eb6c5f0e7c6fff2040e1187c2c3ee13bd065055514a7d320f742c57eb14f286"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_malachite.json"
-hash = "6f05e27b92d9388787503927313ac0d25fa89592609d69799f2503ab3e4fda1d"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_nervous_tourmaline.json"
-hash = "ba549edccb01bddc9ee44ed192834a666cab8d39487eee3325b05ad2fa7818a6"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_niter.json"
-hash = "3054f15685255445eefcca0b3be5f3f4153a1cfd99fca9b292caeef1e0423c85"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_olivine.json"
-hash = "fa7da97f39a8270df3cdc938b4e6b8bc7dc584d0a7b29a38925b4a7e4fa44dd9"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_opal.json"
@@ -1153,22 +1069,6 @@ file = "kubejs/assets/emi/recipe/additions/hac/item/gem_rosinca.json"
 hash = "3a46773ad4f7e94825b87adbed2a1114727a68dcda96a9ffa342837dac147f53"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_ruby.json"
-hash = "156e82abf7771cf0777cf0a3136befaba004bc0d03b72efd1146e31a2920f637"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_sakura.json"
-hash = "ddaa7bedfd5bd6f2376cfd9f33cf7055df506cf42f1ad7c8bc1b700b16c7e6f9"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_salt.json"
-hash = "f94e71c29f858d5d3066f94e7fcb611a4190ccf80d0c62c04dee3736343161f1"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_sapphire.json"
-hash = "c6dfaa4ab74b402a48013066bf78cc3fd65decce2b77f5b3e12b85394033015f"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_serpentine.json"
 hash = "bddacd68dd68f7c15f1283d093a0bb0bc58a01f5509075108f228c67fa7d42d1"
 
@@ -1177,80 +1077,8 @@ file = "kubejs/assets/emi/recipe/additions/hac/item/gem_spinel.json"
 hash = "e4ead3c628f773bb5f8abc6ec5b5021b9dd80533347f1bba3fa715fcaa51a416"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_sulfur.json"
-hash = "3a3a5c33eee0cbc6a395ab1fe70296629042adddcac34a448797cc4d3bd1a556"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_thunderegg.json"
-hash = "4ca40efdb04dc14a88b1c75f37c6f72d5068d222df2ab45a64b5699621fbd234"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_topaz.json"
 hash = "c0e7b5f9793874af31dfd2f6d74b8bb1c51fe0ee32179ec5480cda609c898e06"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/gem_vivianite.json"
-hash = "12c75a2498a58a592dab6268de512ffcb6d651c883f357099721bf3425773ee4"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_black_1.json"
-hash = "4b3865d6ef35571cc05b89cf1fea1600aed368d28bdca1b8cea09ce5124c38f1"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_black_2.json"
-hash = "23e193cc06fb3aeb2bcc4f49c3b76978ebaf7d7c22b47734deda8946e3734a17"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_black_3.json"
-hash = "e7dacc0a7a6526c923c3341318fce9784b51f22204c05030a18c5906141398b2"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_blue_1.json"
-hash = "d4206ea714441ae567468697fca4f93cd85142e497e4e4427ce95dc1342a271a"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_blue_2.json"
-hash = "e775e724c85cbed4a14007f0188c42859e752b5f63fffbc17f03dab1de590f5f"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_blue_3.json"
-hash = "d6ffd227f130c0110d70e0cb429849111df5aa6df959394bc30f7d50e1bb701e"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_green_1.json"
-hash = "a3f58b790f74f18bf8e26df6ad790286a438664fa3d5c7e78166c69c94bbe39f"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_green_2.json"
-hash = "f2c8c87a2abc5232872c400e19e7429eeda017e8aaa7c900f6ec7c9f076e493b"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_green_3.json"
-hash = "3a305af7456d1b628eb2884ae2b7d3a6478655902f3eb6c43618f122677c2fb1"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_red_1.json"
-hash = "c170f93394909573d4bd5042ffa899ef115283f645f7968efe21eec4f5ae098d"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_red_2.json"
-hash = "07565b0ae97a098868aa384e68850c3eb313ecb842cc05c4abd68846ee2db7bc"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_red_3.json"
-hash = "88b636148340ae1453f7f356bd3b2763ea688684c99f272b09008f6fbdf4cef3"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_white_1.json"
-hash = "0d6788b2838a19b7b4e92e4f039be9ec5bbd98e7740248694d2689e556cb8372"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_white_2.json"
-hash = "d783e924c544c88ff358f1fd3f95781534e68d7f1f776702f6b475fb7d22d18f"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oredust_white_3.json"
-hash = "4a44f12c192e39bcc9d41666f708be80f50cd0cee1f336b071f012f7dba64ab9"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_black_1.json"
@@ -1261,20 +1089,12 @@ file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_black_2.json"
 hash = "0285f657491607d3342b90f0bc624e3bae49ff38f2897c214c021d189daeca8c"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_black_3.json"
-hash = "1ea5cbf5fe516a2d1c2c358b7a402729be4b5a88d3c831a71d51ad34eaf7338e"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_blue_1.json"
 hash = "c6f5186000b8ab38d496172b6e1921f6bb7775fe79aa8823b1fb4a53167e82e0"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_blue_2.json"
 hash = "7f2efbc44e6a7cdac1d5a848fb583323524cc3f9ad7657852a02ef509666e631"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_blue_3.json"
-hash = "01897c10b8b770af99e61b64fdec76df7d8b9978d0b4065fe969044293dc3527"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_green_1.json"
@@ -1285,10 +1105,6 @@ file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_green_2.json"
 hash = "97e834c43ceeb42bb9fef4dc499eebf0ba076398e5e65015fbfd1128e8f484c2"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_green_3.json"
-hash = "aae5766b1d181372a8b1af3063a11ec062427f1f3f77c04a3b43c9f33500150e"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_red_1.json"
 hash = "49045c5ccb1d14e4d44cc9172d6c33f64503eb9726e44bc767ad191b64e4c7fa"
 
@@ -1297,20 +1113,12 @@ file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_red_2.json"
 hash = "e070387338816a219e1281ba2301cbf71856e8c57c27c4bc0e557067f3b689a3"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_red_3.json"
-hash = "66dd6627d0cf8f07acbeab4a954d2bece955e687168528d1f23647541d70ba15"
-
-[[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_white_1.json"
 hash = "9b5be7b7b960876e6187aef0490fca3dd1df7f3e0d6e953327aacd779ebe53f2"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_white_2.json"
 hash = "499ffe37385c77b77d98fd2d72c9b5eccfb3c204cec38c1808419c87835fa204"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/hac/item/oreitem_white_3.json"
-hash = "7e37801d57e8be427b59f1d4118385e6322d5358b3af7e9769d8bbe009967749"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/ore/ore_amazonite.json"
@@ -1490,7 +1298,7 @@ hash = "66b79c34ab8e0a006180b653f7b7d9e057498ae861b8863fca3be6b2654e2996"
 
 [[files]]
 file = "kubejs/assets/quanpack/lang/en_us.json"
-hash = "b586b23cbd742c5b42849a55c1bbbc7842277765ef4f1ad2ea479ca2c0141df9"
+hash = "f6e18b7b4570bff05fc8568e5b1c65b7844c3b09def051d1dbb7b56905f271c5"
 
 [[files]]
 file = "kubejs/assets/reagenica/lang/en_us.json"

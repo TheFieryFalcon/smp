@@ -1,7 +1,0 @@
-{
- "type": "emi:info",
- "stacks": [
-  "item:dcs_climate:main/oreitem_black_3"
- ],
- "text": "quanpack.hac.item/oreitem_black_3"
-}

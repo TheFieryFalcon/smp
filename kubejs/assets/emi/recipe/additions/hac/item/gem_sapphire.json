@@ -1,7 +1,0 @@
-{
- "type": "emi:info",
- "stacks": [
-  "item:dcs_climate:main/gem_sapphire"
- ],
- "text": "quanpack.hac.item/gem_sapphire"
-}

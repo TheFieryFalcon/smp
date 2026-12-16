@@ -1,7 +1,0 @@
-{
- "type": "emi:info",
- "stacks": [
-  "item:dcs_climate:main/dust_borax"
- ],
- "text": "quanpack.hac.item/dust_borax"
-}

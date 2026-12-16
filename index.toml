@@ -3521,6 +3521,10 @@ file = "kubejs/data/horsepowered/recipes/smelting/dough_to_bread.json"
 hash = "31345a9cf00d5a869e0547223b3dc93fa0a1fadaa7a657de72a20312c4d1d922"
 
 [[files]]
+file = "kubejs/data/lootr/loot_tables/chests/elytra.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
 file = "kubejs/data/minecraft/recipes/rabbit_stew_from_brown_mushroom.json"
 hash = "99332454a84b211db61bfb49d290190ee6d4e0530bca86874d6e1a0f5d7aea42"
 

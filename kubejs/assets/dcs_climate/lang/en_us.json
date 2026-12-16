@@ -1,0 +1,8 @@
+{
+  "item.dcs_climate.main.ingot_titanium": "Titanium Alloy Ingot",
+  "block.dcs_climate.main.dustblock_titanium": "Titanium Alloy Dust Block",
+  "block.dcs_climate.main.metal_titanium_heating": "Heated Titanium Alloy Block",
+  "block.dcs_climate.main.metal_titanium_cooling": "Cooled Titanium Alloy Block",
+  "block.dcs_climate.main.metal_titanium_fail": "Brittle Titanium Alloy Block",
+  "block.dcs_climate.main.metalblock_titanium": "Titanium Alloy Block"
+}

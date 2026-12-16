@@ -41,9 +41,8 @@ ServerEvents.recipes(event => {
   ], {
     G: '#forge:glass'
   }).id('quanpack:glass_petri_dish')
-  // Bioethanol -> ethanol moved off the PVC fractional distiller (the distiller stays PVC-gated) onto a
-  // heated Create mixer (pot still), same yield, so ethanol -> ethylene -> PVC is reachable without plastic.
-  event.remove({ id: 'reagenica:distilling/bioethanol' })
+  // Bioethanol -> ethanol also works in a heated Create mixer (pot still), same yield as the PVC-gated
+  // fractional distiller, so ethanol -> ethylene -> PVC is reachable without plastic.
   event.custom({
     type: 'create:mixing',
     ingredients: [{ fluid: 'reagenica:bioethanol', amount: 100 }],

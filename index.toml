@@ -1401,12 +1401,36 @@ file = "kubejs/data/dcs_climate/recipes/climate_smelting/food_tart_quiche_salmon
 hash = "722cc293c8fc68249ee52802b184e1d4df535766fb4b16ff662fc48a4802d7ef"
 
 [[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_block_rubber.json"
+hash = "729435cb6c7eff5f8d8d279e93409d1f468f6c9b5af3d1ef31397f1d5e13f813"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_aluminum.json"
+hash = "c5c92ada414d450109c0b6ec34338ee4cbab1d2048857261f05125e9b608432d"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_brass.json"
+hash = "43ae7e1caa60d7437f6d02773e7295dff5f09cc7199f7cb66e262dca3b17354c"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_bronze.json"
+hash = "1df6438c5e4bb3f3792230e92b820edd289052691d229deef7a5b1a3c2ddf372"
+
+[[files]]
 file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_bscco.json"
 hash = "4ce27eb393cdc1eddaf5f4387c4a0650055cdb0973c7ce6e2a2ee9ffb6223106"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_magnet.json"
 hash = "aa85cd3ee4b8e1fd698a5015d571f9956c1ade6579bc0c4e61687e470b76e961"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_nickel_silver.json"
+hash = "52cbdc164b993341d6ee2d75e2653bbb3409769f66280788c96fb46748dbb216"
+
+[[files]]
+file = "kubejs/data/dcs_climate/recipes/climate_smelting/main_metalblock_silver.json"
+hash = "650fd1974092bcd7f4d12ce8ba1b3f7f72c31e3d968af94ecef5b079b686a01b"
 
 [[files]]
 file = "kubejs/data/dcs_climate/recipes/core/drink_lassi_plane_2.json"
@@ -6742,7 +6766,7 @@ hash = "af69ff9f8854eabc1feca3fc021f6fa7e7f3454fec02458dbfdecf3d33b72fdb"
 
 [[files]]
 file = "kubejs/server_scripts/hac_no_inferno.js"
-hash = "ec870b5ed92bcd5097d784ad5fbf0c5e72d9830d021f41bc7afa390c0c5e34f8"
+hash = "fdd39461cd791ddf655c652ae03964dcecb3c6a2a495103224259f9b86f6c6e6"
 
 [[files]]
 file = "kubejs/server_scripts/nether_mobs_list.js"
@@ -6778,7 +6802,7 @@ hash = "441f226baf117048f31f0e5b95f9beb31825c76a338779d437dc018caf1444dc"
 
 [[files]]
 file = "kubejs/startup_scripts/hac_no_inferno.js"
-hash = "f38f7ae5ee811919b962309e574fc1688225aedd3f6000526215124d9277e484"
+hash = "2593c8c460600108fe4c3a834e231c7e4be45b5e727ab7cd9955e628bd1bb201"
 
 [[files]]
 file = "kubejs/startup_scripts/iv_food.js"

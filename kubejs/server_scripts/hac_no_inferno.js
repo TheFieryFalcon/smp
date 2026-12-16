@@ -19,11 +19,17 @@ function hacStripInfernoServer() {
           idx = l.indexOf(inferno)
         }
       }
+      // No tolerance when heating the dust block: keep only the lowest tier (steel = SMELTING, not UHT).
+      var heating = r.heatingTemp
+      while (heating != null && heating.size() > 1) {
+        heating.remove((heating.size() - 1) | 0)
+        n++
+      }
     }
   } catch (e) {
     console.warn('hac_no_inferno: ' + e)
   }
-  console.info('hac_no_inferno: removed INFERNO from ' + n + ' heat treatment tier lists')
+  console.info('hac_no_inferno: removed ' + n + ' extra heat treatment tiers')
   return n
 }
 hacStripInfernoServer()

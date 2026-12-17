@@ -7511,8 +7511,8 @@ hash = "7a51b041979e7584c922ae8aefdb6de7b1a4d3ac443d16d594a4508ff6ac41a0"
 metafile = true
 
 [[files]]
-file = "mods/quanpackcore-1.1.0.jar"
-hash = "b0afbe398ad615fb0dd39904d10ef962c57e5afc01652ffe21bd4c978b89a2c4"
+file = "mods/quanpackcore-1.1.1.jar"
+hash = "b275c6cb0f2a391f304e0c24a005012b071b9dd2c167e22a599cbf0552bb3543"
 
 [[files]]
 file = "mods/quantified-api.pw.toml"
@@ -7590,6 +7590,16 @@ hash = "d0e1a79dbcda8499e0f12f4adaa5503f9bbc84a6274ce07b3a3839476622e8e5"
 metafile = true
 
 [[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "1cf9cb3955b075664ea4fba13b47fe7160975740a28864983aebd53d39c1946e"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "ef691a8847d769f158738f5124c1aaefd242cff5517417ad2e1856d5ec519981"
+metafile = true
+
+[[files]]
 file = "mods/sweetmagic.pw.toml"
 hash = "6287983a61918617a8f406d8ea351fee56d719fb865a443ec2107a3289644add"
 metafile = true
@@ -7632,6 +7642,11 @@ metafile = true
 [[files]]
 file = "mods/transport-simulator-official-vehicle-set.pw.toml"
 hash = "fd5edfd59aadb46cf1316882ee7333503f4fd6ef71e375bb5df005c2a37bece9"
+metafile = true
+
+[[files]]
+file = "mods/trash-cans.pw.toml"
+hash = "f5699a5e718214dac36eac3790e5a031986767a66feae98a9126cf759df39671"
 metafile = true
 
 [[files]]

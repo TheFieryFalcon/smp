@@ -3817,6 +3817,10 @@ file = "kubejs/data/lootr/loot_tables/chests/elytra.json"
 hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_tables/blocks/ancient_debris.json"
+hash = "49d8d297194a7d60aad13169afacfcfb5148e67a88b8e9deae8e4d5467462122"
+
+[[files]]
 file = "kubejs/data/minecraft/recipes/rabbit_stew_from_brown_mushroom.json"
 hash = "99332454a84b211db61bfb49d290190ee6d4e0530bca86874d6e1a0f5d7aea42"
 

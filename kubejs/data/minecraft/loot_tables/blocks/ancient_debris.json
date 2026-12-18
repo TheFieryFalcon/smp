@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "minecraft:blocks/ancient_debris",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:netherite_scrap",
+              "conditions": [
+                {
+                  "condition": "minecraft:match_tool",
+                  "predicate": {
+                    "enchantments": [
+                      { "enchantment": "minecraft:fortune", "levels": { "min": 1 } }
+                    ]
+                  }
+                },
+                {
+                  "condition": "minecraft:inverted",
+                  "term": {
+                    "condition": "minecraft:match_tool",
+                    "predicate": {
+                      "enchantments": [
+                        { "enchantment": "minecraft:silk_touch", "levels": { "min": 1 } }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:apply_bonus",
+                  "enchantment": "minecraft:fortune",
+                  "formula": "minecraft:ore_drops"
+                },
+                { "function": "minecraft:explosion_decay" }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ancient_debris",
+              "conditions": [
+                { "condition": "minecraft:survives_explosion" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

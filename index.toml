@@ -1014,7 +1014,7 @@ hash = "f0951397131bacfb657a3f2b49e6142f9f77da7f1d62aa0b932263ab488bd554"
 
 [[files]]
 file = "kubejs/assets/emi/index/stacks/quanpack_hidden.json"
-hash = "add212e953ee8cf541ccb579c70c894012d30f8a79e505440b12f204f3006b6a"
+hash = "ee0978ec43a4a39cd260df24ea1b90dcc731539234b3f5036dbd78a69ead9c7d"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/hac/item/gem_amazonite.json"
@@ -7046,7 +7046,7 @@ hash = "7769bf7ee77acc5226d52d0254e5e4758de12062f76f993a926c44ef1596cf5b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "098b774962b7cd715cebb9d69780b320557ffb571d9ca0106c07896755cbaa83"
+hash = "ce6ceaf249fc03af8352012fac4161b3d4bc2ceb54ee1e2acba785e34a2e10e2"
 
 [[files]]
 file = "kubejs/server_scripts/rice_tags.js"

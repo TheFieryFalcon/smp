@@ -120,8 +120,6 @@
     "item:create:wheat_flour",
     "item:sweetmagic:mill",
     "item:create:filter",
-    "item:create:attribute_filter",
-    "item:create:smart_chute",
-    "item:create:brass_funnel"
+    "item:create:attribute_filter"
   ]
 }

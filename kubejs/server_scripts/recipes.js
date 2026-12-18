@@ -1,9 +1,7 @@
 ServerEvents.recipes(event => {
   event.remove({ output: 'create:filter' })
   event.remove({ output: 'create:attribute_filter' })
-  event.remove({ output: 'create:smart_chute' })
-  event.remove({ output: 'create:brass_funnel' })
-  // Smart chutes are uncraftable, so the hypertube entrance takes a Create Connected brass chute instead
+  // The hypertube entrance takes a Create Connected brass chute instead of a smart chute
   event.replaceInput({ id: 'create_hypertube:hypertube_entrance' }, 'create:smart_chute', 'create_connected:brass_chute')
   event.remove({ output: 'explorerscompass:explorerscompass' })
   // Urushi Vegetable Oil is hidden: its extractor, the oil-fuelled Urushi fryer and the oil candle recipe go.
